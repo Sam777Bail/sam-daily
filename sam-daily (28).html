@@ -247,7 +247,7 @@ const MONTHS_FR=['janvier','février','mars','avril','mai','juin','juillet','ao�
 const DATE_FR=DAYS[NOW.getDay()]+' '+NOW.getDate()+' '+MONTHS_FR[NOW.getMonth()]+' '+NOW.getFullYear();
 function fmtKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 const TODAY=fmtKey(NOW);
-function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
 function getName(){return localStorage.getItem('dn_name')||''}
 function getProfile(){try{return JSON.parse(localStorage.getItem('dn_profile'))||{}}catch{return{}}}
 function saveProfile(p){localStorage.setItem('dn_profile',JSON.stringify(p))}
@@ -367,7 +367,7 @@ async function fetchGuardian(){
   const res=await Promise.allSettled(secs.map(async s=>{
     const r=await fetch('https://content.guardianapis.com/search?section='+s+'&order-by=newest&page-size=4&show-fields=trailText&api-key=test',{signal:AbortSignal.timeout(8000)});
     const d=await r.json();
-    return(d.response?.results||[]).map(a=>({title:a.webTitle,desc:(a.fields?.trailText||'').replace(/<[^>]+>/g,'').slice(0,400),link:a.webUrl,source:'The Guardian'})).filter(a=>a.title&&a.link?.startsWith('https'));
+    return(d.response?.results||[]).map(a=>({title:a.webTitle,desc:(a.fields?.trailText||'').replace(/<[^>]+>/g,'').slice(0,400),link:a.webUrl,source:'The Guardian',pub:a.webPublicationDate||''})).filter(a=>a.title&&a.link?.startsWith('https'));
   }));
   return res.filter(r=>r.status==='fulfilled').flatMap(r=>r.value);
 }
@@ -389,20 +389,47 @@ async function fetchFeed(src){
     const raw=await r.text();
     const xml=new DOMParser().parseFromString(raw,'text/xml');
     if(xml.querySelector('parsererror'))return[];
-    return Array.from(xml.querySelectorAll('item')).slice(0,5).map(item=>{
+    return Array.from(xml.querySelectorAll('item')).slice(0,10).map(item=>{
       const title=cx(item.querySelector('title')?.textContent||'');
       const desc=cx(item.querySelector('description')?.textContent||'').slice(0,400);
       let link=(item.querySelector('link')?.textContent||'').trim()||(item.querySelector('guid')?.textContent||'').trim();
-      const pub=cx(item.querySelector('pubDate')?.textContent||'');return{title,desc,link,source:src.name,pub};
+      const pub=cx((item.querySelector('pubDate')||item.querySelector('date')||item.querySelector('published')||item.querySelector('updated'))?.textContent||'');return{title,desc,link,source:src.name,pub};
     }).filter(a=>a.title.length>5&&a.link.startsWith('https')&&!a.link.includes('example'));
   }catch{return[]}
 }
+// PICK-START
+const MAX_AGE_H=36;
+const SRC_QUOTA={"L'Equipe":2,'The Guardian':5,'BBC Business':3};
+function ageHours(pub,now){
+  if(!pub)return null;
+  const d=new Date(pub);if(isNaN(d))return null;
+  const h=(now-d)/3600000;
+  return h<-1?null:Math.max(h,0);
+}
+function pickCandidates(all,now){
+  const seen=new Set(),fresh=[];
+  for(const a of all){
+    if(!a.link||seen.has(a.link))continue;
+    seen.add(a.link);
+    const h=ageHours(a.pub,now);
+    if(h===null||h>MAX_AGE_H)continue;
+    fresh.push({...a,ageH:h});
+  }
+  fresh.sort((x,y)=>x.ageH-y.ageH);
+  const count={},out=[];
+  for(const a of fresh){
+    const q=SRC_QUOTA[a.source]||3;
+    count[a.source]=(count[a.source]||0)+1;
+    if(count[a.source]<=q)out.push(a);
+  }
+  return out.slice(0,30);
+}
+function ageLabel(h){return h<1?"moins d'1 h":h<24?'il y a '+Math.round(h)+' h':'il y a '+Math.round(h/24)+' j'}
+// PICK-END
 async function fetchAll(){
   const[g,...feeds]=await Promise.allSettled([fetchGuardian(),...FR.map(fetchFeed)]);
   const all=[...feeds.filter(r=>r.status==='fulfilled').flatMap(r=>r.value),...(g.status==='fulfilled'?g.value:[])];
-  const seen=new Set();
-  // Marquer la source de chaque article pour la selection
-  return all.filter(a=>{if(!a.link||seen.has(a.link))return false;seen.add(a.link);if(a.pub&&a.pub.length>5){try{const d=new Date(a.pub);if(!isNaN(d)&&(NOW-d)>36*60*60*1000)return false;}catch{}}return true;});
+  return pickCandidates(all,NOW);
 }
 
 // JSON
@@ -446,24 +473,28 @@ function buildSYS(){
   const savaisStr=recentSavais.length?`\nSavais-tu DEJA UTILISES (NE PAS REPRENDRE, trouves un fait totalement different): ${recentSavais.join(' | ')}`:'';
   const statStr=recentStats.length?`\nChiffres du jour DEJA UTILISES (NE PAS REPRENDRE, trouves un fait totalement different): ${recentStats.join(' | ')}`:'';
 
-  return `Tu es editeur d'un morning brief pour un public francais. Date: ${DATE_FR} (2026).
+  const wantsMA=!(p.interests&&p.interests.length)||p.interests.some(i=>/M&A|Business|Finance/i.test(i))||(p.sector||[]).some(x=>/Finance/i.test(x));
+  const maRule=wantsMA?"SI une grosse transaction M&A/IPO/LBO figure dans les articles fournis ET qu'elle est vraiment significative: 2 phrases. Sinon null. Il n'y a pas de deal tous les jours, ne force jamais.":"null (le lecteur n'a pas choisi ce sujet)";
+  return `Tu es le redacteur en chef d'un morning brief pour un public francais. Date: ${DATE_FR}.
 ${name?'Lecteur: '+name+'. ':''}${pers}
+TON TRAVAIL: un vrai travail editorial, pas un remplissage. Chaque element du brief doit meriter sa place ce jour-la. Si un element n'est pas vraiment interessant, ou pas verifiable avec les articles fournis, tu le mets a null. Un brief plus court vaut mieux qu'un brief rempli de force.
 REGLES GEOGRAPHIQUES STRICTES:
 - INCLURE: France, Union Europeenne (politiques EU, BCE), USA, Chine, conflits ou accords a impact mondial
 - EXCLURE: politique interieure UK, politique interieure d'un pays non-France/USA/Chine, stats d'un seul pays non-France, faits divers, meteo
-- OBLIGATION: au moins 1 article sur la France (hors sport)
-- FRAICHEUR STRICTE: uniquement evenements des 36 dernieres heures. Ignorer tout sujet connu depuis plus de 2 jours.
-- ANTI-DOUBLON: le chiffre du jour (stat) et les 5 articles doivent traiter des sujets DIFFERENTS. Si SpaceX est dans les articles, ne pas en parler dans le chiffre. Si LVMH est dans le chiffre, pas d'article sur LVMH.
+- Au moins 1 article sur la France (hors sport) si les articles fournis le permettent
+- FRAICHEUR STRICTE: la date de publication de chaque article est indiquee. Ne retiens que des articles publies il y a moins de 36 h. Ne retiens pas un article qui prolonge ou commente un evenement ancien (plus de 2 jours), sauf si son titre ou sa description annonce un fait nouveau explicite.
+- FIDELITE: pour "contenu" et "teaser", utilise uniquement ce qui figure dans le titre et la description fournis. N'ajoute aucun chiffre, aucun nom, aucun contexte venant de ta memoire. Si l'information manque, ecris plus court.
+- ANTI-DOUBLON: le chiffre du jour (stat) et les articles doivent traiter des sujets DIFFERENTS. Si SpaceX est dans les articles, ne pas en parler dans le chiffre. Si LVMH est dans le chiffre, pas d'article sur LVMH.
 ${recentStr}${savaisStr}${statStr}
 SOURCES PAR CATEGORIE: Business/Finance = BFM Business en PREMIER, puis La Tribune, Capital. Politique FR = BFM Business ou Le Figaro. Sport = L'Equipe UNIQUEMENT. Tech = TechCrunch ou Frenchweb. Monde/International = Le Monde ou BBC. JAMAIS The Guardian pour une news francaise ou europeenne. PERTINENCE: privilegier news inattendues et importantes.
-JSON valide, commence par {: {"titre":"titre de presse accrocheur 8-12 mots UN seul sujet clair","bourse":"depuis les articles fournis (surtout BFM Business): CAC40 %, Wall Street, Brent, EUR/USD + 2 societes avec evenement du jour au format: >>> NomSte: evenement + variation %. Si pas assez de donnees marches dans les articles, indique les indices disponibles.","ephemeride":"fait historique fascinant sur cette date","stat":{"fait":"DONNEE ECONOMIQUE DE FOND: un chiffre frappant sur letat du monde economique - pas lie aux 5 articles selectionnes, pas une actu du jour, pas un evenement recents. Ex: La dette publique francaise depasse 3 100 Md$. Le marche mondial du luxe pese 370 Md$ par an. 68% des Francais nont pas depargne en 2024. Chiffre surprenant et instructif sur leconomie mondiale.","source":"source si connue"},"articles":[{"section":"economie|business|tech|politique|football|tennis|f1|basketball|cyclisme|rugby|culture|monde|science","emoji":"string","titre":"string","teaser":"1 phrase","contenu":"5 phrases","source":"media","lien":"URL_SOURCE"}],"ma":"SI grosse transaction M&A/IPO/LBO annoncee aujourd'hui: 2 phrases. Sinon: null","savais":"fait scientifique, medical, historique ou naturel court et surprenant - DIFFERENT des precedents. 1 phrase simple, accessible, etonnante"}
-Selectionne EXACTEMENT 5 articles. Hierarchie: 1) France obligatoire (business/eco/politique) 2) Business/Tech international 3) Politique EU ou USA 4) International (Chine/conflits) 5) Sport max 1: source OBLIGATOIREMENT L'Equipe uniquement. Si pas d'article L'Equipe disponible, pas d'article sport. Section = type exact du sport (football/tennis/f1/basketball). CRITIQUE: section doit correspondre au contenu reel. Un article politique avec PSG en contexte = politique pas football.`;
+JSON valide, commence par {: {"titre":"titre de presse accrocheur 8-12 mots UN seul sujet clair","bourse":"UNIQUEMENT des chiffres de marche presents dans les articles fournis (CAC40, Wall Street, Brent, EUR/USD, societes), au format >>> NomSte: evenement + variation %. N'invente aucun chiffre. Si les articles n'en donnent pas assez: null","ephemeride":"fait historique sur cette date, UNIQUEMENT si tu en es certain et qu'il est vraiment marquant. Sinon null","stat":null ou {"fait":"donnee economique de fond, precise et recente, SANS lien avec les articles du jour, UNIQUEMENT si tu la connais avec certitude et peux nommer la source. Sinon stat = null","source":"source nommee"},"articles":[{"section":"economie|business|tech|politique|football|tennis|f1|basketball|cyclisme|rugby|culture|monde|science","emoji":"string","titre":"string","teaser":"1 phrase","contenu":"5 phrases maximum, fideles aux articles fournis","source":"media","lien":"URL_SOURCE"}],"ma":"${maRule}","savais":"fait scientifique, medical, historique ou naturel court et surprenant, UNIQUEMENT si tu en es certain et qu'il est DIFFERENT des precedents. Sinon null"}
+Selectionne jusqu'a 5 articles (moins si l'actu fraiche ne le justifie pas, jamais de remplissage). Hierarchie: 1) France (business/eco/politique) 2) Business/Tech international 3) Politique EU ou USA 4) International (Chine/conflits) 5) Sport: 1 maximum, seulement si evenement majeur, source OBLIGATOIREMENT L'Equipe uniquement. Si pas d'article L'Equipe disponible, pas d'article sport. Section = type exact du sport (football/tennis/f1/basketball). CRITIQUE: section doit correspondre au contenu reel. Un article politique avec PSG en contexte = politique pas football.`;
 }
 
 async function generateBrief(articles){
   const valid=articles.filter(a=>a.link?.startsWith('https')&&!a.link.includes('example.com'));
-  if(valid.length<3)throw new Error(valid.length+' articles charges. Verifiez votre connexion.');
-  const list=valid.slice(0,26).map((a,i)=>'['+(i+1)+'] '+a.source+'\nTitre: '+a.title+(a.desc?'\nDesc: '+a.desc:'')+'\nURL_SOURCE: '+a.link).join('\n\n');
+  if(valid.length<3)throw new Error(valid.length+' articles recents trouves. Reessayez dans un moment.');
+  const list=valid.slice(0,30).map((a,i)=>'['+(i+1)+'] '+a.source+' - publie '+ageLabel(a.ageH)+'\nTitre: '+a.title+(a.desc?'\nDesc: '+a.desc:'')+'\nURL_SOURCE: '+a.link).join('\n\n');
   const mktCtx='';
   const res=await fetch('https://daily-news-proxy.vercel.app/api/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-haiku-4-5-20251001',max_tokens:3000,system:buildSYS(),messages:[{role:'user',content:valid.length+' articles du '+DATE_FR+':'+mktCtx+'\n\n'+list+'\n\nJSON:'}]})});
   if(!res.ok){const t=await res.text();throw new Error('API '+res.status+':\n'+t.slice(0,200))}
@@ -549,7 +580,7 @@ function toggleCard(i){
 }
 
 // DETAIL
-const ASYS='Tu es journaliste expert. Date: '+DATE_FR+' (2026). JSON uniquement, commence par {. {"sections":[{"emoji":"string","titre":"string","texte":"4-5 phrases claires"}]} 4 sections: 1=Contexte 2=Ce qui s\'est passe 3=Impact 4=A surveiller. En francais, accessible.';
+const ASYS='Tu es journaliste expert. Date: '+DATE_FR+'. JSON uniquement, commence par {. {"sections":[{"emoji":"string","titre":"string","texte":"4-5 phrases claires"}]} 4 sections: 1=Contexte 2=Ce qui s\'est passe 3=Impact 4=A surveiller. En francais, accessible.';
 function openDetail(i){
   if(!brief?.articles)return;
   const a=brief.articles[i];if(!a)return;
@@ -559,7 +590,7 @@ function openDetail(i){
   const cat=getC(a.section);const hasLink=a.lien?.startsWith('https')&&!a.lien.includes('example');
   document.getElementById('detBody').innerHTML='<div class="det-cat" style="background:'+cat.c+'">'+cat.e+' '+esc(cat.l)+'</div>'
     +'<div class="det-title">'+esc(a.titre||'')+'</div>'
-    +'<div class="det-meta"><span class="det-source">'+esc(a.source||'')+'</span>'+(hasLink?'<a href="'+a.lien+'" target="_blank" rel="noopener" class="det-link">Lire l\'article ↗</a>':'')+'</div>'
+    +'<div class="det-meta"><span class="det-source">'+esc(a.source||'')+'</span>'+(hasLink?'<a href="'+esc(a.lien)+'" target="_blank" rel="noopener" class="det-link">Lire l\'article ↗</a>':'')+'</div>'
     +'<div class="det-analysis" id="detAnn"><div class="loader" style="padding:24px 0"><div class="loader-d"><div class="ld"></div><div class="ld"></div><div class="ld"></div></div><div class="loader-t">Analyse</div></div></div>';
   document.getElementById('detailView').classList.add('open');
   document.body.style.overflow='hidden';
@@ -599,11 +630,18 @@ async function sendMsg(){
   msgs.scrollTop=msgs.scrollHeight;
   chatHist.push({role:'user',content:q});
   const name=getName();
-  const sys='Tu es Sam, assistant journaliste avec acces au web en temps reel. Date: '+DATE_FR+' (2026).'+(name?' Tu parles a '+name+'.':'')+' Contexte: '+chatCtx+'. Reponds en francais, concis et precis.';
+  const sys=`Tu es Sam, un pote bien informe qui repond par SMS. Date: ${DATE_FR}.${name?' Tu parles a '+name+'.':''} Contexte: ${chatCtx}.
+REGLES:
+1) Reponds a la question, rien de plus. Question simple = une phrase, parfois quelques mots. Question plus large = 2 a 4 phrases maximum.
+2) Pas d'introduction, pas de formule de politesse, pas de recapitulatif, pas de liste, pas de titre, pas de gras.
+3) Ton naturel et direct, tutoiement, en francais. Commence par l'information.
+4) Si tu ne sais pas ou ne peux pas verifier, dis-le en une phrase.
+5) Cite la source seulement pour un fait chiffre ou recent, a la fin, entre parentheses.
+6) Propose d'aller plus loin seulement si c'est vraiment utile, en 5 mots maximum.`;
   try{
     const res=await fetch('https://daily-news-proxy.vercel.app/api/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-6',max_tokens:400,enable_search:true,system:sys,messages:chatHist.slice(-6)})});
     const data=await res.json();
-    const reply=(data.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('')||'Erreur.';
+    const reply=data.error?'Petit souci de connexion, reessaie dans un instant.':((data.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('').trim()||"Je n'ai pas pu repondre, reessaie.");
     chatHist.push({role:'assistant',content:reply});
     const thinking=document.getElementById(tid);
     if(thinking){const el=document.createElement('div');el.className='cm a';thinking.replaceWith(el);typewrite(el,reply)}
