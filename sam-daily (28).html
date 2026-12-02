@@ -510,8 +510,24 @@ async function generateBrief(articles){
 function setList(h){document.getElementById('listView').innerHTML=h}
 function loader(t){setList('<div class="loader"><div style="font-family:var(--serif);font-size:40px;color:var(--t0);opacity:.5;letter-spacing:-2px;margin-bottom:8px">DN</div><div class="loader-d"><div class="ld"></div><div class="ld"></div><div class="ld"></div></div><div class="loader-t">'+t+'</div></div>')}
 
+// BRIEF SERVEUR: genere une fois par jour pour chaque profil (GitHub Actions), lu ici sans appel API
+const PROFILE_ID='finance'; // a terme: deduit des reponses a l'inscription (5 a 10 profils)
+async function fetchServerBrief(){
+  try{
+    const r=await fetch('data/'+PROFILE_ID+'/latest.json',{signal:AbortSignal.timeout(8000),cache:'no-cache'});
+    if(!r.ok)return null;
+    const b=await r.json();
+    if(!b||!Array.isArray(b.articles)||!b.articles.length||!b.generatedAt)return null;
+    if(Date.now()-new Date(b.generatedAt)>36*3600000)return null;
+    return b;
+  }catch{return null}
+}
 async function init(){
   const cached=gc(activeDay);
+  if(cached&&cached.generatedAt){brief=cached;renderList(cached);return}
+  loader('Chargement du brief');
+  const sb=await fetchServerBrief();
+  if(sb){sb._date=sb.date;sc(sb.date,sb);brief=sb;renderList(sb);return}
   if(cached){brief=cached;renderList(cached);return}
   loader('Chargement des sources');
   const timeout=setTimeout(()=>setList('<div class="err-card"><p>Connexion trop lente.</p><button class="btn-retry" onclick="init()">Reessayer</button></div>'),45000);
@@ -595,7 +611,8 @@ function openDetail(i){
   document.getElementById('detailView').classList.add('open');
   document.body.style.overflow='hidden';
   document.getElementById('detailView').scrollTop=0;
-  const cached=gc('det_'+activeDay+'_'+i);
+  let cached=a.comprendre;
+  if(!cached){try{const d=JSON.parse(localStorage.getItem('sd_det_'+activeDay+'_'+i));if(d&&Array.isArray(d.sections))cached=d}catch{}}
   if(cached)renderAnn(cached);else genAnn(a,i);
 }
 function closeDetail(){document.getElementById('detailView').classList.remove('open');closeChat();document.body.style.overflow='';if(brief?.articles)chatCtx='Brief du '+DATE_FR+': '+brief.articles.map(a=>a.titre).join(', ')}

@@ -1,0 +1,14 @@
+{
+  "finance": {
+    "label": "Finance & M&A",
+    "audience": "Lecteur francophone qui travaille dans la finance, le M&A, le private equity ou suit de près les marchés et l'économie.",
+    "modules": { "ma": true, "bourse": true, "ephemeride": true, "stat": true, "savais": true },
+    "sportMax": 1,
+    "priorities": [
+      "France (business, économie, politique)",
+      "Business et tech à l'international",
+      "Politique de l'UE (BCE, régulation) ou des USA",
+      "International (Chine, conflits ou accords à impact mondial)"
+    ]
+  }
+}
