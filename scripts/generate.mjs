@@ -7,7 +7,11 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const MODEL = 'claude-haiku-4-5-20251001';
 export const PRICE_PER_M = { in: 1, out: 5 }; // USD par million de tokens (Haiku 4.5)
-export const MAX_AGE_H = 36;
+export const MAX_AGE_H = 24;   // fenêtre normale: toute la journée écoulée
+export const WIDE_AGE_H = 36;  // élargie seulement si l'actu est creuse (week-end, jour férié)
+export const MIN_POOL = 10;
+export const POOL_MAX = 60;
+export const DEFAULT_QUOTA = 8;
 export const MIN_ARTICLES = 3;
 
 export const FEEDS = [
@@ -21,7 +25,7 @@ export const FEEDS = [
   { url: 'https://www.frenchweb.fr/feed', name: 'Frenchweb' },
   { url: 'https://www.capital.fr/rss', name: 'Capital' }
 ];
-export const SRC_QUOTA = { "L'Equipe": 2, 'The Guardian': 5, 'BBC Business': 3 };
+export const SRC_QUOTA = { "L'Equipe": 3, 'The Guardian': 12, 'BBC Business': 6 };
 const GUARDIAN_SECTIONS = ['business', 'technology', 'world', 'sport', 'culture', 'science', 'us-news', 'money'];
 
 const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
@@ -61,14 +65,14 @@ function tag(block, names) {
 }
 export function parseFeed(xml, source) {
   const blocks = [...String(xml).matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].map(m => m[2]);
-  return blocks.slice(0, 10).map(b => {
+  return blocks.slice(0, 30).map((b, idx) => {
     const title = cleanText(tag(b, ['title']));
     const desc = cleanText(tag(b, ['description', 'summary', 'content'])).slice(0, 400);
     let link = cleanText(tag(b, ['link']));
     if (!link) { const h = b.match(/<link[^>]*href=["']([^"']+)["']/i); link = h ? h[1] : ''; }
     if (!link) link = cleanText(tag(b, ['guid']));
     const pub = cleanText(tag(b, ['pubDate', 'dc:date', 'published', 'updated', 'date']));
-    return { title, desc, link, source, pub };
+    return { title, desc, link, source, pub, rank: idx + 1 };
   }).filter(a => a.title.length > 5 && a.link.startsWith('https') && !a.link.includes('example'));
 }
 
@@ -79,23 +83,51 @@ export function ageHours(pub, now) {
   const h = (now - d) / 3600000;
   return h < -1 ? null : Math.max(h, 0);
 }
-export function pickCandidates(all, now) {
-  const seen = new Set(), fresh = [];
+function freshWithin(all, now, maxAge) {
+  const seen = new Set(), out = [];
   for (const a of all) {
     if (!a.link || seen.has(a.link)) continue;
     seen.add(a.link);
     const h = ageHours(a.pub, now);
-    if (h === null || h > MAX_AGE_H) continue;
-    fresh.push({ ...a, ageH: h });
+    if (h === null || h > maxAge) continue;
+    out.push({ ...a, ageH: h });
   }
-  fresh.sort((x, y) => x.ageH - y.ageH);
+  return out;
+}
+// Signal d'importance: un même sujet repris par plusieurs médias (mots significatifs communs dans les titres)
+const STOP = new Set(['les', 'des', 'une', 'par', 'sur', 'son', 'ses', 'aux', 'est', 'pas', 'qui', 'que', 'the', 'and', 'for', 'are', 'has', 'how', 'why', 'new', 'dans', 'pour', 'avec', 'sans', 'plus', 'moins', 'entre', 'apres', 'avant', 'leur', 'leurs', 'cette', 'ces', 'sont', 'etre', 'avoir', 'fait', 'faire', 'sera', 'mais', 'comme', 'tout', 'tous', 'toute', 'selon', 'depuis', 'vers', 'chez', 'that', 'with', 'from', 'this', 'have', 'will', 'been', 'their', 'about', 'after', 'over', 'what', 'when', 'says', 'said']);
+function tokens(t) {
+  return new Set(String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !STOP.has(w)));
+}
+export function addCoverage(arts) {
+  const tk = arts.map(a => tokens(a.title));
+  arts.forEach((a, i) => {
+    const srcs = new Set([a.source]);
+    arts.forEach((b, j) => {
+      if (i === j || b.source === a.source) return;
+      let shared = 0;
+      for (const w of tk[i]) if (tk[j].has(w)) shared++;
+      const union = tk[i].size + tk[j].size - shared;
+      if (shared >= 3 && shared / union >= 0.25) srcs.add(b.source);
+    });
+    a.coverage = srcs.size;
+  });
+  return arts;
+}
+// Toute la journée écoulée, pas un fil chronologique: on ne coupe PAS par fraîcheur.
+// Le plafond par source garde les articles les plus repris / les mieux placés, le modèle choisit ensuite par importance.
+export function pickCandidates(all, now) {
+  let fresh = freshWithin(all, now, MAX_AGE_H);
+  if (fresh.length < MIN_POOL) fresh = freshWithin(all, now, WIDE_AGE_H);
+  addCoverage(fresh);
+  const sorted = [...fresh].sort((x, y) => y.coverage - x.coverage || (x.rank || 99) - (y.rank || 99) || x.ageH - y.ageH);
   const count = {}, out = [];
-  for (const a of fresh) {
-    const q = SRC_QUOTA[a.source] || 3;
+  for (const a of sorted) {
+    const q = SRC_QUOTA[a.source] || DEFAULT_QUOTA;
     count[a.source] = (count[a.source] || 0) + 1;
     if (count[a.source] <= q) out.push(a);
   }
-  return out.slice(0, 30);
+  return out.slice(0, POOL_MAX);
 }
 export function ageLabel(h) { return h < 1 ? "moins d'1 h" : h < 24 ? 'il y a ' + Math.round(h) + ' h' : 'il y a ' + Math.round(h / 24) + ' j'; }
 
@@ -109,10 +141,10 @@ export async function fetchAllArticles(fetchImpl = fetch, env = process.env) {
   }));
   const key = env.GUARDIAN_API_KEY || 'test';
   const guardian = await Promise.allSettled(GUARDIAN_SECTIONS.map(async s => {
-    const r = await fetchImpl(`https://content.guardianapis.com/search?section=${s}&order-by=newest&page-size=4&show-fields=trailText&api-key=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(15000) });
+    const r = await fetchImpl(`https://content.guardianapis.com/search?section=${s}&order-by=newest&page-size=6&show-fields=trailText&api-key=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(15000) });
     if (!r.ok) throw new Error('Guardian ' + s + ' HTTP ' + r.status);
     const d = await r.json();
-    return (d.response?.results || []).map(a => ({ title: a.webTitle, desc: cleanText(a.fields?.trailText).slice(0, 400), link: a.webUrl, source: 'The Guardian', pub: a.webPublicationDate || '' })).filter(a => a.title && a.link?.startsWith('https'));
+    return (d.response?.results || []).map((a, i) => ({ title: a.webTitle, desc: cleanText(a.fields?.trailText).slice(0, 400), link: a.webUrl, source: 'The Guardian', pub: a.webPublicationDate || '', rank: i + 1 })).filter(a => a.title && a.link?.startsWith('https'));
   }));
   const report = { feedsOk: 0, feedsFailed: [] };
   const all = [];
@@ -160,7 +192,8 @@ RÈGLES GÉOGRAPHIQUES STRICTES:
 - INCLURE: France, Union Européenne (politiques UE, BCE), USA, Chine, conflits ou accords à impact mondial
 - EXCLURE: politique intérieure UK, politique intérieure d'un pays hors France/USA/Chine, stats d'un seul pays hors France, faits divers, météo
 - Au moins 1 article sur la France (hors sport) si les articles fournis le permettent
-- FRAÎCHEUR STRICTE: la date de publication de chaque article est indiquée. Ne retiens que des articles publiés il y a moins de 36 h. Ne retiens pas un article qui prolonge ou commente un événement ancien (plus de 2 jours), sauf si son titre ou sa description annonce un fait nouveau explicite.
+- CHOIX SUR TOUTE LA JOURNÉE: tu reçois ce qui a été publié sur les dernières 24 h (jusqu'à 36 h si l'actu est creuse). La liste n'est classée ni par heure ni par importance. Ne favorise pas les articles les plus récents: choisis les sujets les plus importants de la journée pour ce public. Indices utiles: sujet repris par plusieurs médias, impact sur l'économie, les marchés, les entreprises ou la politique.
+- FRAÎCHEUR: la date de publication de chaque article est indiquée. Ne retiens pas un article qui prolonge ou commente un événement ancien (plus de 2 jours), sauf si son titre ou sa description annonce un fait nouveau explicite.
 - FIDÉLITÉ: pour "contenu" et "teaser", utilise uniquement ce qui figure dans le titre et la description fournis. N'ajoute aucun chiffre, aucun nom, aucun contexte venant de ta mémoire. Si l'information manque, écris plus court.
 - ANTI-DOUBLON: le chiffre du jour (stat) et les articles doivent traiter des sujets DIFFÉRENTS.
 ${recent}${sav}${sta}
@@ -236,7 +269,7 @@ export function validateBrief(parsed, candidates) {
 // ---------- Génération d'un profil ----------
 export async function generateProfile(profileId, profile, ctx) {
   const { now, candidates, history, claude } = ctx;
-  const list = candidates.map((a, i) => `[${i + 1}] ${a.source} - publié ${ageLabel(a.ageH)}\nTitre: ${a.title}${a.desc ? '\nDesc: ' + a.desc : ''}\nURL_SOURCE: ${a.link}`).join('\n\n');
+  const list = candidates.map((a, i) => `[${i + 1}] ${a.source} - publié ${ageLabel(a.ageH)}${a.coverage > 1 ? ' - sujet repris par ' + a.coverage + ' médias' : ''}\nTitre: ${a.title}${a.desc ? '\nDesc: ' + a.desc : ''}\nURL_SOURCE: ${a.link}`).join('\n\n');
   const user = `${candidates.length} articles du ${dateFr(now)}:\n\n${list}\n\nJSON:`;
   let brief = null, usage = { input_tokens: 0, output_tokens: 0 };
   for (let attempt = 0; attempt < 2 && !brief; attempt++) {
