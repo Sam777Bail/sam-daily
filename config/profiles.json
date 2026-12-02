@@ -2,13 +2,37 @@
   "finance": {
     "label": "Finance & M&A",
     "audience": "Lecteur francophone qui travaille dans la finance, le M&A, le private equity ou suit de près les marchés et l'économie.",
-    "modules": { "ma": true, "bourse": true, "ephemeride": true, "stat": true, "savais": true },
+    "modules": {
+      "ma": true,
+      "bourse": true,
+      "ephemeride": true,
+      "stat": true,
+      "savais": true
+    },
     "sportMax": 1,
     "priorities": [
       "France (business, économie, politique)",
       "Business et tech à l'international",
       "Politique de l'UE (BCE, régulation) ou des USA",
       "International (Chine, conflits ou accords à impact mondial)"
+    ],
+    "domain": "Finance, M&A, private equity, marchés et économie (France, Europe, USA, Chine), avec la tech et la géopolitique quand elles pèsent sur les marchés ou les entreprises.",
+    "mustKnow": [
+      "Décisions et signaux des banques centrales (BCE, Fed, BoE) et grands chiffres macro (inflation, emploi, croissance, taux)",
+      "Mouvements marqués des marchés: grands indices, pétrole et gaz, devises, cryptos majeures",
+      "Grandes transactions M&A, IPO, LBO et restructurations",
+      "Résultats, alertes sur résultats, plans sociaux ou changements de dirigeant des grandes entreprises (CAC 40, big tech, banques)",
+      "Décisions politiques et réglementaires à impact économique (budget, fiscalité, régulation financière, droits de douane, sanctions)",
+      "Grands événements américains à portée mondiale: grosse IPO, méga-deal, résultats des géants de la cote, décisions de la Fed ou de la Maison-Blanche qui touchent les marchés",
+      "Tensions géopolitiques qui bougent l'énergie, les marchés ou les chaînes d'approvisionnement",
+      "Grandes avancées de la tech et de l'IA (financements majeurs, lancements, régulation)"
+    ],
+    "conversationSlots": 2,
+    "skip": [
+      "Politique intérieure américaine ou d'un autre pays hors France: polémiques, sondages, procédures judiciaires, déclarations (sauf décision à impact économique ou mondial)",
+      "Faits divers locaux, météo, people, divertissement",
+      "Opinions, tribunes et conseils intemporels",
+      "Résultats sportifs courants (sauf grande finale ou événement dont tout le monde parle)"
     ]
   }
 }

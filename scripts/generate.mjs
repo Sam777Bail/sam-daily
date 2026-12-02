@@ -10,7 +10,7 @@ export const PRICE_PER_M = { in: 1, out: 5 }; // USD par million de tokens (Haik
 export const MAX_AGE_H = 24;   // fenêtre normale: toute la journée écoulée
 export const WIDE_AGE_H = 36;  // élargie seulement si l'actu est creuse (week-end, jour férié)
 export const MIN_POOL = 10;
-export const POOL_MAX = 60;
+export const POOL_MAX = 80;
 export const DEFAULT_QUOTA = 8;
 export const MIN_ARTICLES = 3;
 
@@ -23,9 +23,19 @@ export const FEEDS = [
   { url: 'https://techcrunch.com/feed/', name: 'TechCrunch' },
   { url: 'https://feeds.bbci.co.uk/news/business/rss.xml', name: 'BBC Business' },
   { url: 'https://www.frenchweb.fr/feed', name: 'Frenchweb' },
-  { url: 'https://www.capital.fr/rss', name: 'Capital' }
+  { url: 'https://www.capital.fr/rss', name: 'Capital' },
+  // Europe, ajoutés le 2 déc. 2026 (adresses à valider au premier lancement: voir "Sources: X OK, Y en échec" dans le journal)
+  { url: 'https://services.lesechos.fr/rss/les-echos-economie.xml', name: 'Les Echos' },
+  { url: 'https://services.lesechos.fr/rss/les-echos-finance-marches.xml', name: 'Les Echos' },
+  { url: 'https://services.lesechos.fr/rss/les-echos-entreprises.xml', name: 'Les Echos' },
+  { url: 'https://services.lesechos.fr/rss/les-echos-monde.xml', name: 'Les Echos' },
+  { url: 'https://www.ecb.europa.eu/rss/press.xml', name: 'BCE' },
+  // Etats-Unis / international (gros événements seulement: le triage écarte le reste)
+  { url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html', name: 'CNBC' },
+  { url: 'https://www.cnbc.com/id/10001147/device/rss/rss.html', name: 'CNBC' },
+  { url: 'https://www.economist.com/finance-and-economics/rss.xml', name: 'The Economist' }
 ];
-export const SRC_QUOTA = { "L'Equipe": 3, 'The Guardian': 12, 'BBC Business': 6 };
+export const SRC_QUOTA = { "L'Equipe": 3, 'The Guardian': 12, 'BBC Business': 6, 'BCE': 3, 'CNBC': 12, 'Les Echos': 14, 'The Economist': 6 };
 const GUARDIAN_SECTIONS = ['business', 'technology', 'world', 'sport', 'culture', 'science', 'us-news', 'money'];
 
 const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
@@ -158,13 +168,14 @@ export async function fetchAllArticles(fetchImpl = fetch, env = process.env) {
 // ---------- Historique (anti-répétition, côté serveur) ----------
 export function loadHistory(profileId, today, root = ROOT, days = 5) {
   const dir = path.join(root, 'data', profileId);
-  const out = { titles: [], savais: [], stats: [] };
+  const out = { titles: [], savais: [], stats: [], stories: [] };
   if (!fs.existsSync(dir)) return out;
   const files = fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f.slice(0, 10) < today).sort().reverse().slice(0, days);
   for (const f of files) {
     try {
       const b = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
       (b.articles || []).forEach(a => a.titre && out.titles.push(a.titre));
+      (b.editorial?.stories || []).filter(x => x.placement).forEach(x => out.stories.push({ date: f.slice(0, 10), label: x.label }));
       if (b.savais) out.savais.push(b.savais);
       if (b.stat?.fait) out.stats.push(b.stat.fait);
     } catch { /* fichier illisible: ignoré */ }
@@ -173,6 +184,7 @@ export function loadHistory(profileId, today, root = ROOT, days = 5) {
 }
 
 // ---------- Prompts ----------
+export const MISSION = "MISSION: aider le lecteur à se tenir au courant de l'actualité de son domaine, pour ne rien rater d'important et ne pas passer pour ignorant en conversation. Test: après lecture, il peut parler de ce dont tout le monde parle aujourd'hui dans son domaine. Il veut l'essentiel, pas les petits détails.";
 export function buildSystem(profile, history, now = new Date()) {
   const m = profile.modules || {};
   const recent = history.titles.length ? `\nArticles DÉJÀ COUVERTS ces 5 derniers jours (ne pas répéter sauf avancée majeure): ${history.titles.slice(0, 15).join(' | ')}` : '';
@@ -187,10 +199,11 @@ export function buildSystem(profile, history, now = new Date()) {
   const sport = profile.sportMax > 0 ? `Sport: ${profile.sportMax} maximum, seulement si événement majeur, source OBLIGATOIREMENT L'Equipe. Si pas d'article L'Equipe disponible, pas d'article sport.` : 'Aucun article sport.';
   return `Tu es le rédacteur en chef d'un morning brief pour un public français. Date: ${dateFr(now)}.
 Public cible: ${profile.audience}
+${MISSION}
 TON TRAVAIL: un vrai travail éditorial, pas un remplissage. Chaque élément du brief doit mériter sa place ce jour-là. Si un élément n'est pas vraiment intéressant, ou pas vérifiable avec les articles fournis, tu le mets à null. Un brief plus court vaut mieux qu'un brief rempli de force.
 RÈGLES GÉOGRAPHIQUES STRICTES:
 - INCLURE: France, Union Européenne (politiques UE, BCE), USA, Chine, conflits ou accords à impact mondial
-- EXCLURE: politique intérieure UK, politique intérieure d'un pays hors France/USA/Chine, stats d'un seul pays hors France, faits divers, météo
+- EXCLURE les sujets mineurs: politique intérieure d'un pays hors France/USA/Chine, stats d'un seul pays hors France, faits divers locaux, météo. EXCEPTION: un événement majeur dont tout le monde parle (élection, attentat, catastrophe, décès d'une personnalité, grande finale sportive) peut être retenu même hors domaine.
 - Au moins 1 article sur la France (hors sport) si les articles fournis le permettent
 - CHOIX SUR TOUTE LA JOURNÉE: tu reçois ce qui a été publié sur les dernières 24 h (jusqu'à 36 h si l'actu est creuse). La liste n'est classée ni par heure ni par importance. Ne favorise pas les articles les plus récents: choisis les sujets les plus importants de la journée pour ce public. Indices utiles: sujet repris par plusieurs médias, impact sur l'économie, les marchés, les entreprises ou la politique.
 - FRAÎCHEUR: la date de publication de chaque article est indiquée. Ne retiens pas un article qui prolonge ou commente un événement ancien (plus de 2 jours), sauf si son titre ou sa description annonce un fait nouveau explicite.
@@ -266,34 +279,196 @@ export function validateBrief(parsed, candidates) {
   return { ...parsed, articles };
 }
 
+// ---------- Intelligence éditoriale: sujets, importance, sélection par le code ----------
+const KINDS = new Set(['domaine', 'conversation', 'deal', 'ignorer']);
+const TIERS = new Set(['A', 'B', 'C']);
+const SECTIONS = new Set(['economie', 'business', 'tech', 'politique', 'football', 'tennis', 'f1', 'basketball', 'cyclisme', 'rugby', 'culture', 'monde', 'science']);
+const LEAD_PREF = ['BFM Business', 'La Tribune', 'Les Echos', 'Capital', 'Le Monde', 'Le Figaro', 'Frenchweb', 'TechCrunch', 'BBC Business', 'CNBC', 'The Economist', 'BCE', "L'Equipe", 'The Guardian'];
+
+export function buildTriageSystem(profile, history, now = new Date()) {
+  const recent = history.stories?.length ? `\nSUJETS DÉJÀ TRAITÉS ces derniers jours (ne les remonte que s'il y a un fait nouveau marquant aujourd'hui, sinon nouveau:false): ${history.stories.slice(0, 20).map(x => x.date + ': ' + x.label).join(' | ')}` : '';
+  const must = (profile.mustKnow || []).map(x => '- ' + x).join('\n');
+  const skip = (profile.skip || []).length ? '\nÀ IGNORER (kind "ignorer" ou tier C), sauf événement vraiment majeur:\n' + profile.skip.map(x => '- ' + x).join('\n') : '';
+  return `Tu es le rédacteur en chef d'un morning brief. Date: ${dateFr(now)}.
+${MISSION}
+Domaine du lecteur: ${profile.domain || profile.audience}
+À connaître absolument dans ce domaine:
+${must}${skip}
+
+TON TRAVAIL (triage): tu reçois tout ce qui a été publié sur les dernières 24 h, sans classement. 1) Regroupe les articles en SUJETS: un événement = un sujet, même repris par plusieurs médias. 2) Note chaque sujet.
+Pour chaque sujet:
+- label: 6 à 10 mots, le fait précis
+- articles: les numéros des articles qui le traitent
+- kind: "domaine" (touche directement le domaine du lecteur) | "conversation" (événement majeur hors domaine dont tout le monde parle: élection, attentat, catastrophe, décès d'une personnalité, grande finale sportive) | "deal" (transaction M&A, IPO, LBO) | "ignorer"
+- tier: "A" = à savoir absolument (un lecteur qui l'ignore rate quelque chose d'important ou passe pour ignorant) | "B" = utile mais pas essentiel | "C" = secondaire ou détail
+- nouveau: true s'il y a un fait nouveau marquant aujourd'hui; false si c'est un commentaire, une analyse ou une suite mineure d'un sujet déjà traité
+- raison: une phrase qui justifie le tier
+Critères du tier A: portée (nombre de personnes, de pays, de montants ou d'entreprises concernés), fait ou décision officielle (vote, décision de banque centrale, résultats, accord, annonce) plutôt qu'opinion ou prévision, ampleur de la reprise par les médias, conséquences prévisibles pour le domaine.
+Tier C ou "ignorer": opinions et tribunes, conseils intemporels, people, faits divers locaux, petits résultats sportifs, promotions, détails techniques, rumeurs. Regroupe tous les articles insignifiants dans un seul sujet "Divers" (kind "ignorer", tier "C").
+NE FAVORISE PAS LES ARTICLES RÉCENTS: un sujet publié hier soir peut être plus important que celui de ce matin. Un sujet repris par plusieurs médias est un signal d'importance, pas une preuve.${recent}
+Réponds en JSON valide, qui commence par {:
+{"sujets":[{"label":"string","articles":[1,4],"kind":"domaine","tier":"A","nouveau":true,"raison":"string"}]}`;
+}
+export function buildTriageUser(candidates) {
+  const list = candidates.map((a, i) => `[${i + 1}] ${a.source}, ${ageLabel(a.ageH)}${a.coverage > 1 ? ', repris par ' + a.coverage + ' médias' : ''}: ${a.title}${a.desc ? ' - ' + a.desc.slice(0, 220) : ''}`).join('\n');
+  return `${candidates.length} articles publiés sur les dernières 24 h (non classés):\n\n${list}\n\nJSON:`;
+}
+export function parseTriage(parsed, candidates) {
+  return (parsed?.sujets || []).map(s => {
+    const idx = [...new Set((s?.articles || []).map(Number).filter(n => Number.isInteger(n) && n >= 1 && n <= candidates.length))];
+    if (!idx.length || !s.label) return null;
+    const arts = idx.map(n => candidates[n - 1]);
+    return { label: String(s.label).slice(0, 120), kind: KINDS.has(s.kind) ? s.kind : 'ignorer', tier: TIERS.has(s.tier) ? s.tier : 'C', nouveau: s.nouveau !== false, raison: String(s.raison || '').slice(0, 200), articles: arts, coverage: Math.max(...arts.map(a => a.coverage || 1)) };
+  }).filter(Boolean);
+}
+// Décision finale prise par le code (pas par le modèle): règles lisibles, testables, réglables par profil.
+export function selectStories(stories, profile, opts = {}) {
+  const maxMain = opts.maxMain ?? 5, maxBrief = opts.maxBrief ?? 4, minMain = opts.minMain ?? 3;
+  const slots = profile.conversationSlots ?? 2;
+  const live = stories.filter(s => s.kind !== 'ignorer' && s.nouveau !== false && s.tier !== 'C');
+  live.sort((a, b) => (a.tier === b.tier ? 0 : a.tier === 'A' ? -1 : 1) || b.coverage - a.coverage || (a.kind === 'domaine' ? 0 : 1) - (b.kind === 'domaine' ? 0 : 1));
+  const deal = profile.modules?.ma ? live.find(s => s.kind === 'deal' && s.tier === 'A') || null : null;
+  const pool = live.filter(s => s !== deal && s.kind !== 'deal');
+  const main = [], rest = [];
+  let conv = 0;
+  for (const s of pool.filter(x => x.tier === 'A')) {
+    if (main.length < maxMain && (s.kind !== 'conversation' || conv < slots)) { main.push(s); if (s.kind === 'conversation') conv++; } else rest.push(s);
+  }
+  const bs = pool.filter(x => x.tier === 'B');
+  while (main.length < minMain && bs.length) main.push(bs.shift()); // plancher: un brief de moins de 3 sujets n'a pas de sens
+  const leftovers = [...rest, ...bs.filter(x => x.kind === 'domaine'), ...live.filter(x => x.kind === 'deal' && x !== deal)];
+  return { main, brief: leftovers.slice(0, maxBrief), deal };
+}
+export function leadArticle(arts, used = new Set()) {
+  const pref = a => { const i = LEAD_PREF.indexOf(a.source); return i < 0 ? 99 : i; };
+  return [...arts].filter(a => !used.has(a.link)).sort((a, b) => pref(a) - pref(b) || (b.desc || '').length - (a.desc || '').length)[0] || null;
+}
+
+export function buildWriterSystem(profile, now = new Date(), hasDeal = false) {
+  const m = profile.modules || {};
+  const q = (on, text) => (on ? '"' + text + '"' : 'null');
+  return `Tu es le rédacteur d'un morning brief pour un public français. Date: ${dateFr(now)}.
+Public cible: ${profile.audience}
+${MISSION}
+Les sujets ont DÉJÀ été choisis par la rédaction: tu ne choisis rien, tu rédiges, dans l'ordre donné, un article par SUJET et une phrase par BREF.
+RÈGLES:
+- FIDÉLITÉ: n'utilise que ce qui figure dans les articles fournis pour le sujet. N'ajoute aucun chiffre, aucun nom, aucun contexte venant de ta mémoire. Si l'information manque, écris plus court.
+- Style: clair, factuel, direct. Va à l'essentiel: ce qui s'est passé et pourquoi c'est important. Pas de détails secondaires.
+- "contenu": 5 phrases maximum. "teaser": 1 phrase. "titre": titre de presse, fait précis.
+- "section" = le type exact du sujet: economie|business|tech|politique|football|tennis|f1|basketball|cyclisme|rugby|culture|monde|science. Elle doit correspondre au contenu réel.
+- BREF: UNE phrase factuelle, le fait et son enjeu.
+Champs optionnels (null si rien de solide):
+- "bourse": ${m.bourse ? 'chiffres de marché présents dans les articles fournis uniquement, au format >>> NomSté: événement + variation %. N\'invente aucun chiffre. Sinon null' : 'null'}
+- "ephemeride": ${m.ephemeride ? "fait historique sur cette date, UNIQUEMENT si tu en es certain et qu'il est vraiment marquant. Sinon null" : 'null'}
+- "stat": ${m.stat ? 'donnée économique de fond précise et récente, sans lien avec les sujets du jour, UNIQUEMENT si tu la connais avec certitude et peux nommer la source. Sinon null' : 'null'}
+- "savais": ${m.savais ? "fait scientifique, médical, historique ou naturel court et surprenant, UNIQUEMENT si tu en es certain. Sinon null" : 'null'}
+- "ma": ${hasDeal ? '2 phrases sur la transaction du SUJET DEAL fourni' : 'null'}
+Réponds en JSON valide, qui commence par {:
+{"titre":"titre de presse accrocheur 8-12 mots, UN seul sujet","bourse":${q(m.bourse, 'string')},"ephemeride":${q(m.ephemeride, 'string')},"stat":${m.stat ? '{"fait":"string","source":"string"}' : 'null'},"ma":${q(hasDeal, 'string')},"savais":${q(m.savais, 'string')},"articles":[{"i":0,"section":"string","emoji":"string","titre":"string","teaser":"string","contenu":"string"}],"enbref":[{"i":0,"texte":"string"}]}`;
+}
+function storyBlock(label, s) {
+  return `${label}: ${s.label}\n` + s.articles.slice(0, 3).map(a => `  - ${a.source}, ${ageLabel(a.ageH)}: ${a.title}${a.desc ? '. ' + a.desc : ''}`).join('\n');
+}
+
 // ---------- Génération d'un profil ----------
-export async function generateProfile(profileId, profile, ctx) {
-  const { now, candidates, history, claude } = ctx;
+async function singleStage(profileId, profile, ctx, call) {
+  const { now, candidates, history } = ctx;
   const list = candidates.map((a, i) => `[${i + 1}] ${a.source} - publié ${ageLabel(a.ageH)}${a.coverage > 1 ? ' - sujet repris par ' + a.coverage + ' médias' : ''}\nTitre: ${a.title}${a.desc ? '\nDesc: ' + a.desc : ''}\nURL_SOURCE: ${a.link}`).join('\n\n');
   const user = `${candidates.length} articles du ${dateFr(now)}:\n\n${list}\n\nJSON:`;
-  let brief = null, usage = { input_tokens: 0, output_tokens: 0 };
-  for (let attempt = 0; attempt < 2 && !brief; attempt++) {
-    const r = await claude({ system: buildSystem(profile, history, now), user, maxTokens: 3500 });
-    usage.input_tokens += r.usage.input_tokens; usage.output_tokens += r.usage.output_tokens;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const r = await call({ system: buildSystem(profile, history, now), user, maxTokens: 3500 });
     const v = validateBrief(safeJSON(r.text), candidates);
-    if (v && v.articles.length >= MIN_ARTICLES) brief = v;
+    if (v && v.articles.length >= MIN_ARTICLES) return v;
   }
-  if (!brief) throw new Error(`Profil ${profileId}: brief invalide ou moins de ${MIN_ARTICLES} articles exploitables`);
+  throw new Error(`Profil ${profileId}: brief invalide ou moins de ${MIN_ARTICLES} articles exploitables`);
+}
 
-  // Analyse "Comprendre" préparée pour tous les lecteurs du profil (échec non bloquant)
+async function twoStage(profileId, profile, ctx, call) {
+  const { now, candidates, history } = ctx;
+  let stories = null;
+  for (let attempt = 0; attempt < 2 && !stories; attempt++) {
+    const r = await call({ system: buildTriageSystem(profile, history, now), user: buildTriageUser(candidates), maxTokens: 4000 });
+    const st = parseTriage(safeJSON(r.text), candidates);
+    if (st.length >= 3) stories = st;
+  }
+  if (!stories) throw new Error('triage invalide');
+  const sel = selectStories(stories, profile);
+
+  // Le code attribue l'article de référence (lien, source): le modèle ne peut plus inventer un lien.
+  const used = new Set();
+  const main = [];
+  for (const s of sel.main) { const lead = leadArticle(s.articles, used); if (lead) { used.add(lead.link); main.push({ story: s, lead }); } }
+  if (main.length < MIN_ARTICLES) throw new Error('moins de ' + MIN_ARTICLES + ' sujets retenus');
+  const brief = [];
+  for (const s of sel.brief) { const lead = leadArticle(s.articles, used); if (lead) { used.add(lead.link); brief.push({ story: s, lead }); } }
+
+  const blocks = [
+    'SUJETS À RÉDIGER (dans cet ordre):', ...main.map((m, i) => storyBlock('SUJET ' + i, m.story)),
+    ...(brief.length ? ['', 'BREFS (une phrase chacun):', ...brief.map((m, i) => storyBlock('BREF ' + i, m.story))] : []),
+    ...(sel.deal ? ['', storyBlock('SUJET DEAL (pour le champ ma)', sel.deal)] : [])
+  ].join('\n');
+  let parsed = null;
+  for (let attempt = 0; attempt < 2 && !parsed; attempt++) {
+    const r = await call({ system: buildWriterSystem(profile, now, !!sel.deal), user: blocks + '\n\nJSON:', maxTokens: 3500 });
+    const p = safeJSON(r.text);
+    if (p && Array.isArray(p.articles) && p.articles.length) parsed = p;
+  }
+  if (!parsed) throw new Error('rédaction invalide');
+
+  const byI = (arr, i) => (arr || []).find(x => Number(x?.i) === i);
+  const articles = main.map((m, i) => {
+    const w = byI(parsed.articles, i) || {};
+    const desc = m.lead.desc || '';
+    return {
+      section: SECTIONS.has(w.section) ? w.section : 'monde', emoji: w.emoji || '📰',
+      titre: w.titre || m.lead.title, teaser: w.teaser || desc.slice(0, 140), contenu: w.contenu || desc,
+      source: m.lead.source, lien: m.lead.link, publishedAt: m.lead.pub ? new Date(m.lead.pub).toISOString() : undefined, sujet: m.story.label
+    };
+  });
+  const enbref = brief.map((m, i) => ({ texte: byI(parsed.enbref, i)?.texte, source: m.lead.source, lien: m.lead.link })).filter(x => x.texte);
+
+  const placed = new Map();
+  main.forEach(m => placed.set(m.story, 'principal'));
+  brief.forEach(m => placed.set(m.story, 'bref'));
+  if (sel.deal) placed.set(sel.deal, 'deal');
+  const covered = new Set([...placed.keys()].flatMap(s => s.articles.map(a => a.link)));
+  const warnings = candidates.filter(a => a.coverage >= 3 && !covered.has(a.link)).sort((x, y) => y.coverage - x.coverage).slice(0, 5)
+    .map(a => `Sujet très repris non retenu (${a.coverage} médias): ${a.title}`);
+  warnings.forEach(w => console.warn(`[${profileId}] ${w}`));
+
+  return {
+    titre: parsed.titre, bourse: parsed.bourse ?? null, ephemeride: parsed.ephemeride ?? null, stat: parsed.stat ?? null, ma: sel.deal ? parsed.ma ?? null : null, savais: parsed.savais ?? null,
+    articles, enbref,
+    editorial: { mode: 'deux-etapes', stories: stories.map(s => ({ label: s.label, kind: s.kind, tier: s.tier, nouveau: s.nouveau, coverage: s.coverage, raison: s.raison, placement: placed.get(s) || null })), warnings }
+  };
+}
+
+async function addComprendre(brief, profileId, now, call) {
   try {
     const items = brief.articles.map((a, i) => `[${i}] "${a.titre}" (${a.source}). ${a.contenu}`).join('\n');
-    const r = await claude({ system: buildComprendreSystem(now), user: items + '\n\nJSON:', maxTokens: 4500 });
-    usage.input_tokens += r.usage.input_tokens; usage.output_tokens += r.usage.output_tokens;
+    const r = await call({ system: buildComprendreSystem(now), user: items + '\n\nJSON:', maxTokens: 4500 });
     const parsed = safeJSON(r.text);
     for (const x of parsed?.articles || []) {
       const a = brief.articles[x.i];
       if (a && Array.isArray(x.sections) && x.sections.length) a.comprendre = { sections: x.sections.slice(0, 4).map(s => ({ emoji: s.emoji || '•', titre: String(s.titre || ''), texte: String(s.texte || '') })) };
     }
   } catch (e) { console.warn(`[${profileId}] Comprendre non généré: ${e.message}`); }
+}
 
+export async function generateProfile(profileId, profile, ctx) {
+  const { now, claude } = ctx;
+  const usage = { input_tokens: 0, output_tokens: 0 };
+  const call = async a => { const r = await claude(a); usage.input_tokens += r.usage?.input_tokens || 0; usage.output_tokens += r.usage?.output_tokens || 0; return r; };
+  let brief;
+  try { brief = await twoStage(profileId, profile, ctx, call); }
+  catch (e) {
+    console.warn(`[${profileId}] Sélection en deux étapes impossible (${e.message}): repli sur une seule étape`);
+    brief = await singleStage(profileId, profile, ctx, call);
+    brief.editorial = { mode: 'repli-une-etape', reason: e.message };
+  }
+  await addComprendre(brief, profileId, now, call);
   const p = parisParts(now);
-  return { ...brief, profile: profileId, date: p.date, _date: p.date, generatedAt: now.toISOString(), sourceCount: candidates.length, costUSD: Number(costUSD(usage).toFixed(4)) };
+  return { ...brief, profile: profileId, date: p.date, _date: p.date, generatedAt: now.toISOString(), sourceCount: ctx.candidates.length, costUSD: Number(costUSD(usage).toFixed(4)) };
 }
 
 // ---------- Écriture + purge ----------

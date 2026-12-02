@@ -578,6 +578,7 @@ function renderList(b){
       +'</div>'
     +'</div>';
   });
+  if(Array.isArray(b.enbref)&&b.enbref.length)h+='<div class="stat-strip rv" style="animation-delay:'+(0.1+arts.length*0.05)+'s;border-top:1px solid var(--bdr);margin-top:8px"><div class="stat-strip-icon">⚡</div><div class="stat-strip-body"><div class="stat-strip-label">A savoir aussi</div>'+b.enbref.map(x=>'<div class="stat-strip-fact" style="margin-top:8px">'+esc(x.texte||'')+(x.lien&&/^https:/.test(x.lien)?' <a href="'+esc(x.lien)+'" target="_blank" rel="noopener" style="opacity:.55;text-decoration:none">'+esc(x.source||'lien')+' ↗</a>':'')+'</div>').join('')+'</div></div>';
   if(b.savais)h+='<div class="stat-strip rv" style="animation-delay:'+(0.1+arts.length*0.05)+'s;border-top:1px solid var(--bdr);margin-top:8px"><div class="stat-strip-icon">💡</div><div class="stat-strip-body"><div class="stat-strip-label">Le savais-tu ?</div><div class="stat-strip-fact" style="font-style:italic;font-family:var(--serif);font-size:14px">'+esc(b.savais)+'</div></div></div>';
   h+='<div class="list-foot"><span class="foot-brand">Daily News <em style="font-size:10px;opacity:.4">by Sam</em></span><span class="foot-meta">'+arts.length+' sources · '+NOW.toLocaleDateString('fr-FR')+'</span></div>';
   setList(h);

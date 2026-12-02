@@ -41,7 +41,7 @@ test('pickCandidates: un gros sujet de la veille au soir passe devant le fil ré
     { title: 'La BCE relève ses taux directeurs de 50 points', link: 'https://x/bce1', source: 'Le Monde', pub: h(20), rank: 9 },
     { title: 'Taux directeurs: la BCE relève de 50 points de base', link: 'https://x/bce2', source: 'BFM Business', pub: h(19), rank: 9 },
     { title: 'La BCE confirme une hausse des taux directeurs', link: 'https://x/bce3', source: 'Le Figaro', pub: h(18), rank: 9 },
-    ...Array.from({ length: 70 }, (_, i) => ({ title: 'Brève numéro ' + i + ' mot' + i, link: 'https://x/b' + i, source: 'S' + (i % 10), pub: h(1), rank: 1 }))
+    ...Array.from({ length: 120 }, (_, i) => ({ title: 'Brève numéro ' + i + ' mot' + i, link: 'https://x/b' + i, source: 'S' + (i % 15), pub: h(1), rank: 1 }))
   ];
   const out = g.pickCandidates(all, NOW);
   assert.equal(out.length, g.POOL_MAX);
@@ -131,4 +131,88 @@ test('generateProfile échoue si le modèle ne renvoie que des liens inventés',
   const cands = g.pickCandidates([1, 2, 3].map(i => ({ title: 'Titre article ' + i, link: 'https://x/' + i, source: 'Le Monde', pub: h(i) })), NOW);
   const claude = async () => ({ text: JSON.stringify({ articles: [{ titre: 'a', lien: 'https://faux/1' }] }), usage: { input_tokens: 1, output_tokens: 1 } });
   await assert.rejects(g.generateProfile('finance', {}, { now: NOW, candidates: cands, history: { titles: [], savais: [], stats: [] }, claude }), /invalide/);
+});
+
+// ---------- Intelligence éditoriale ----------
+const PROFILE = JSON.parse(fs.readFileSync(new URL('../config/profiles.json', import.meta.url))).finance;
+const mkStory = (label, kind, tier, cov = 1, extra = {}) => ({ label, kind, tier, nouveau: true, coverage: cov, raison: '', articles: [{ link: 'https://x/' + label.replace(/\W/g, ''), source: 'Le Monde', title: label, desc: 'd', ageH: 3, coverage: cov }], ...extra });
+
+test('parseTriage: indices invalides retirés, valeurs inconnues neutralisées', () => {
+  const cands = [1, 2, 3].map(i => ({ link: 'https://x/' + i, source: 'S', title: 't' + i, coverage: i }));
+  const r = g.parseTriage({ sujets: [{ label: 'A', articles: [1, 3, 99, 'x'], kind: 'domaine', tier: 'A' }, { label: 'B', articles: [9] }, { articles: [1] }, { label: 'C', articles: [2], kind: 'bizarre', tier: 'Z', nouveau: false }] }, cands);
+  assert.equal(r.length, 2);
+  assert.equal(r[0].coverage, 3);
+  assert.deepEqual([r[1].kind, r[1].tier, r[1].nouveau], ['ignorer', 'C', false]);
+});
+
+test('selectStories: A avant B, max 2 sujets "conversation", nouveau:false et C écartés, plancher de 3', () => {
+  const st = [mkStory('BCE taux', 'domaine', 'A', 4), mkStory('Election', 'conversation', 'A', 5), mkStory('Attentat', 'conversation', 'A', 3), mkStory('Finale CdM', 'conversation', 'A', 2),
+    mkStory('Suite gaz', 'domaine', 'A', 6, { nouveau: false }), mkStory('Tribune', 'domaine', 'C', 9), mkStory('Divers', 'ignorer', 'C'), mkStory('Rachat X', 'deal', 'A', 2), mkStory('Rachat Y', 'deal', 'B', 1), mkStory('Fusion banque', 'domaine', 'A', 1)];
+  const r = g.selectStories(st, PROFILE);
+  assert.deepEqual(r.main.map(s => s.label), ['Election', 'BCE taux', 'Attentat', 'Fusion banque']); // Finale CdM: 3e "conversation", renvoyée en bref
+  assert.equal(r.deal.label, 'Rachat X');
+  assert.ok(r.brief.map(s => s.label).includes('Finale CdM') && r.brief.map(s => s.label).includes('Rachat Y'));
+  assert.ok(!r.main.concat(r.brief).some(s => ['Suite gaz', 'Tribune', 'Divers'].includes(s.label)));
+  const few = g.selectStories([mkStory('A1', 'domaine', 'A'), mkStory('B1', 'domaine', 'B', 2), mkStory('B2', 'domaine', 'B', 1), mkStory('B3', 'domaine', 'B', 1)], PROFILE);
+  assert.deepEqual(few.main.map(s => s.label), ['A1', 'B1', 'B2']); // complété avec B pour atteindre 3
+  assert.equal(g.selectStories([mkStory('D', 'deal', 'A')], { modules: { ma: false } }).deal, null);
+});
+
+test('leadArticle: source préférée, jamais deux fois le même lien', () => {
+  const a = [{ link: 'u1', source: 'The Guardian', desc: 'long long' }, { link: 'u2', source: 'BFM Business', desc: 'x' }];
+  assert.equal(g.leadArticle(a).source, 'BFM Business');
+  assert.equal(g.leadArticle(a, new Set(['u2'])).link, 'u1');
+  assert.equal(g.leadArticle(a, new Set(['u1', 'u2'])), null);
+});
+
+function twoStageClaude(triage, writer, seen = []) {
+  return async ({ system }) => {
+    seen.push(system.slice(0, 40));
+    if (/4 sections/.test(system)) return { text: JSON.stringify({ articles: [{ i: 0, sections: [{ emoji: 'a', titre: 'Contexte', texte: 't' }] }] }), usage: { input_tokens: 500, output_tokens: 300 } };
+    if (/\(triage\)/.test(system)) return { text: typeof triage === 'string' ? triage : JSON.stringify(triage), usage: { input_tokens: 9000, output_tokens: 1500 } };
+    return { text: JSON.stringify(writer), usage: { input_tokens: 3000, output_tokens: 1500 } };
+  };
+}
+test('deux étapes bout en bout: sujets choisis par le code, liens attribués par le code, filet de sécurité', async () => {
+  const srcs = ['BFM Business', 'Le Monde', 'Le Figaro', 'La Tribune', 'Capital', 'TechCrunch'];
+  const cands = g.pickCandidates(srcs.map((s, i) => ({ title: 'Titre ' + s + ' ' + i, desc: 'desc ' + i, link: 'https://x/' + i, source: s, pub: h(i + 1) }))
+    .concat([1, 2, 3].map(i => ({ title: 'Grand sujet repris Fed taux directeurs hausse ' + i, desc: 'd', link: 'https://x/fed' + i, source: ['Le Monde', 'BBC Business', 'Frenchweb'][i - 1], pub: h(15) }))), NOW);
+  const idx = t => cands.findIndex(c => c.title.includes(t)) + 1;
+  const triage = { sujets: [
+    { label: 'Résultats entreprise A', articles: [idx('BFM Business')], kind: 'domaine', tier: 'A', nouveau: true },
+    { label: 'Loi de finances', articles: [idx('Le Figaro'), idx('La Tribune')], kind: 'domaine', tier: 'A', nouveau: true },
+    { label: 'Levée de fonds IA', articles: [idx('TechCrunch')], kind: 'domaine', tier: 'B', nouveau: true },
+    { label: 'Capital astuces', articles: [idx('Capital')], kind: 'ignorer', tier: 'C' }
+  ] }; // le grand sujet "Fed" repris par 3 médias est volontairement oublié par le modèle
+  const writer = { titre: 'Titre du jour', bourse: null, ephemeride: null, stat: null, ma: null, savais: null,
+    articles: [{ i: 0, section: 'economie', emoji: 'x', titre: 'T0', teaser: 't', contenu: 'c', lien: 'https://inventé/0' }, { i: 1, section: 'POLITIQUE?', emoji: 'y', titre: 'T1', teaser: 't', contenu: 'c' }, { i: 2, section: 'tech', emoji: 'z', titre: 'T2', teaser: 't', contenu: 'c' }], enbref: [] };
+  const brief = await g.generateProfile('finance', PROFILE, { now: NOW, candidates: cands, history: { titles: [], savais: [], stats: [], stories: [] }, claude: twoStageClaude(triage, writer) });
+  assert.equal(brief.editorial.mode, 'deux-etapes');
+  assert.equal(brief.articles.length, 3);
+  assert.ok(brief.articles.every(a => a.lien.startsWith('https://x/')));            // jamais le lien inventé par le modèle
+  assert.equal(brief.articles[1].section, 'monde');                                   // section invalide neutralisée
+  assert.equal(brief.articles[1].lien, 'https://x/3');                                // La Tribune préférée à Le Figaro? non: Tribune d'abord dans LEAD_PREF
+  assert.ok(brief.editorial.warnings.some(w => /3 médias/.test(w)));                  // le sujet Fed oublié est signalé
+  assert.ok(brief.editorial.stories.find(s => s.label === 'Capital astuces').placement === null);
+  assert.ok(brief.articles[0].comprendre);
+  assert.ok(brief.costUSD > 0);
+});
+
+test('repli sur une seule étape si le triage est invalide', async () => {
+  const cands = g.pickCandidates([1, 2, 3, 4].map(i => ({ title: 'Titre article ' + i, desc: 'desc', link: 'https://x/' + i, source: i % 2 ? 'BFM Business' : 'Le Monde', pub: h(i) })), NOW);
+  const single = { titre: 'Brief', articles: cands.map(c => ({ section: 'business', emoji: 'x', titre: 'T', teaser: 't', contenu: 'c', source: 'x', lien: c.link })) };
+  const claude = async ({ system }) => /4 sections/.test(system) ? { text: '{"articles":[]}', usage: { input_tokens: 1, output_tokens: 1 } }
+    : /\(triage\)/.test(system) ? { text: 'pas du json', usage: { input_tokens: 1, output_tokens: 1 } } : { text: JSON.stringify(single), usage: { input_tokens: 1, output_tokens: 1 } };
+  const b = await g.generateProfile('finance', PROFILE, { now: NOW, candidates: cands, history: { titles: [], savais: [], stats: [], stories: [] }, claude });
+  assert.equal(b.editorial.mode, 'repli-une-etape');
+  assert.equal(b.articles.length, 4);
+});
+
+test('historique: les sujets déjà traités remontent dans le triage', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dn-'));
+  g.writeBrief(root, 'finance', { date: '2026-12-02', articles: [{ titre: 'x' }], editorial: { stories: [{ label: 'Gaz: stocks bas', placement: 'principal' }, { label: 'Divers', placement: null }] } });
+  const hist = g.loadHistory('finance', '2026-12-03', root);
+  assert.deepEqual(hist.stories, [{ date: '2026-12-02', label: 'Gaz: stocks bas' }]);
+  assert.match(g.buildTriageSystem(PROFILE, hist, NOW), /2026-12-02: Gaz: stocks bas/);
+  assert.match(g.buildTriageSystem(PROFILE, hist, NOW), /NE FAVORISE PAS LES ARTICLES RÉCENTS/);
 });
