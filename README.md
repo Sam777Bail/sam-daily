@@ -2,9 +2,11 @@
 
 Site mobile (`sam-daily (28).html`, GitHub Pages) + génération quotidienne du brief.
 
+**Mission**: aider les gens à se tenir au courant de l'actualité de leur domaine, pour ne rien rater d'important et ne pas passer pour ignorants en conversation. L'essentiel, pas les petits détails.
+
 ## Fonctionnement
 - `config/profiles.json`: un profil = un brief. Aujourd'hui: `finance`. À terme 5 à 10 profils (inscription -> profil).
-- `scripts/generate.mjs`: lit les flux, garde les articles de moins de 36 h, appelle Claude (Haiku) **une fois par profil**, écrit `data/<profil>/latest.json` + archive datée.
+- `scripts/generate.mjs`: lit les flux et garde tout ce qui a été publié sur 24 h (pas seulement le plus récent), puis, **une fois par profil**: 1) triage par Claude (Haiku): regroupement en sujets, importance A/B/C, sujet « domaine » ou « conversation » (événement dont tout le monde parle); 2) sélection par le code (règles dans `selectStories`); 3) rédaction par Claude; 4) analyse « Comprendre ». Écrit `data/<profil>/latest.json` + archive datée. Les liens et sources sont attribués par le code, jamais par le modèle. Le bloc `editorial` du JSON garde les sujets considérés, leur note et les sujets très repris qui n'ont pas été retenus (à auditer).
 - `.github/workflows/daily-brief.yml`: lance le script chaque jour à 05:00 (Paris), commite les fichiers, redéploie Pages.
 - Le site lit `data/<profil>/latest.json`: **aucun appel API par utilisateur** pour le brief et l'analyse « Comprendre ». Seul « Demander à Sam » appelle encore l'API (via le proxy Vercel).
 - Si le brief du jour est absent ou a plus de 36 h, le site génère le brief lui-même (repli, via le proxy).
