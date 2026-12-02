@@ -20,17 +20,47 @@ test('parseFeed: RSS, CDATA, entités, Atom', () => {
   assert.equal(a[0].link, 'https://b.fr/9'); assert.equal(a[0].pub, '2026-12-03T01:00:00Z');
 });
 
-test('pickCandidates: fraîcheur, doublons, quotas', () => {
+test('pickCandidates: fenêtre 24 h, doublons, quotas', () => {
   const all = [
     { title: 'A', link: 'https://x/a', source: 'BFM Business', pub: h(2) },
     { title: 'A bis', link: 'https://x/a', source: 'BFM Business', pub: h(2) },
     { title: 'vieux', link: 'https://x/o', source: 'BFM Business', pub: h(24 * 30) },
     { title: 'sans date', link: 'https://x/n', source: 'Le Monde', pub: '' },
     { title: 'futur', link: 'https://x/f', source: 'Le Monde', pub: h(-9) },
-    ...[1, 2, 3, 4, 5].map(i => ({ title: 'eq' + i, link: 'https://x/eq' + i, source: "L'Equipe", pub: h(i) }))
+    ...[1, 2, 3, 4, 5].map(i => ({ title: 'eq' + i, link: 'https://x/eq' + i, source: "L'Equipe", pub: h(i), rank: i })),
+    ...Array.from({ length: 12 }, (_, i) => ({ title: 'filler ' + i, link: 'https://x/fl' + i, source: 'Capital', pub: h(3), rank: i + 1 }))
   ];
   const out = g.pickCandidates(all, NOW);
-  assert.deepEqual(out.map(a => a.title).sort(), ['A', 'eq1', 'eq2']);
+  assert.equal(out.filter(a => a.source === "L'Equipe").length, 3);
+  assert.equal(out.filter(a => a.source === 'Capital').length, 8);
+  assert.ok(out.some(a => a.title === 'A') && !out.some(a => ['vieux', 'sans date', 'futur', 'A bis'].includes(a.title)));
+});
+
+test('pickCandidates: un gros sujet de la veille au soir passe devant le fil récent', () => {
+  const all = [
+    { title: 'La BCE relève ses taux directeurs de 50 points', link: 'https://x/bce1', source: 'Le Monde', pub: h(20), rank: 9 },
+    { title: 'Taux directeurs: la BCE relève de 50 points de base', link: 'https://x/bce2', source: 'BFM Business', pub: h(19), rank: 9 },
+    { title: 'La BCE confirme une hausse des taux directeurs', link: 'https://x/bce3', source: 'Le Figaro', pub: h(18), rank: 9 },
+    ...Array.from({ length: 70 }, (_, i) => ({ title: 'Brève numéro ' + i + ' mot' + i, link: 'https://x/b' + i, source: 'S' + (i % 10), pub: h(1), rank: 1 }))
+  ];
+  const out = g.pickCandidates(all, NOW);
+  assert.equal(out.length, g.POOL_MAX);
+  const bce = out.filter(a => /BCE/.test(a.title));
+  assert.equal(bce.length, 3);
+  assert.ok(bce.every(a => a.coverage === 3));
+  assert.deepEqual(out.slice(0, 3).map(a => a.coverage), [3, 3, 3]); // en tête de liste malgré 18-20 h d'âge
+});
+
+test('pickCandidates: fenêtre élargie à 36 h seulement si peu d\'articles', () => {
+  const few = [1, 2, 3].map(i => ({ title: 'Article ' + i, link: 'https://x/' + i, source: 'Le Monde', pub: h(30) }));
+  assert.equal(g.pickCandidates(few, NOW).length, 3);
+  const many = [...Array.from({ length: 12 }, (_, i) => ({ title: 'Récent ' + i, link: 'https://x/r' + i, source: 'S' + i, pub: h(5) })), { title: 'Ancien', link: 'https://x/old', source: 'Le Monde', pub: h(30) }];
+  assert.ok(!g.pickCandidates(many, NOW).some(a => a.title === 'Ancien'));
+});
+
+test('coverage: pas de faux positif sur des mots génériques', () => {
+  const r = g.addCoverage([{ title: 'France: le gouvernement annonce un plan', source: 'A' }, { title: 'Allemagne: le gouvernement annonce un budget', source: 'B' }]);
+  assert.equal(r[0].coverage, 1);
 });
 
 test('parisParts / shouldRun', () => {
