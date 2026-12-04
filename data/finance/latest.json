@@ -1,152 +1,408 @@
 {
- "titre": "Réserves de gaz dangereusement basses : les prix s'envolent en Europe",
+ "titre": "Jensen Huang admis la contrebande de puces, Trump soutient l'enquête",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
+ "ma": null,
+ "savais": null,
  "articles": [
   {
-   "section": "economie",
-   "emoji": "⚡",
-   "titre": "Les réserves de gaz européennes se vident au rythme le plus rapide depuis dix ans",
-   "teaser": "Les stocks ont reculé de dix points de pourcentage, exposant l'Europe à une hausse des prix susceptible de se prolonger jusqu'à 2027.",
-   "contenu": "Les réserves de gaz naturel en Europe affichent une baisse record depuis 2016, avec un recul de dix points de pourcentage. Cette vidange accélérée des stocks, la plus rapide observée depuis une décennie, place les pays européens face à un risque majeur de hausse des prix énergétiques. L'exposition est d'autant plus critique que les niveaux sont déjà jugés « dangereusement bas ». Les analystes anticipent que cette tension sur les prix pourrait persister au-delà de l'année calendaire. Les implications pour l'industrie et les ménages européens restent importantes.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/energie/les-prix-du-gaz-risquent-de-grimper-non-seulement-les-reserves-sont-dangereusement-basses-mais-elles-se-vident-au-rythme-le-plus-rapide-depuis-dix-ans_AV-202612020554.html",
-   "publishedAt": "2026-12-02T13:42:37.000Z",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🌍",
-      "titre": "Contexte",
-      "texte": "L'Europe dépend du gaz naturel pour son chauffage, l'électricité et l'industrie. Les réserves de gaz sont stratégiques pour affronter les périodes froides et les crises d'approvisionnement."
-     },
-     {
-      "emoji": "📉",
-      "titre": "Ce qui s'est passé",
-      "texte": "Les réserves de gaz naturel européennes chutent au rythme le plus rapide depuis dix ans, avec un recul de dix points de pourcentage depuis 2016. Les niveaux sont décrits comme « dangereusement bas » par les experts."
-     },
-     {
-      "emoji": "💰",
-      "titre": "Impact",
-      "texte": "Cette vidange rapide risque de faire augmenter les prix de l'énergie pour les entreprises et les ménages. Les analystes prévoient que cette tension tarifaire persiste au-delà de 2026."
-     },
-     {
-      "emoji": "⚠️",
-      "titre": "À surveiller",
-      "texte": "L'évolution des températures hivernales et les arrivages de gaz liquéfié seront déterminants. Toute nouvelle crise géopolitique affectant les importations pourrait aggraver la situation."
-     }
-    ]
-   }
-  },
-  {
    "section": "business",
-   "emoji": "🚌",
-   "titre": "Kombo Bus lance un rival à Flixbus en France avec 50 lignes dès janvier 2027",
-   "teaser": "Une plateforme de réservation de transport connue réinvente les cars avec bagages payants et places « digital detox ».",
-   "contenu": "Kombo, plateforme digitale d'achat de billets de train et car, lance Kombo Bus en partenariat avec plusieurs autocaristes pour concurrencer Flixbus sur le marché français. Le service débutera en janvier 2027 avec 50 lignes desservant plus de 80 villes. La proposition inclut des services différenciés : bagages en soute payants et places sans écran pour une expérience « digital detox ». Cette initiative brise le quasi-monopole que Flixbus exerce depuis plusieurs années sur le segment du car longue distance en France.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/transports/flixbus-ne-sera-pas-situation-de-monopole-sur-les-routes-de-france-kombo-veut-reinventer-les-cars-macron-avec-des-bagages-en-soute-payants-ou-des-places-digital-detox_AN-202612020560.html",
-   "publishedAt": "2026-12-02T13:46:14.000Z",
+   "emoji": "🔌",
+   "titre": "Jensen Huang reconnaît la contrebande de puces Nvidia vers la Chine",
+   "teaser": "Le PDG d'Nvidia, entendu au Sénat, admet que ses puces ont fait l'objet d'un trafic vers la Chine mais nie avoir été informé des risques.",
+   "contenu": "Jensen Huang a comparu devant la commission bancaire du Sénat américain pour répondre de la contrebande de puces Nvidia. Le PDG a reconnu l'existence du trafic, déclarant « j'aurais dû être plus prudent », tout en niant avoir eu connaissance de risques spécifiques. Il a précisé que l'entreprise Megaspeed, au cœur du scandale, n'avait elle-même pas fait passer de puces vers la Chine. Cette affaire, née d'un scandale d'adultère et d'espionnage interne, prend une dimension de sécurité nationale aux États-Unis. Huang a subi plusieurs heures d'audition, publique et privée, face aux législateurs américains.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+   "publishedAt": "2026-12-04T04:28:28.000Z",
+   "sujet": "Jensen Huang auditionné au Sénat sur la contrebande de puces vers la Chine",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🚌",
+      "emoji": "🔒",
       "titre": "Contexte",
-      "texte": "Flixbus domine le marché français du car longue distance depuis plusieurs années. Le secteur des autocars low-cost attire de nouveaux entrants cherchant à casser les prix."
+      "texte": "Nvidia, leader mondial des puces informatiques, est au cœur d'une affaire de sécurité nationale américaine. Les puces Nvidia sont stratégiques car elles sont essentielles pour l'intelligence artificielle et les capacités militaires."
      },
      {
-      "emoji": "🎯",
+      "emoji": "⚖️",
       "titre": "Ce qui s'est passé",
-      "texte": "Kombo, plateforme de réservation de transport, lance Kombo Bus en janvier 2027 avec 50 lignes couvrant plus de 80 villes françaises. Le service propose des bagages payants et des places sans écran pour une « digital detox »."
+      "texte": "Jensen Huang a témoigné devant le Sénat et a reconnu l'existence d'une contrebande de puces vers la Chine, en disant « j'aurais dû être plus prudent ». Il a nié connaître des risques spécifiques et affirmé que l'entreprise Megaspeed n'avait pas elle-même fait passer de puces."
      },
      {
       "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Cette arrivée pourrait renforcer la concurrence et offrir plus de choix aux voyageurs français. Les tarifs et conditions de service pourraient être revus à la baisse pour attirer des passagers."
+      "texte": "Cette affaire transforme un scandale interne en enjeu de sécurité nationale pour les États-Unis. Le témoignage public du PDG renforce la pression politique et médiatique sur Nvidia."
      },
      {
       "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Le succès commercial de Kombo Bus dès son lancement et sa capacité à étendre son réseau. La réaction tarifaire de Flixbus face à cette nouvelle concurrence."
+      "texte": "Les suites judiciaires et politiques de cette affaire pourraient affecter les opérations d'Nvidia. Trump et Warren affichent des positions divergentes sur les poursuites possibles."
      }
     ]
    }
   },
   {
-   "section": "politique",
-   "emoji": "🗳️",
-   "titre": "Présidentielle 2027 : Lisnard seul candidat de droite donné au second tour face à Le Pen",
-   "teaser": "Un sondage Ifop-Fiducial donne le maire de Cannes à 47% contre 53% pour la candidate du RN au second tour.",
-   "contenu": "Un sondage exclusif Ifop-Fiducial pour Le Figaro, LCI et Sud Radio publie pour la première fois un scénario de second tour où David Lisnard, candidat libéral, affronterait Marine Le Pen. Dans ce scénario, Lisnard obtiendrait 47% face aux 53% de la candidate du Rassemblement national. Cette hypothèse suppose que Lisnard soit le seul candidat de la droite et du centre au premier tour. Le candidat affirme son intention de gouverner seul et non avec Édouard Philippe.",
-   "source": "Le Figaro",
-   "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
-   "publishedAt": "2026-12-02T13:36:03.000Z",
+   "section": "economie",
+   "emoji": "📈",
+   "titre": "La banque centrale indienne relève les taux de 50 points face à l'inflation",
+   "teaser": "La RBI hausse ses taux plus que prévu pour combattre une inflation retail de 6,09% attendue élevée jusqu'à mi-2027.",
+   "contenu": "La Reserve Bank of India a relevé ses taux directeurs de 50 points de base, un mouvement plus agressif que celui anticipé par le marché. Cette décision intervient alors que l'inflation retail indienne a atteint 6,09% en octobre, un niveau que les économistes s'attendent à voir perdurer jusqu'à la mi-2027. La banque centrale cherche à contenir la hausse des prix malgré les défis macroéconomiques.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "publishedAt": "2026-12-04T04:46:16.000Z",
+   "sujet": "Banque centrale indienne relève les taux de 50 points de base face à l'inflation",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🗳️",
+      "emoji": "💹",
       "titre": "Contexte",
-      "texte": "La présidentielle française de 2027 oppose actuellement plusieurs candidats de droite et du centre. Marine Le Pen fait partie des favoris des sondages depuis plusieurs années."
+      "texte": "L'Inde fait face à une inflation persistante depuis plusieurs mois. La Reserve Bank of India utilise ses taux directeurs comme principal outil pour contrôler la hausse des prix."
      },
      {
       "emoji": "📊",
       "titre": "Ce qui s'est passé",
-      "texte": "Un sondage Ifop-Fiducial projette un second tour entre David Lisnard et Marine Le Pen, où Lisnard obtiendrait 47% contre 53% pour la candidate du Rassemblement national. Cette hypothèse suppose que Lisnard soit le seul candidat de droite-centre au premier tour."
+      "texte": "La banque centrale indienne a relevé ses taux de 50 points de base, un mouvement plus agressif que prévu par le marché. L'inflation retail indienne a atteint 6,09% en octobre."
      },
      {
-      "emoji": "🎪",
+      "emoji": "💰",
       "titre": "Impact",
-      "texte": "Ce scénario suggère une polarisation du débat politique autour de deux blocs. Lisnard affirme son intention de gouverner seul sans alliance avec Édouard Philippe."
+      "texte": "Cette hausse rend l'emprunt plus coûteux pour les entreprises et les particuliers, ce qui devrait ralentir l'économie mais aider à contrôler l'inflation."
      },
      {
-      "emoji": "👁️",
+      "emoji": "⏰",
       "titre": "À surveiller",
-      "texte": "L'évolution des sondages en 2027 et les alliances éventuelles entre candidats de droite et du centre. Les performances respectives de Lisnard et de Le Pen au premier tour."
+      "texte": "Les économistes s'attendent à ce que l'inflation perdure jusqu'à mi-2027. Les prochaines décisions de la banque centrale dépendront de l'évolution des prix."
      }
     ]
    }
   },
   {
    "section": "tech",
-   "emoji": "🤖",
-   "titre": "Ora lève $75M pour préparer le web à l'ère des agents IA",
-   "teaser": "Sequoia, Index et Bessemer soutiennent la jeune pousse valorisée à $435M, six mois après sa création.",
-   "contenu": "Ora, start-up spécialisée dans l'adaptation du web pour les agents d'intelligence artificielle, annonce une levée de $75 millions auprès de Sequoia, Index Ventures et Bessemer. L'entreprise affiche une valorisation de $435 millions seulement six mois après sa fondation. Elle collabore avec Google, Anthropic et OpenAI sur la recherche autour des agents IA. L'objectif est de rendre le web compatible avec de nouveaux modèles d'agents autonomes en préparation.",
-   "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "publishedAt": "2026-12-02T13:00:00.000Z",
+   "emoji": "⚠️",
+   "titre": "Bitcoin plonge sur craintes de menace post-quantique et IA",
+   "teaser": "Bitcoin atteint un plus bas de deux ans alors que la menace cryptographique post-quantique s'accélère avec l'IA et les alertes de la NSA.",
+   "contenu": "Bitcoin a chuté à son plus bas niveau depuis deux ans face aux inquiétudes liées aux menaces post-quantiques. La NSA, rejointe par les plus grandes entreprises technologiques, demande une accélération de la migration vers des systèmes de cryptographie résistants aux ordinateurs quantiques. Les récents résultats d'Anthropic et les décisions d'OpenAI sur l'entraînement de ses modèles amplifient l'urgence de cette transition. L'IA accélère la capacité à identifier les faiblesses cryptographiques existantes, créant un risque que les données volées aujourd'hui soient déchiffrées demain. Les équipes de cybersécurité font face à une explosion d'attaques assistées par l'IA.",
+   "source": "Frenchweb",
+   "lien": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "publishedAt": "2026-12-03T05:34:47.000Z",
+   "sujet": "Bitcoin chute sur craintes post-quantique liées à l'IA et la cryptographie",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🤖",
+      "emoji": "🔐",
       "titre": "Contexte",
-      "texte": "Les agents d'intelligence artificielle autonomes représentent une nouvelle génération d'IA capables de naviguer et d'interagir avec internet. Le web doit s'adapter à ces nouveaux usages."
+      "texte": "Les ordinateurs quantiques pourraient un jour casser les systèmes cryptographiques actuels. Les agences comme la NSA alertent sur la nécessité de migrer vers une cryptographie « post-quantique » résistante."
      },
      {
-      "emoji": "💵",
+      "emoji": "📉",
       "titre": "Ce qui s'est passé",
-      "texte": "Ora lève 75 millions de dollars auprès de Sequoia, Index Ventures et Bessemer pour adapter le web aux agents IA. La start-up atteint une valorisation de 435 millions de dollars seulement six mois après sa création et collabore avec Google, Anthropic et OpenAI."
+      "texte": "Bitcoin a chuté à son plus bas niveau depuis deux ans face aux craintes liées aux menaces post-quantiques et à l'IA. La NSA et les grandes entreprises technologiques demandent une accélération de la transition cryptographique."
      },
      {
-      "emoji": "🌐",
+      "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Cette levée de fonds accélère la préparation du web pour une nouvelle architecture d'agents autonomes. Les investisseurs majeurs misent sur cette adaptation comme enjeu clé de la prochaine décennie."
+      "texte": "Les données volées aujourd'hui avec des cryptages actuels pourraient être déchiffrées demain par l'IA ou les ordinateurs quantiques. Cette menace pèse sur les actifs numériques comme Bitcoin."
+     },
+     {
+      "emoji": "🤖",
+      "titre": "À surveiller",
+      "texte": "L'accélération des progrès en IA et en informatique quantique. Les entreprises doivent migrer rapidement vers des systèmes cryptographiques plus sûrs."
+     }
+    ]
+   }
+  },
+  {
+   "section": "politique",
+   "emoji": "🇺🇸",
+   "titre": "Trump soutient l'enquête contre Jensen Huang malgré leur alliance antérieure",
+   "teaser": "Le président Trump appuie une enquête parlementaire « forte, rigoureuse et concise » contre le PDG d'Nvidia, autrefois allié clé de son administration.",
+   "contenu": "Le président Trump a signalé son soutien à une investigation rigoureuse du Congrès contre Jensen Huang et Nvidia. Ce revirement est notable car le PDG d'Nvidia avait été un allié clé du camp Trump lors de son administration précédente. La décision de Trump reflète la gravité croissante de l'affaire de contrebande et de sécurité nationale.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "publishedAt": "2026-12-03T22:46:02.000Z",
+   "sujet": "Trump soutient investigation contre Jensen Huang malgré alliance antérieure",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤝",
+      "titre": "Contexte",
+      "texte": "Jensen Huang et Nvidia avaient des liens étroits avec l'administration Trump précédente. Les affaires de contrebande de technologies sensibles sont traitées comme des questions de sécurité nationale."
+     },
+     {
+      "emoji": "🔄",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le président Trump a signalé son soutien à une enquête rigoureuse du Congrès contre Jensen Huang et Nvidia, malgré leur alliance antérieure."
+     },
+     {
+      "emoji": "📰",
+      "titre": "Impact",
+      "texte": "Ce revirement politique montre que la sécurité nationale prime sur les alliances précédentes. Cela renforce la pression sur Nvidia et son PDG."
+     },
+     {
+      "emoji": "⚖️",
+      "titre": "À surveiller",
+      "texte": "Les positions de Trump concernant les poursuites pénales possibles contre Huang. Les enjeux politiques et les pressions partisanes peuvent influencer l'issue de l'affaire."
+     }
+    ]
+   }
+  },
+  {
+   "section": "politique",
+   "emoji": "⚖️",
+   "titre": "Warren envisage des poursuites pénales contre Huang pour faux témoignage",
+   "teaser": "La sénatrice Warren annonce son intention de discuter avec ses collègues d'une possible référence du PDG d'Nvidia au ministère de la Justice.",
+   "contenu": "Elizabeth Warren, principale démocrate de la commission bancaire du Sénat, a déclaré que Jensen Huang aurait menti au Congrès et devrait être poursuivi. Elle envisage de proposer à ses collègues une référence du PDG d'Nvidia au ministère de la Justice pour une éventuelle prosecution criminelle, escaladant significativement les enjeux de l'affaire.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "publishedAt": "2026-12-04T00:14:12.000Z",
+   "sujet": "Warren envisage poursuites pénales contre Huang pour témoignage mensonger",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "⚖️",
+      "titre": "Contexte",
+      "texte": "Le faux témoignage devant le Congrès est un crime fédéral grave aux États-Unis. Elizabeth Warren est une démocrate influente à la commission bancaire du Sénat."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "Ce qui s'est passé",
+      "texte": "Elizabeth Warren a déclaré que Jensen Huang aurait menti au Congrès et envisage de proposer une référence du PDG au ministère de la Justice pour une prosecution criminelle."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Cette escalade transforme l'affaire en risque pénal direct pour Jensen Huang. Une prosecution criminelle serait un tournant majeur pour Nvidia et son PDG."
      },
      {
       "emoji": "🔮",
       "titre": "À surveiller",
-      "texte": "Les premiers déploiements pratiques des agents IA et leur impact sur les modèles économiques du web. L'adoption des standards proposés par Ora par les principaux acteurs du web."
+      "texte": "La décision du ministère de la Justice de poursuivre ou non Jensen Huang. Les éléments de preuve du menace présenté devant le Congrès."
      }
     ]
    }
   }
  ],
- "ma": null,
- "savais": null,
+ "enbref": [
+  {
+   "texte": "Anthropic intègre l'indice Nasdaq-100 via le processus accéléré d'inclusion réservé aux nouvelles entrées.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+  },
+  {
+   "texte": "Moody's rétrograde Nike en A3, citant un redressement prolongé et une faiblesse persistante en Chine.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
+  },
+  {
+   "texte": "Des banques américaines partagaient les numéros de sécurité sociale de clients avec Reddit et X à des fins publicitaires.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+  },
+  {
+   "texte": "Le spécialiste de l'inférence Baseten lève 3 milliards de dollars à 30 milliards de valorisation en seulement six mois.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Jensen Huang auditionné au Sénat sur la contrebande de puces vers la Chine",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Audition majeure du PDG de Nvidia devant le Sénat américain sur un scandale impliquant export de puces, sécurité nationale et espionnage présumé. Conséquences directes pour Nvidia, les marchés tech et",
+    "placement": "principal"
+   },
+   {
+    "label": "Anthropic rejoint l'indice Nasdaq-100 avec accélération post-IPO",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Inclusion rapide d'Anthropic au Nasdaq-100 suite à son IPO récente. Fait mineur d'indexation mais signe de sa consolidation boursière dans les géants tech.",
+    "placement": "bref"
+   },
+   {
+    "label": "Baseten lève 3 milliards à 30 milliards de valorisation en 6 mois",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Levée massive pour startup d'inférence IA avec doublement de valorisation en 6 mois. Trend important du financement de l'IA mais acteur moins connu que les géants.",
+    "placement": "bref"
+   },
+   {
+    "label": "T. Rowe Price lève 880 millions pour investir dans grandes startups pré-IPO",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fonds historique de gestion de fortune diversifie dans le VC avec 880 M$. Signal de mainstream du financement de startups type Anthropic et Databricks.",
+    "placement": null
+   },
+   {
+    "label": "Banque centrale indienne relève les taux de 50 points de base face à l'inflation",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision majeure d'une banque centrale du G20 face à inflation élevée (6,09%). Impact direct sur les marchés émergents et les taux mondiaux.",
+    "placement": "principal"
+   },
+   {
+    "label": "Moody's rétrograde Nike suite à redressement prolongé et faiblesse en Chine",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Dégradation de notation d'une blue-chip mondiale suite à difficultés opérationnelles et géographiques. Signal sur la consommation et la Chine.",
+    "placement": "bref"
+   },
+   {
+    "label": "Victoria's Secret abandonne sa marque Adore Me pour se recentrer",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Restructuration secondaire d'une marque dans un groupe retail. Fait mineur de réallocation stratégique.",
+    "placement": null
+   },
+   {
+    "label": "Bitcoin chute sur craintes post-quantique liées à l'IA et la cryptographie",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Bitcoin atteint un plus bas de 2 ans suite à annonces NSA sur migration cryptographique post-quantique et risques décryptage rétroactif. Impact direct sur les cryptos et la sécurité informatique mondi",
+    "placement": "principal"
+   },
+   {
+    "label": "Trump soutient investigation contre Jensen Huang malgré alliance antérieure",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Revirement politique majeur: Trump, allié de Huang, soutient enquête contre lui. Crédibilité de Huang endommagée, tensions avec administration Trump. Impact sur Nvidia et la géopolitique tech.",
+    "placement": "principal"
+   },
+   {
+    "label": "Warren envisage poursuites pénales contre Huang pour témoignage mensonger",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Responsable démocrate majeure envisage renvoi à la Justice pour perjure. Escalade juridique et reputationnelle sérieuse pour Nvidia et son PDG.",
+    "placement": "principal"
+   },
+   {
+    "label": "OPEC menacée par départ Émirats et doutes irakiens sur sa valeur",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Continuation de fragmentation du cartel post-départ Émirats. Impact sur pétrole et géopolitique énergétique mais pas de décision majeure neuve.",
+    "placement": null
+   },
+   {
+    "label": "Europe accélère intégration calcul IA et mutualisation (EFAI, MISTRAL)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Initiative européenne continu sur souveraineté IA et infrastructure calcul. Stratégie structurelle importante mais pas annonce majeure neuve.",
+    "placement": null
+   },
+   {
+    "label": "Trump et Warsh discutent économie avant réunion de la Fed",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Signal faible de communication politique avant Fed. Pas de décision ou fait nouveau officiel.",
+    "placement": null
+   },
+   {
+    "label": "Nombre de milliardaires atteint record avec 20 trillions de fortune totale",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Statistique annuelle d'UBS sur wealth. Fait informatif mais sans conséquence opérationnelle majeure.",
+    "placement": null
+   },
+   {
+    "label": "Freestyle.com rachète Finstart et renforce présence en finance",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Petite acquisition de plateforme freelance française. M&A secondaire sans impact structurel.",
+    "placement": null
+   },
+   {
+    "label": "YouTube paiera 415 millions pour diffuser les Oscars en multiyears",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Contrat médias pour événement majeur mais montant inférieur à Disney. Deal secondaire de média/divertissement.",
+    "placement": null
+   },
+   {
+    "label": "Risques cyberattaque explosent avec IA assistée et urgence crypto post-quantique",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Trend d'IA assistant cyberattaques et urgence migration post-quantique. Sujet récurrent mais amplification continue.",
+    "placement": null
+   },
+   {
+    "label": "Banques USA partagent numéros SS avec Reddit et X pour publicité",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fuite de données personnelles massives via ad tech. Risque de régulation et de réputation pour banques.",
+    "placement": "bref"
+   },
+   {
+    "label": "Tesla et SpaceX n'envisagent pas de fusion court terme",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Dénégation de rumeur de fusion. Pas de transaction réelle ni annonce majeure.",
+    "placement": null
+   },
+   {
+    "label": "Divers (politique intérieure France, émissions tech, littérature, école)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Contenu non pertinent: campagne présidentielle française, débats internes PS/droite, émissions de télévision d'archive, conseils de communication, faits divers politiques mineurs, divertissement.",
+    "placement": null
+   },
+   {
+    "label": "Géopolitique: Ukraine flotte fantôme, Estonie, Kaliningrad, Finlande-Poutine",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Tensions géopolitiques Europe-Russie-Ukraine continu avec conférence Paris sur flotte. Important pour contexte mais pas impact économique immédiat neuf.",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
  "profile": "finance",
- "date": "2026-12-02",
- "_date": "2026-12-02",
- "generatedAt": "2026-12-02T13:52:34.690Z",
- "sourceCount": 18,
- "costUSD": 0.0205
+ "date": "2026-12-04",
+ "_date": "2026-12-04",
+ "generatedAt": "2026-12-04T04:54:56.985Z",
+ "sourceCount": 58,
+ "costUSD": 0.0386
 }
