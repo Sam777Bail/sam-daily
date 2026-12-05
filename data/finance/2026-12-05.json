@@ -1,0 +1,517 @@
+{
+ "titre": "Emploi USA chute, TSMC investit 265 Md$ en Arizona",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "economie",
+   "emoji": "📊",
+   "titre": "Emploi USA s'effondre en novembre : 6 000 destructions contre 90 000 attendus",
+   "teaser": "L'économie américaine a détruit 6 000 emplois en novembre, contre une création de 90 000 prévue, choquant les marchés.",
+   "contenu": "Le rapport sur l'emploi américain de novembre a déjoué les attentes en enregistrant une baisse de 6 000 postes au lieu d'une hausse de 90 000 attendue. Ce résultat contraste avec les signaux antérieurs de stabilité du marché du travail, bien que le taux de chômage ait légèrement baissé. Les rendements des obligations à 10 ans ont reculé suite à cette mauvaise surprise. Ces chiffres compliquent la situation pour la Réserve fédérale à l'approche de sa prochaine décision de taux. Cette faiblesse inattendue du marché de l'emploi pourrait influencer la stratégie monétaire des semaines à venir.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-04T14:59:42.000Z",
+   "sujet": "Emploi USA novembre chute de 6000 contre +90000 attendu",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "📊",
+      "titre": "Contexte",
+      "texte": "Le marché du travail américain est suivi de près car il influence les décisions de la Réserve fédérale sur les taux d'intérêt. Les analystes s'attendent généralement à une création nette d'emplois chaque mois."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le rapport de novembre a enregistré une perte de 6 000 postes au lieu d'une hausse de 90 000 attendue. Le taux de chômage a légèrement baissé malgré cette destruction d'emplois, et les rendements des obligations à 10 ans ont reculé."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Cette mauvaise surprise complique la situation pour la Réserve fédérale avant sa prochaine décision de taux. Elle pourrait pousser les banquiers centraux à ajuster leur stratégie monétaire."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "La prochaine annonce de politique monétaire de la Réserve fédérale sera décisive. Les rapports d'emploi des prochains mois diront si cette faiblesse est temporaire ou durable."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "🤖",
+   "titre": "Trump défend Jensen Huang, qualifie les puces de « arme la plus puissante »",
+   "teaser": "Le président Trump soutient le PDG de Nvidia après son audition au Sénat, tandis que les tensions géopolitiques autour des exports de puces s'intensifient.",
+   "contenu": "Donald Trump a défendu Jensen Huang jour après son audition musclée au Congrès, déclarant que les puces sont « l'arme la plus puissante du monde » et qu'Huang doit être protégé. Cette prise de position intervient alors que les législateurs scrutent les contrôles d'exportation américains de semi-conducteurs et les relations commerciales avec la Chine. Le sénateur Kevin Cramer a reproché à Huang de jouer trop « cosy » avec Pékin et de minimiser les risques liés aux affaires en Chine. Huang est également impliqué dans une controverse concernant une relation avec une suspecte d'espionnage chinois, cadre chez Megaspeed, client de Nvidia. Il devra témoigner lors d'une audition à huis clos de la Commission du Renseignement de la Chambre le 10 décembre.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "publishedAt": "2026-12-04T18:52:15.000Z",
+   "sujet": "Trump défend Jensen Huang après audition Sénat, appelle puces 'arme'",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🛡️",
+      "titre": "Contexte",
+      "texte": "Les États-Unis contrôlent étroitement l'export de puces avancées vers la Chine pour des raisons de sécurité nationale. Nvidia est le leader mondial des puces pour l'IA et fait l'objet d'un scrutin politique intense."
+     },
+     {
+      "emoji": "🎤",
+      "titre": "Ce qui s'est passé",
+      "texte": "Trump a défendu Jensen Huang après son audition au Congrès, qualifiant les puces d'« arme la plus puissante du monde ». Le sénateur Cramer a reproché à Huang d'être trop proche de la Chine et de minimiser les risques commerciaux. Huang doit témoigner à huis clos le 10 décembre."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Cette controverse crée une pression politique sur Nvidia concernant ses activités en Chine. Huang fait face à des questions sur sa gestion des risques de sécurité nationale."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "L'audition à huis clos du 10 décembre et ses conclusions. Les implications pour les restrictions commerciales entre Nvidia et la Chine."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🏭",
+   "titre": "TSMC investit 100 Md$ supplémentaires en Arizona, portant le total à 265 Md$",
+   "teaser": "Le géant taïwanais des puces renforce son engagement aux États-Unis avec un mégaprojet de production de semi-conducteurs avancés.",
+   "contenu": "TSMC a annoncé 100 milliards de dollars supplémentaires pour son nouveau site de fabrication en Arizona, portant l'investissement total à 265 milliards de dollars. Ce campus, lancé en 2020, comprendra plusieurs usines de puces et devrait employer à terme plus de 18 000 personnes. L'investissement vise à permettre aux États-Unis de produire des semi-conducteurs très avancés sur son sol. L'annonce a été faite en présence du président Trump et du ministre du Commerce Howard Lutnick lors d'une cérémonie de mise en chantier. Cette décision reflète la forte demande mondiale de puces et la volonté de localiser la production aux États-Unis.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/le-plus-important-investissement-industriel-de-l-histoire-americaine-tsmc-annonce-100-milliards-de-dollars-d-investissements-supplementaires-dans-un-immense-campus-de-800-hectares_AV-202612050216.html",
+   "publishedAt": "2026-12-05T10:02:36.000Z",
+   "sujet": "TSMC annonce 100 milliards supplémentaires en Arizona, total 265 Md$",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏭",
+      "titre": "Contexte",
+      "texte": "Les États-Unis cherchent à réduire sa dépendance aux puces produites à l'étranger, notamment à Taïwan. TSMC est le plus grand fabricant de puces au monde."
+     },
+     {
+      "emoji": "💰",
+      "titre": "Ce qui s'est passé",
+      "texte": "TSMC a annoncé 100 milliards de dollars supplémentaires pour son site en Arizona, portant l'investissement total à 265 milliards de dollars. L'annonce a eu lieu en présence de Trump et du ministre du Commerce Lutnick lors d'une cérémonie de mise en chantier."
+     },
+     {
+      "emoji": "🇺🇸",
+      "titre": "Impact",
+      "texte": "Cet investissement massif permet aux États-Unis de produire des puces très avancées localement et créera plus de 18 000 emplois. Il renforce l'autonomie technologique du pays."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Le calendrier de construction du campus en Arizona et l'atteinte des objectifs d'emploi. La capacité de TSMC à se positionner comme alternative à la production taïwanaise."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "💰",
+   "titre": "OpenAI stagne à 50 Md$ de revenus annuels, brûlera 45 Md$ en 2026",
+   "teaser": "OpenAI perd beaucoup plus d'argent que ses concurrents et doit accélérer la croissance des revenus avant son entrée en Bourse prévue.",
+   "contenu": "OpenAI aurait enregistré un stagnation de ses revenus au dernier trimestre, stabilisés à environ 50 milliards de dollars annualisés, selon les rapports. La société devrait brûler 45 milliards de dollars de trésorerie en 2026, surpassée par son concurrent Anthropic en termes de rentabilité. Sam Altman et son équipe ont exhorté les salariés à « se pencher sur les pressions » d'une entreprise publique en anticipation d'une possible entrée en Bourse majeure l'année prochaine. OpenAI a également signalé des problèmes de facturation liés à ses deux nouveaux modèles frontière. La pression pour augmenter les revenus s'accélère avant l'IPO attendue.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/open-ai-va-bruler-45-milliards-de-dollars-de-tresorerie-en-2026-depasse-par-anthropic-le-createur-de-chat-gpt-presse-ses-salaries-de-faire-grossir-les-revenus_AD-202612050218.html",
+   "publishedAt": "2026-12-05T10:05:06.000Z",
+   "sujet": "OpenAI revenue stagnation 50Md$ annualisé, brûlera 45Md$ tréso 2026",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "OpenAI est le leader de l'IA générative avec ChatGPT, mais elle dépense énormément pour former et opérer ses modèles. Une entrée en Bourse est attendue pour augmenter son financement."
+     },
+     {
+      "emoji": "📊",
+      "titre": "Ce qui s'est passé",
+      "texte": "OpenAI aurait stabilisé ses revenus à environ 50 milliards de dollars annualisés en fin de trimestre, sans croissance. La société prévoit de brûler 45 milliards de dollars de trésorerie en 2026 et rencontre des problèmes de facturation sur ses nouveaux modèles."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "OpenAI fait face à une pression accrue pour améliorer sa rentabilité avant l'IPO prévue. Son rival Anthropic serait plus rentable, ce qui pourrait affecter sa valorisation."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "L'IPO attendue en 2026 et la réaction du marché à sa trajectoire de rentabilité. L'évolution des revenus et de la consommation des modèles d'IA."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Wall Street lance le trading continu 24h/24 dès dimanche sur cinq bourses américaines, dont le Nasdaq.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "Nvidia reconnaît dans un dossier SEC que ses dirigeants sont responsables du retard de son rapport trimestriel, évoquant un problème de « tone at the top ».",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "texte": "Le Rassemblement national se déclare prêt à laisser passer le projet de budget 2027 via l'article 49.3, à condition que de nouvelles mesures d'économies soient précisées.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html"
+  },
+  {
+   "texte": "L'OCDE relève ses perspectives de croissance pour le Royaume-Uni mais alerte sur les risques d'inflation liés aux coûts énergétiques plus élevés.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Emploi USA novembre chute de 6000 contre +90000 attendu",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Donnée macro majeure démentant la stabilité du marché du travail américain, crucial pour les décisions de la Fed et l'orientation des taux ; surprise négative de forte ampleur",
+    "placement": "principal"
+   },
+   {
+    "label": "Trump défend Jensen Huang après audition Sénat, appelle puces 'arme'",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Rebondissement majeur sur scandale Huang-Megaspeed-Chine; audition fermée prévue déc 10; clarifications sur clearance de sécurité; impacts directs sur Nvidia, export controls, et géopolitique tech-US-",
+    "placement": "principal"
+   },
+   {
+    "label": "TSMC annonce 100 milliards supplémentaires en Arizona, total 265 Md$",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Plus grand investissement industriel USA en semi-conducteurs; signal majeur sur souveraineté chips, supply chain USA, réaction aux pressions Trump sur Made in USA; annoncer coïncide avec discours Trum",
+    "placement": "principal"
+   },
+   {
+    "label": "OpenAI revenue stagnation 50Md$ annualisé, brûlera 45Md$ tréso 2026",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal critique avant IPO attendue 2027: OpenAI perd beaucoup plus qu'Anthropic (nouveau Nasdaq-100), dépendant fortement de billings frontier models; pression interne accrue sur revenus vs croissance",
+    "placement": "principal"
+   },
+   {
+    "label": "Wall Street lance trading 24h/24 dès dimanche sur 5 bourses US",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Changement opérationnel majeur pour Nasdaq et autres exchanges; impact sur patterns de liquidité, arbitrage international, horaires traders; moins immédiat que macro mais structurel",
+    "placement": "bref"
+   },
+   {
+    "label": "Nvidia retard rapport trimestriel blâme 'tone at the top' selon SEC",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Révélation embarrassante post-audition: Nvidia cite problèmes de gouvernance interne pour expliquer retard filings; renforce questions sur credibilité Huang et risques de compliance",
+    "placement": "bref"
+   },
+   {
+    "label": "STMicroelectronics rachète PIC Advanced pour connexions optiques IA",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Deal M&A focused sur infrastructure IA (optique), acteur européen (STM) renforce position; secondaire vs TSMC/Nvidia mais illustre consolidation secteur IA",
+    "placement": null
+   },
+   {
+    "label": "Bitcoin face course contre menace quantique, accord communauté urgent",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Sujet quantique déjà traité hier (2026-12-04), analyse ici plus détaillée sur gouvernance décentralisée vs urgence technique; pas de nouveau fait majeur aujourd'hui",
+    "placement": null
+   },
+   {
+    "label": "Budget 2027 France RN prêt laisser passer via article 49.3",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal politique sur gouvernance budgétaire française; RN accepte pas censurer projet Lecornu; impact sur stabilité fiscale et dépenses publiques mais moins immédiat que US macro",
+    "placement": "bref"
+   },
+   {
+    "label": "OECD améliore perspective croissance UK mais alerte risques inflation",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Données macro UK: coûts énergétiques et volatilité météo pèsent sur 2027; pertinent pour stratégies géopolitiques Europe mais moins critères que emploi USA",
+    "placement": "bref"
+   },
+   {
+    "label": "Indices trésor USA baissent après surprise chute emploi novembre",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Corollaire direct du choc emploi; impacts les trajectoires taux Fed; observable et attendu mais dérivé du sujet principal",
+    "placement": null
+   },
+   {
+    "label": "Nvidia actions chutent, préoccupations IA et marchés US ralentissent",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Mouvement marché conséquence de scandale Huang et sentiment IA; observable via prix mais pas nouveau fait fondamental aujourd'hui",
+    "placement": null
+   },
+   {
+    "label": "OpenAI restreint évaluateurs indépendants en labo",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Détail operational sur governance évaluation OpenAI; secondaire pour investisseurs vs revenus et IPO",
+    "placement": null
+   },
+   {
+    "label": "Europe investit 700 Millions pour attirer retenir chercheurs",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Programme annoncé EU compétitivité talent; important long terme mais généralement annonce sans détails transactions/impact immédiat",
+    "placement": null
+   },
+   {
+    "label": "État France flèche 130 Millions IA cybersécurité deux appels projets",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce politique France financement IA; secondaire, peu d'impact marché immédiat, détails mineurs",
+    "placement": null
+   },
+   {
+    "label": "Jaguar Type 01 luxe électrique 160k€ dévoilée",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Lancement produit Jaguar transition électrique; pertinent pour auto mais produit spécifique, pas signal strategy ou marché large",
+    "placement": null
+   },
+   {
+    "label": "Lactalis augmente prix lait +14,3€/1000L pour éleveurs 2027",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce pricing agribusiness France; secteur spécifique, peu d'impact macro ou portefeuille large",
+    "placement": null
+   },
+   {
+    "label": "Inde clarté fiscale investisseurs startup après débâcle Tiger Global",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision fiscale Inde améliore cadre; pertinent pour VC/PE emerging mais secondaire vs marchés majeurs",
+    "placement": null
+   },
+   {
+    "label": "Trump nomme Michael Waltz press secretary Maison Blanche",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Nomination personnel Maison Blanche sans impact économique/marchés direct",
+    "placement": null
+   },
+   {
+    "label": "John Bolton ancien conseiller Trump condamné 6 mois prison infos défense",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Affaire juridique politique US intérieure, sans impact marchés",
+    "placement": null
+   },
+   {
+    "label": "Cyberattaque sites pensions état enfants Royaume-Uni restauration",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Incident cyber infra UK; important opérationnel mais pas signal marché",
+    "placement": null
+   },
+   {
+    "label": "Présidentielle 2027 France gauche meetings Mélenchon vs Glucksmann",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Politique intérieure France campagne; repris plusieurs médias mais sondages/meetings sans impact économique direct",
+    "placement": null
+   },
+   {
+    "label": "Agression élue PS Clichy-la-Garenne hospitalisée violence politique",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Fait divers politique France, incident sécurité local sans impact économique",
+    "placement": null
+   },
+   {
+    "label": "Canons français banquets Vannes risques troubles sécurité manifestants",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement local/sécurité France, polémiques sans portée économique",
+    "placement": null
+   },
+   {
+    "label": "Ukraine pourchasse Russes Afrique Libye Soudan Mali Nigeria",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Géopolitique conflit Ukraine extensif intéressant mais sans impact immédiat énergie/chaînes approvisionnement majeurs",
+    "placement": null
+   },
+   {
+    "label": "Chine plus hautes émissions carbone aussi leader export vert tech",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Analyse macro Chine paradoxe carbone/green; observation sans nouveau fait ou décision",
+    "placement": null
+   },
+   {
+    "label": "Gambie présidentielle 5 décembre ombre ex-dictateur Jammeh",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Election locale Afrique, contexte historique politique sans impact marchés",
+    "placement": null
+   },
+   {
+    "label": "Imane Khelif boxeuse JO 2024 débuts pro décembre reportage entraînement",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Sujet sports people, reportage human interest sans pertinence économique",
+    "placement": null
+   },
+   {
+    "label": "Jean-Jacques Goldman apparition Téléthon 2026 Grammy Award tombola",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fait divers people entertainment France, sans intérêt économique",
+    "placement": null
+   },
+   {
+    "label": "Yo messenger 2014 reboot chiffré widgets nostalgie internet",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Tech anecdote app curiosité historique, produit mineur sans impact marché",
+    "placement": null
+   },
+   {
+    "label": "Amazon layoffs Goodreads engineering équipe partielle peurs abandon",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Restructuration produit Amazon secondaire, rumeur et peurs sans confirmation stratégie groupe",
+    "placement": null
+   },
+   {
+    "label": "Espagne migrants emploi perds permis après victoire droite Vox",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Politique intérieure Espagne migration emploi; observable mais sans transaction/décision financière majeure",
+    "placement": null
+   },
+   {
+    "label": "BCE Philip Lane décennie gouvernance fiscale EU institutions indépendantes",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Discours BCE sur cadre governance; contenu intemporel opinions sans faits nouveaux",
+    "placement": null
+   },
+   {
+    "label": "GfG France systèmes détection gaz groupe familial allemand interview",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Interview partenaire PME spécialiste secteur niche, contenu promotionnel",
+    "placement": null
+   },
+   {
+    "label": "Multivac France conditionnement agro pharma machines entretien interview",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Interview partenaire PME secteur packaging, contenu promotionnel BFM",
+    "placement": null
+   },
+   {
+    "label": "CNBC nomination femmes leaders transformant affaires 2027 Changemakers",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Appel nominations liste événement annuel CNBC, contenu intemporel",
+    "placement": null
+   },
+   {
+    "label": "Cédric Villani IA mathématiques conquête discipline résolution problèmes",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Opinion expertise Fields médailliste IA math; contenu analyse sans fait nouveau officiel",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-05",
+ "_date": "2026-12-05",
+ "generatedAt": "2026-12-05T11:21:32.848Z",
+ "sourceCount": 54,
+ "costUSD": 0.0448
+}
