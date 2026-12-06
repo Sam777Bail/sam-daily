@@ -1,0 +1,296 @@
+{
+ "titre": "OpenAI et Anthropic alertent sur des failles cryptographiques découvertes",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": {
+  "fait": "La part des salaires dans la richesse produite aux États-Unis s'établit à 49,6%, son plus bas niveau depuis 1929",
+  "source": "Bureau of Economic Analysis / Wall Street Journal"
+ },
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "tech",
+   "emoji": "🔐",
+   "titre": "OpenAI et Anthropic découvrent des failles cryptographiques, pas de menace immédiate",
+   "teaser": "Les deux géants de l'IA ont trouvé des failles dans la cryptographie protégeant Internet en testant de nouveaux modèles.",
+   "contenu": "OpenAI et Anthropic ont publié une déclaration conjointe révélant que leurs chercheurs ont découvert séparément des faiblesses dans certains systèmes de cryptographie utilisés sur Internet. Ces vulnérabilités ont suscité des inquiétudes auprès des agences fédérales de sécurité. Les deux entreprises accélèrent leurs efforts pour prévenir les attaques cryptographiques. Selon leurs assessments, ces failles ne constituent pas une menace immédiate, mais nécessitent une vigilance renforcée.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "publishedAt": "2026-12-05T20:22:40.000Z",
+   "sujet": "OpenAI et Anthropic découvrent failles cryptographie, pas menace immédiate",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🔐",
+      "titre": "Contexte",
+      "texte": "La cryptographie sécurise les données sur Internet depuis des décennies. Des failles dans ces systèmes pourraient théoriquement permettre à des acteurs malveillants d'accéder à des informations confidentielles."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "Ce qui s'est passé",
+      "texte": "OpenAI et Anthropic ont découvert séparément des faiblesses dans certains systèmes cryptographiques et ont publié une déclaration conjointe. Les deux entreprises accélèrent leurs efforts pour prévenir les attaques, mais jugent qu'il n'y a pas de menace immédiate."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Les agences fédérales de sécurité se sont inquiétées de ces découvertes. Une vigilance renforcée est nécessaire pour protéger les systèmes actuels."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les annonces des solutions mises en place par OpenAI et Anthropic pour renforcer la cryptographie. L'évolution de la position des agences fédérales sur le sujet."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "📊",
+   "titre": "Aux États-Unis, les salaires chutent à moins de 50% de la richesse produite",
+   "teaser": "Pour la première fois depuis 1929, les travailleurs américains captent moins de la moitié du PIB généré.",
+   "contenu": "Selon les chiffres du Bureau of Economic Analysis relayés par le Wall Street Journal, la part des salaires dans la richesse produite aux États-Unis s'établit désormais à 49,6%, un plus bas historique depuis 1929. Cette chute reflète l'impact des progrès technologiques qui augmentent la productivité tout en réduisant les besoins en main-d'œuvre. Ce recul interroge sur la répartition des gains de productivité dans l'économie américaine. Les salariés captent donc désormais moins que la moitié de la richesse qu'ils contribuent à créer.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/ce-n-etait-pas-arrive-depuis-1929-les-travailleurs-americains-captent-desormais-moins-de-la-moitie-de-la-richesse-produite-aux-etats-unis_AN-202612060173.html",
+   "publishedAt": "2026-12-06T10:03:38.000Z",
+   "sujet": "Part des salaires dans richesse USA chute à 49,6%, plus bas depuis 1929",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "💼",
+      "titre": "Contexte",
+      "texte": "Depuis le début de l'industrialisation, les salaires et les profits se partagent les gains de productivité économique. Cet équilibre a varié selon les périodes."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "La part des salaires dans la richesse produite aux États-Unis est tombée à 49,6%, un niveau le plus bas depuis 1929. Cette baisse reflète l'impact des progrès technologiques qui augmentent la productivité tout en réduisant les besoins en main-d'œuvre."
+     },
+     {
+      "emoji": "😟",
+      "titre": "Impact",
+      "texte": "Les salariés captent désormais moins de la moitié de la richesse qu'ils créent. Cette situation soulève des questions importantes sur la répartition équitable des gains de productivité."
+     },
+     {
+      "emoji": "🔮",
+      "titre": "À surveiller",
+      "texte": "Les politiques gouvernementales en matière de fiscalité et de redistribution. Les réactions des syndicats et des mouvements sociaux face à cette tendance historique."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "🤐",
+   "titre": "Jensen Huang dit 'je ne me souviens pas' 138 fois au Congrès",
+   "teaser": "Le PDG de Nvidia a répondu 'je ne me souviens pas' 138 fois lors de son audition fermée devant le Sénat.",
+   "contenu": "Selon les transcriptions de son audition à huis clos, Jensen Huang, PDG de Nvidia, a déclaré 'I do not recall' 138 fois et 'I don't know' plus de 120 fois. Il n'a pas pu se souvenir de détails clés concernant Megaspeed, un élément central de l'enquête parlementaire. Cette performance a suscité des préoccupations dans la communauté de l'IA open-source, que Huang a longtemps soutenue. Le scandale pourrait affecter l'avenir de cette approche technologique stratégique.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "publishedAt": "2026-12-05T16:45:11.000Z",
+   "sujet": "Jensen Huang dit 'je ne me souviens pas' 138 fois à audition Sénat",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏢",
+      "titre": "Contexte",
+      "texte": "Les PDG des grandes entreprises technologiques sont régulièrement auditionnés par le Congrès sur leurs pratiques commerciales et leurs impacts. Jensen Huang dirige Nvidia, l'une des plus grandes entreprises de semi-conducteurs."
+     },
+     {
+      "emoji": "🎤",
+      "titre": "Ce qui s'est passé",
+      "texte": "Lors d'une audition à huis clos, Jensen Huang a déclaré 'je ne me souviens pas' 138 fois et 'je ne sais pas' plus de 120 fois. Il n'a pas pu se rappeler de détails clés concernant Megaspeed, un élément central de l'enquête."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Le scandale suscite des préoccupations dans la communauté de l'IA open-source, que Huang soutient depuis longtemps. Cette performance en audition pourrait affecter sa crédibilité et celle de Nvidia."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "À surveiller",
+      "texte": "Les suites de cette audition et les possibles sanctions ou enquêtes complémentaires. L'impact sur le soutien de Huang à l'approche open-source en intelligence artificielle."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Mercedes et ses syndicats s'accordent sur 2,5 heures de travail supplémentaire par semaine sans augmentation salariale pour éviter la fermeture d'usines en Allemagne.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/industries/les-salaries-travailleront-2-5-heures-en-plus-par-semaine-sans-remuneration-supplementaire-pour-eviter-la-fermeture-d-usines-mercedes-et-les-syndicats-s-accordent_AV-202612060187.html"
+  },
+  {
+   "texte": "YouTube exclut les contenus musicaux entièrement générés par IA des revenus d'abonnement, limitant leur monétisation.",
+   "source": "Frenchweb",
+   "lien": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+  },
+  {
+   "texte": "Trump signe une loi accélérant les permis fédéraux pour les projets énergétiques, réduisant les délais réglementaires.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+  },
+  {
+   "texte": "Les ventes de smartphones et de PC devraient atteindre en 2027 leurs plus bas niveaux respectifs depuis 15 et 20 ans.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/video-les-ventes-de-smartphones-et-de-pc-prevues-au-plus-bas-depuis-15-et-20-ans-en-2027_VN-202612060075.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "OpenAI et Anthropic découvrent failles cryptographie, pas menace immédiate",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Annonce officielle conjointe de deux géants de l'IA sur vulnérabilités cryptographiques découvertes lors de tests; impact direct sur sécurité internet et confiance vis-à-vis des IA, sujet central pour",
+    "placement": "principal"
+   },
+   {
+    "label": "Mercedes accord syndicats: 2,5h travail supplémentaire sans augmentation salaire",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accord majeur en Allemagne évitant fermetures d'usines; impact sur compétitivité automobile européenne et coûts de production, intéresse les investisseurs en auto mais secondaire pour finance globale.",
+    "placement": "bref"
+   },
+   {
+    "label": "YouTube exclut musique entièrement générée par IA des revenus abonnement",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision de la plus grande plateforme vidéo mondiale sur monétisation IA; signal régulateur important pour secteur créateur et tech, mais impact financier limité au segment musique.",
+    "placement": "bref"
+   },
+   {
+    "label": "Part des salaires dans richesse USA chute à 49,6%, plus bas depuis 1929",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Donnée macro majeure révélant déséquilibre profond économie USA; impact sur consommation, inégalités, stabilité politico-économique; signal fort pour allocation actifs et perspectives croissance.",
+    "placement": "principal"
+   },
+   {
+    "label": "Jensen Huang dit 'je ne me souviens pas' 138 fois à audition Sénat",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Suivi majeur du dossier Huang: transcription révèle lacunes mémoire sur Megaspeed et détails clés; alimente craintes investisseurs sur intégrité Nvidia et gouvernance; préoccupe communauté open-source",
+    "placement": "principal"
+   },
+   {
+    "label": "Nvidia retard 10-Q ajout à anxiété investisseurs sur cohérence témoignage",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite de l'affaire Huang (mentionnée hier); retard 10-Q existant mais nouvel angle: vérification cohérence avec témoignage, renforce doutes investisseurs sur crédibilité.",
+    "placement": null
+   },
+   {
+    "label": "Trump signe loi accélération projets énergétiques, déréglementation permis",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision politique majeure affectant timeline et coûts projets énergie USA; impact sur utilities, hydrocarbures, énergie renouvelable; bénéfice notamment pour energy sector et consommateurs.",
+    "placement": "bref"
+   },
+   {
+    "label": "Bitcoin chute sous 41000$ en un mois, peurs cryptographie post-quantique",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suivi majeur de la baisse Bitcoin (mentionnée hier sur peurs quantiques); nouvelle donnée: franchissement 41000$, baisse 50% en mois; signal critique pour crypto et risque systémique perçu.",
+    "placement": null
+   },
+   {
+    "label": "Ventes smartphones prévues au plus bas depuis 15 ans, PC depuis 20 ans en 2027",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Prévision sectorielle marquée pour device makers (Apple, Samsung, HP, Dell) et chaîne approvisionnement; signal faiblesse demande tech grand public 2027 mais fondée sur prévisions.",
+    "placement": "bref"
+   },
+   {
+    "label": "Crédit Agricole alerte: nouvelle régulation pourrait faire disparaître crédits taux fixe",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Alerte secteur bancaire français sur régulation entrant en conflit avec modèle commercial français spécifique; impact pour banques, immobilier et emprunteurs français, secondaire pour globaux.",
+    "placement": null
+   },
+   {
+    "label": "AI change marché travail: embauche, recherche emploi, productivité",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Analyse large sur impact IA-travail sans fait neuf marquant; utile contexte mais opinion/analyse, pas décision ou donnée hard.",
+    "placement": null
+   },
+   {
+    "label": "Cyberattaques secteur santé: données patientes sensibles compromise",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Trend 2026 sur breaches healthcare, pas événement spécifique nouveau; impact réglementaire et risque reputationnel pour healthtech et assureurs.",
+    "placement": null
+   },
+   {
+    "label": "Limitation bourses études supérieures dissuade carrières santé USA",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Provision loi budget USA affectant emprunts étudiants; impact structurel potentiel santé mais spécifique segment étudiant, secondaire.",
+    "placement": null
+   },
+   {
+    "label": "Marine Le Pen rencontre Giorgia Meloni à Rome pour alliance européenne",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement politique France-Italie majeur: stratégie alliances pré-présidentielle; conversation au niveau élites financières/politiques sur impacts élection française 2027 potentielle.",
+    "placement": null
+   },
+   {
+    "label": "Nidal Hasan exécuté par peloton à Fort Hood pour attentat 2009",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement judiciaire majeur USA mais sans impact économique ou marché; plutôt histoire politico-judiciaire.",
+    "placement": null
+   },
+   {
+    "label": "Divers: politique française, sport, culture, fait divers, petites news",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Regroupe opinions, tribunes, faits divers locaux, politique intérieure, culture, petites news sans impact marché: débats présidentielle FR, Mélenchon-médias, chômage enseignants, sabotage russe Norvèg",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-06",
+ "_date": "2026-12-06",
+ "generatedAt": "2026-12-06T11:11:50.769Z",
+ "sourceCount": 46,
+ "costUSD": 0.0308
+}
