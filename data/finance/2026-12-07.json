@@ -1,0 +1,363 @@
+{
+ "titre": "Eli Lilly gagne face à Zepbound, IA s'arme aux États-Unis",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": "Blue Origin lève pour la première fois auprès d'investisseurs externes et est valorisée 140 milliards de dollars. Cette ouverture du capital marque un tournant pour la société spatiale de Jeff Bezos, historiquement financée par les ventes d'actions Amazon du fondateur.",
+ "savais": null,
+ "articles": [
+  {
+   "section": "business",
+   "emoji": "💊",
+   "titre": "Eli Lilly bat Zepbound dans un essai direct phase 3",
+   "teaser": "Le nouvel antidiabétique d'Eli Lilly surpasse Zepbound en perte de poids et pourrait bousculer le marché de l'obésité.",
+   "contenu": "Le prochain médicament anti-obésité d'Eli Lilly est le premier à surpasser Zepbound lors d'un essai clinique phase 3 de comparaison directe. Lilly prévoit de déposer une demande d'approbation auprès de la FDA au premier trimestre 2027. Cette victoire en essai redessine la hiérarchie du marché lucratif des traitements de l'obésité où Ozempic et Zepbound dominaient.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "publishedAt": "2026-12-07T11:30:01.000Z",
+   "sujet": "Eli Lilly drogue obésité beat Zepbound en essai phase 3",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "💊",
+      "titre": "Contexte",
+      "texte": "Le marché des médicaments anti-obésité est dominé depuis des années par Ozempic et Zepbound, qui ont révolutionné le traitement de l'obésité. Eli Lilly développe un concurrent direct dans ce secteur très lucratif."
+     },
+     {
+      "emoji": "✅",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le médicament d'Eli Lilly a surpassé Zepbound lors d'un essai clinique phase 3 de comparaison directe. Lilly prévoit de demander l'approbation de la FDA au premier trimestre 2027."
+     },
+     {
+      "emoji": "📊",
+      "titre": "Impact",
+      "texte": "Cette victoire remet en question la domination de Novo Nordisk sur le marché de l'obésité. Elle pourrait ouvrir des opportunités de marché importantes pour Eli Lilly si l'approbation est obtenue."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "La décision de la FDA au premier trimestre 2027 sera déterminante. Les résultats détaillés de l'essai et la stratégie de commercialisation d'Eli Lilly mériteront attention."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "🤖",
+   "titre": "Palantir et Anduril entrent au top 100 des fabricants d'armes",
+   "teaser": "Deux géants de l'IA américains intègrent le classement des plus grands armement mondiaux sur fond de record des dépenses militaires.",
+   "contenu": "Palantir et Anduril, deux spécialistes américains de l'intelligence artificielle, figurent désormais parmi les 100 premiers fabricants d'armes mondiaux. Le chiffre d'affaires des cent principaux armeurs a progressé de 7,7% en 2025, atteignant 706 milliards d'euros selon le Sipri, porté par les conflits en Ukraine et au Moyen-Orient. L'arrivée de ces deux sociétés illustre le poids croissant de l'IA dans l'industrie de défense mondiale.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/les-geants-americains-de-l-intelligence-artificielle-palantir-et-anduril-integrent-le-classement-mondial-des-100-premiers-fabricants-d-armes-sur-fond-de-ventes-record_AD-202612070440.html",
+   "publishedAt": "2026-12-07T11:30:25.000Z",
+   "sujet": "Palantir et Anduril entrent top 100 fabricants armes mondiaux",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🛡️",
+      "titre": "Contexte",
+      "texte": "L'industrie mondiale de la défense se transforme avec l'intégration croissante de l'intelligence artificielle. Les conflits en Ukraine et au Moyen-Orient accélèrent les dépenses militaires."
+     },
+     {
+      "emoji": "🤖",
+      "titre": "Ce qui s'est passé",
+      "texte": "Palantir et Anduril, deux spécialistes américains de l'IA, figurent désormais parmi les 100 premiers fabricants d'armes mondiaux. Les 100 principaux armeurs ont enregistré une croissance de 7,7% en 2025, pour un total de 706 milliards d'euros."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Cette ascension montre que l'IA devient un élément clé de la puissance militaire moderne. Les entreprises technologiques gagnent en influence dans le secteur de la défense."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "L'évolution des investissements en IA militaire et les contrats de défense futurs remporteront par ces entreprises. Les implications géopolitiques de cette concentration technologique."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "📈",
+   "titre": "Wall Street passe au trading 23h/24 : les risques pour les retail",
+   "teaser": "New York active un horaire quasi-continu de 23h par jour, ouvrant l'accès aux investisseurs asiatiques mais posant des risques aux traders particuliers.",
+   "contenu": "Le trading boursier se rapproche du 24h/24 avec le lancement du commerce 23h/24 sur Wall Street. Les investisseurs des grands centres financiers asiatiques peuvent désormais trader plus facilement les actions américaines pendant leurs heures de travail. Cette évolution expose les traders particuliers à des risques accrus, notamment une liquidité réduite en dehors des heures normales et une volatilité imprévisible.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-07T11:56:44.000Z",
+   "sujet": "Murs 24h/24 trading action à New York dimanche, risques retail",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "📈",
+      "titre": "Contexte",
+      "texte": "Le trading boursier s'est traditionnellement déroulé pendant des heures fixes, créant des cycles réguliers pour les marchés. Les demandes pour accéder au marché en dehors de ces heures ont augmenté avec la globalisation."
+     },
+     {
+      "emoji": "🌙",
+      "titre": "Ce qui s'est passé",
+      "texte": "Wall Street a lancé le commerce 23h/24, permettant aux investisseurs asiatiques de trader les actions américaines pendant leurs heures de travail normales. Cette expansion continu du trading s'ajoute aux précédentes extensions des heures de marché."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Les petits traders particuliers font face à des risques accrus hors des heures normales, notamment une liquidité réduite et une volatilité imprévisible. Les avantages bénéficient principalement aux gros investisseurs institutionnels."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "L'adoption réelle de ce trading 23h/24 par les investisseurs retail et les incidents de volatilité qui pourraient en découler. Les régulations qui pourraient être mises en place pour protéger les petits traders."
+     }
+    ]
+   }
+  },
+  {
+   "section": "monde",
+   "emoji": "🛰️",
+   "titre": "La Chine teste une arme spatiale d'interception de missiles",
+   "teaser": "Un haut responsable américain dénonce un premier test chinois d'arme spatiale capable d'intercepter des missiles en orbite.",
+   "contenu": "La Chine a testé une arme spatiale capable d'intercepter des missiles depuis l'orbite, selon un haut responsable américain. Ce test marquerait le premier du genre et ravive les enjeux de compétition militaire spatiale entre Washington et Pékin. Cette escalade spatiale remet en question les équilibres stratégiques mondiaux et les capacités de défense des puissances.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "publishedAt": "2026-12-07T11:08:31.000Z",
+   "sujet": "China teste arme spatiale interception missiles orbite",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌌",
+      "titre": "Contexte",
+      "texte": "La compétition spatiale militaire s'intensifie entre les grandes puissances. L'espace devient un nouveau domaine stratégique où les capacités d'armement se développent."
+     },
+     {
+      "emoji": "🚀",
+      "titre": "Ce qui s'est passé",
+      "texte": "Selon un haut responsable américain, la Chine a testé une arme spatiale capable d'intercepter des missiles depuis l'orbite. Ce test marquerait le premier du genre et reflète l'escalade des capacités militaires spatiales chinoises."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Ce test remet en question les équilibres stratégiques mondiaux et affaiblit la certitude des capacités de défense des puissances. Les systèmes de missiles actuels pourraient être vulnérables."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les réactions diplomatiques des États-Unis et de ses alliés à cette capacité chinoise. Les investissements défensifs spatiaux que les États-Unis et d'autres puissances pourraient annoncer."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "💱",
+   "titre": "Le pari dollar des gérants remet en question la trajectoire 2027",
+   "teaser": "La déception sur l'emploi américain fragilise les positions long dollar des gestionnaires avant la semaine clé de la Fed.",
+   "contenu": "Les gestionnaires d'actifs sont entrés lourdement « long dollar » en semaine de réunion de la Fed. Le rapport sur les salaires de novembre a déçu avec une baisse de 6 000 emplois, remettant en question la trajectoire des taux en 2027. Cette dynamique pourrait inverser le consensus haussier sur le dollar et forcer un repositionnement majeur des portefeuilles.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "publishedAt": "2026-12-07T11:01:00.000Z",
+   "sujet": "Gestionnaires actifs pariés dollar, miss emploi USA remet en question 2027",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "💰",
+      "titre": "Contexte",
+      "texte": "Le dollar américain a connu une période de force, notamment soutenu par des anticipations de taux d'intérêt plus élevés. Les décisions de la Fed sont cruciales pour orienter les investissements mondiaux."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "Les gestionnaires d'actifs ont pris de grosses positions « long dollar » avant la réunion de la Fed. Le rapport sur les salaires de novembre a déçu avec une baisse de 6 000 emplois, ce qui remet en question la trajectoire des taux en 2027."
+     },
+     {
+      "emoji": "🔄",
+      "titre": "Impact",
+      "texte": "Cette dynamique pourrait inverser le consensus haussier sur le dollar établi précédemment. Les portefeuilles d'investisseurs pourraient devoir être massivement repositionnés."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les décisions de politique monétaire future de la Fed et leur impact sur le dollar. Les mouvements des devises et des marchés obligataires qui en découleront."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "OpenAI dit que le gouvernement américain souhaite resserrer les liens avec les firmes d'IA autour des enjeux de sécurité.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "Le marché des actions est devenu impossible à valoriser tant les ratios traditionnels sont faussés par la montée des bénéfices.",
+   "source": "The Economist",
+   "lien": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
+  },
+  {
+   "texte": "Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement en cas de recours au 49.3 sur le budget 2027.",
+   "source": "Le Figaro",
+   "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207"
+  },
+  {
+   "texte": "Tesla et SpaceX abandonnent les négociations de fusion, les deux sociétés d'Elon Musk n'ayant pu s'accorder sur la valorisation.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Tesla et SpaceX abandonnent négociations fusion, désaccord valorisation",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Annonce officielle d'abandon de négociations entre deux géants Musk, mais impact limité (fusion peu probable en pratique); affecte surtout les perspectives de restructuration Musk.",
+    "placement": "bref"
+   },
+   {
+    "label": "OpenAI dit gouvernement US réclame coordination sécurité AI",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal de rapprochement régulateur-industrie AI après découverte failles cryptographie; impact limité immédiat mais indicateur de durcissement régulation.",
+    "placement": "bref"
+   },
+   {
+    "label": "Eli Lilly drogue obésité beat Zepbound en essai phase 3",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Résultat clinique majeur d'une biotech leader face à concurrence intense obésité; dépôt FDA Q1 2027 signale course accélérée, impact valorisation Lilly et secteur.",
+    "placement": "principal"
+   },
+   {
+    "label": "Blue Origin première levée externe, valorisation 140 milliards",
+    "kind": "deal",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Premier financement externe majeur Blue Origin marque tournant stratégique; valorisation 140 Md$ signale appétit capital-risque space, change dynamique secteur vs SpaceX/concurrence.",
+    "placement": "deal"
+   },
+   {
+    "label": "Palantir et Anduril entrent top 100 fabricants armes mondiaux",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "AI/defense majors breakers classement SIPRI; marché armes +7,7% à 706 Md€ record 2025, tensions géopolitiques aliment boom, impact valorisation tech défense et M&A secteur.",
+    "placement": "principal"
+   },
+   {
+    "label": "Murs 24h/24 trading action à New York dimanche, risques retail",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Wall Street passe 23h/jour trading, permet hub Asia trade heures decalées; volonté régulateur étendre liquidité mais pose risques retail retail, change microstructure marchés.",
+    "placement": "principal"
+   },
+   {
+    "label": "China teste arme spatiale interception missiles orbite",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Test armement spatial chinois premier jamais réalisé selon officiel US; escalade majeure compétition espace militaire, impact géopolitique et chaînes approvisionnement defense/space.",
+    "placement": "principal"
+   },
+   {
+    "label": "Procureur général dit pas de crime Nvidia, enquête continue",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Sujet Jensen Huang/Nvidia déjà traité 2026-12-05 et 2026-12-04; déclaration procureur apaise mais enquête perdure, ticker faible vs annonces antérieures.",
+    "placement": null
+   },
+   {
+    "label": "Valuation marchés actions devient impossible, gains confondent ratios",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Economist analyse fondamentale: gains élevés brouillent PE/PB usuels; signal important pour investisseurs mais opinion renforcée par débats octobre-novembre, tier B par utilité analytique.",
+    "placement": "bref"
+   },
+   {
+    "label": "Gestionnaires actifs pariés dollar, miss emploi USA remet en question 2027",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "November payrolls -6000 vs +90000 attendu impacte stratégies taux/dollar 2027; asset managers surexposés dollar avant chiffre, pivot possible, affecte dynamique marchés devises/taux.",
+    "placement": "principal"
+   },
+   {
+    "label": "Marine Le Pen promet ne pas censurer budget 2027 par 49.3",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal politique France: RN accepte mauvais budget vs chaos; stabilise incertitude budgétaire française court terme mais reflète contexte politique déjà traité 2026-12-05.",
+    "placement": "bref"
+   },
+   {
+    "label": "Anything ferme app-builder IA 1 an après 100 Md valorisation",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Startup IA écho après bust rapide; signale correction consolidation secteur no-code/AI mais échelle mineure vs Baseten/Anthropic.",
+    "placement": null
+   },
+   {
+    "label": "Binance co-CEO risque quantum 'rumeur infondée', bitcoin bottom proche",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Opinion crypto sur quantum+prix; bruit de marché sans fait officiel, Binance minimise risque post-breaches cryptographie OpenAI/Anthropic.",
+    "placement": null
+   },
+   {
+    "label": "Musk dit shares SpaceX vers Trump Accounts dans une semaine",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce Musk distribution shares à Trump Accounts détail opérationnel/politique; minor signal structuration SpaceX post-élection mais pas impact macro investisseurs.",
+    "placement": null
+   },
+   {
+    "label": "DOJ enquête Alice Huang Megaspeed violations agent étranger",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Enquête DOJ personnage mineur Megaspeed; détail géopolitique/compliance sans portée majeure M&A ou secteur.",
+    "placement": null
+   },
+   {
+    "label": "Divers (politique, people, faits divers, tribunes)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Regroupe articles sans pertinence domaine: Notre-Dame vitraux, Mélenchon médias, Sarkozy-Kadhafi procès, vélos entreprise, Ukraine/Zelensky situational, décrochage Allemagne opinion, Kenya sports univ",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-07",
+ "_date": "2026-12-07",
+ "generatedAt": "2026-12-07T12:24:10.346Z",
+ "sourceCount": 52,
+ "costUSD": 0.0365
+}
