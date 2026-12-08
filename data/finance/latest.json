@@ -1,182 +1,147 @@
 {
- "titre": "Eli Lilly gagne face à Zepbound, IA s'arme aux États-Unis",
+ "titre": "Macron lance 14 EPR2, Nvidia dans la tourmente, la BCE hausse quasi-certaine",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
- "ma": "Blue Origin lève pour la première fois auprès d'investisseurs externes et est valorisée 140 milliards de dollars. Cette ouverture du capital marque un tournant pour la société spatiale de Jeff Bezos, historiquement financée par les ventes d'actions Amazon du fondateur.",
+ "ma": null,
  "savais": null,
  "articles": [
   {
-   "section": "business",
-   "emoji": "💊",
-   "titre": "Eli Lilly bat Zepbound dans un essai direct phase 3",
-   "teaser": "Le nouvel antidiabétique d'Eli Lilly surpasse Zepbound en perte de poids et pourrait bousculer le marché de l'obésité.",
-   "contenu": "Le prochain médicament anti-obésité d'Eli Lilly est le premier à surpasser Zepbound lors d'un essai clinique phase 3 de comparaison directe. Lilly prévoit de déposer une demande d'approbation auprès de la FDA au premier trimestre 2027. Cette victoire en essai redessine la hiérarchie du marché lucratif des traitements de l'obésité où Ozempic et Zepbound dominaient.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-   "publishedAt": "2026-12-07T11:30:01.000Z",
-   "sujet": "Eli Lilly drogue obésité beat Zepbound en essai phase 3",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "💊",
-      "titre": "Contexte",
-      "texte": "Le marché des médicaments anti-obésité est dominé depuis des années par Ozempic et Zepbound, qui ont révolutionné le traitement de l'obésité. Eli Lilly développe un concurrent direct dans ce secteur très lucratif."
-     },
-     {
-      "emoji": "✅",
-      "titre": "Ce qui s'est passé",
-      "texte": "Le médicament d'Eli Lilly a surpassé Zepbound lors d'un essai clinique phase 3 de comparaison directe. Lilly prévoit de demander l'approbation de la FDA au premier trimestre 2027."
-     },
-     {
-      "emoji": "📊",
-      "titre": "Impact",
-      "texte": "Cette victoire remet en question la domination de Novo Nordisk sur le marché de l'obésité. Elle pourrait ouvrir des opportunités de marché importantes pour Eli Lilly si l'approbation est obtenue."
-     },
-     {
-      "emoji": "👁️",
-      "titre": "À surveiller",
-      "texte": "La décision de la FDA au premier trimestre 2027 sera déterminante. Les résultats détaillés de l'essai et la stratégie de commercialisation d'Eli Lilly mériteront attention."
-     }
-    ]
-   }
-  },
-  {
-   "section": "business",
-   "emoji": "🤖",
-   "titre": "Palantir et Anduril entrent au top 100 des fabricants d'armes",
-   "teaser": "Deux géants de l'IA américains intègrent le classement des plus grands armement mondiaux sur fond de record des dépenses militaires.",
-   "contenu": "Palantir et Anduril, deux spécialistes américains de l'intelligence artificielle, figurent désormais parmi les 100 premiers fabricants d'armes mondiaux. Le chiffre d'affaires des cent principaux armeurs a progressé de 7,7% en 2025, atteignant 706 milliards d'euros selon le Sipri, porté par les conflits en Ukraine et au Moyen-Orient. L'arrivée de ces deux sociétés illustre le poids croissant de l'IA dans l'industrie de défense mondiale.",
+   "section": "economie",
+   "emoji": "⚛️",
+   "titre": "Macron annonce 8 nouveaux réacteurs EPR2, portant le total à 14",
+   "teaser": "La France lance son plus grand programme nucléaire depuis les années 1970 avec confirmation de 14 EPR2 au total.",
+   "contenu": "Emmanuel Macron a confirmé mardi le lancement d'une deuxième phase du programme EPR2, passant de 6 à 14 réacteurs nouveaux. Les 8 réacteurs supplémentaires seront construits sur quatre sites : Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Creys-Mépieu (Isère). L'objectif est de garantir l'approvisionnement électrique de la France pour le prochain siècle tout en maîtrisant les coûts. L'Europe a accordé son feu vert au plan de financement. C'est l'ampleur de programme nucléaire la plus importante depuis les années 1970.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/defense/les-geants-americains-de-l-intelligence-artificielle-palantir-et-anduril-integrent-le-classement-mondial-des-100-premiers-fabricants-d-armes-sur-fond-de-ventes-record_AD-202612070440.html",
-   "publishedAt": "2026-12-07T11:30:25.000Z",
-   "sujet": "Palantir et Anduril entrent top 100 fabricants armes mondiaux",
+   "lien": "https://www.bfmtv.com/economie/entreprises/energie/carte-la-france-n-avait-pas-lance-un-programme-nucleaire-d-une-telle-ampleur-depuis-les-annees-1970-macron-devoile-les-4-sites-qui-accueilleront-8-nouveaux-reacteurs-epr2_AD-202612080422.html",
+   "publishedAt": "2026-12-08T11:46:01.000Z",
+   "sujet": "Macron annonce 8 réacteurs EPR2 supplémentaires, 14 au total",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🛡️",
+      "emoji": "⚛️",
       "titre": "Contexte",
-      "texte": "L'industrie mondiale de la défense se transforme avec l'intégration croissante de l'intelligence artificielle. Les conflits en Ukraine et au Moyen-Orient accélèrent les dépenses militaires."
+      "texte": "La France cherche à sécuriser son approvisionnement électrique pour les décennies à venir. Le programme EPR2 représente un investissement majeur dans l'énergie nucléaire depuis plusieurs décennies."
      },
      {
-      "emoji": "🤖",
+      "emoji": "📢",
       "titre": "Ce qui s'est passé",
-      "texte": "Palantir et Anduril, deux spécialistes américains de l'IA, figurent désormais parmi les 100 premiers fabricants d'armes mondiaux. Les 100 principaux armeurs ont enregistré une croissance de 7,7% en 2025, pour un total de 706 milliards d'euros."
+      "texte": "Macron a annoncé le lancement d'une deuxième phase du programme EPR2, passant de 6 à 14 réacteurs. Les 8 nouveaux réacteurs seront construits sur quatre sites : Chinon, Nogent-sur-Seine, Le Blayais et Creys-Mépieu. L'Europe a approuvé le plan de financement."
      },
      {
       "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Cette ascension montre que l'IA devient un élément clé de la puissance militaire moderne. Les entreprises technologiques gagnent en influence dans le secteur de la défense."
+      "texte": "Ce programme massif vise à garantir l'électricité française pour le siècle à venir tout en contrôlant les coûts. C'est l'ampleur la plus importante de construction nucléaire depuis les années 1970."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "L'évolution des investissements en IA militaire et les contrats de défense futurs remporteront par ces entreprises. Les implications géopolitiques de cette concentration technologique."
+      "texte": "Le respect des délais et budgets de construction de ces réacteurs complexes. L'acceptation locale des sites de construction et la mobilisation des financements."
      }
     ]
    }
   },
   {
-   "section": "business",
-   "emoji": "📈",
-   "titre": "Wall Street passe au trading 23h/24 : les risques pour les retail",
-   "teaser": "New York active un horaire quasi-continu de 23h par jour, ouvrant l'accès aux investisseurs asiatiques mais posant des risques aux traders particuliers.",
-   "contenu": "Le trading boursier se rapproche du 24h/24 avec le lancement du commerce 23h/24 sur Wall Street. Les investisseurs des grands centres financiers asiatiques peuvent désormais trader plus facilement les actions américaines pendant leurs heures de travail. Cette évolution expose les traders particuliers à des risques accrus, notamment une liquidité réduite en dehors des heures normales et une volatilité imprévisible.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-07T11:56:44.000Z",
-   "sujet": "Murs 24h/24 trading action à New York dimanche, risques retail",
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "Nvidia aurait conclu un accord secret avec la Chine sur la technologie IA",
+   "teaser": "Selon DeepSeek, Nvidia aurait passé un accord non-public avec les régulateurs chinois facilitant l'accès à des technologies IA avancées.",
+   "contenu": "Le conseil général de Nvidia a été interrogé au Congrès sur un accord non-public passé lors de l'acquisition d'une firme israélienne. DeepSeek affirme que Nvidia a utilisé une technologie soumise à cet accord secret avec le gouvernement chinois pour entraîner un grand modèle de langage en 2024. L'accord aurait permis aux laboratoires d'IA chinois de rattraper leur retard technologique. Cette révélation remet en question la conformité de Nvidia aux restrictions d'exportation technologique.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "publishedAt": "2026-12-07T21:23:35.000Z",
+   "sujet": "Nvidia accord secret avec Chine selon DeepSeek, aide technologie IA",
    "comprendre": {
     "sections": [
      {
-      "emoji": "📈",
+      "emoji": "🔒",
       "titre": "Contexte",
-      "texte": "Le trading boursier s'est traditionnellement déroulé pendant des heures fixes, créant des cycles réguliers pour les marchés. Les demandes pour accéder au marché en dehors de ces heures ont augmenté avec la globalisation."
+      "texte": "Les États-Unis imposent des restrictions sur l'export de technologies IA vers la Chine pour des raisons de sécurité nationale. Nvidia est un fournisseur clé de puces pour l'intelligence artificielle."
      },
      {
-      "emoji": "🌙",
+      "emoji": "📢",
       "titre": "Ce qui s'est passé",
-      "texte": "Wall Street a lancé le commerce 23h/24, permettant aux investisseurs asiatiques de trader les actions américaines pendant leurs heures de travail normales. Cette expansion continu du trading s'ajoute aux précédentes extensions des heures de marché."
+      "texte": "DeepSeek affirme que Nvidia a conclu un accord secret avec la Chine lors d'une acquisition d'une firme israélienne. Cet accord aurait permis à Nvidia d'utiliser une technologie pour entraîner un modèle de langage en 2024, contournant les restrictions d'exportation."
      },
      {
       "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Les petits traders particuliers font face à des risques accrus hors des heures normales, notamment une liquidité réduite et une volatilité imprévisible. Les avantages bénéficient principalement aux gros investisseurs institutionnels."
+      "texte": "Cette révélation remet en question la conformité de Nvidia aux restrictions technologiques américaines. L'accord aurait permis aux laboratoires d'IA chinois de rattraper leur retard technologique."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "L'adoption réelle de ce trading 23h/24 par les investisseurs retail et les incidents de volatilité qui pourraient en découler. Les régulations qui pourraient être mises en place pour protéger les petits traders."
-     }
-    ]
-   }
-  },
-  {
-   "section": "monde",
-   "emoji": "🛰️",
-   "titre": "La Chine teste une arme spatiale d'interception de missiles",
-   "teaser": "Un haut responsable américain dénonce un premier test chinois d'arme spatiale capable d'intercepter des missiles en orbite.",
-   "contenu": "La Chine a testé une arme spatiale capable d'intercepter des missiles depuis l'orbite, selon un haut responsable américain. Ce test marquerait le premier du genre et ravive les enjeux de compétition militaire spatiale entre Washington et Pékin. Cette escalade spatiale remet en question les équilibres stratégiques mondiaux et les capacités de défense des puissances.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "publishedAt": "2026-12-07T11:08:31.000Z",
-   "sujet": "China teste arme spatiale interception missiles orbite",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🌌",
-      "titre": "Contexte",
-      "texte": "La compétition spatiale militaire s'intensifie entre les grandes puissances. L'espace devient un nouveau domaine stratégique où les capacités d'armement se développent."
-     },
-     {
-      "emoji": "🚀",
-      "titre": "Ce qui s'est passé",
-      "texte": "Selon un haut responsable américain, la Chine a testé une arme spatiale capable d'intercepter des missiles depuis l'orbite. Ce test marquerait le premier du genre et reflète l'escalade des capacités militaires spatiales chinoises."
-     },
-     {
-      "emoji": "⚠️",
-      "titre": "Impact",
-      "texte": "Ce test remet en question les équilibres stratégiques mondiaux et affaiblit la certitude des capacités de défense des puissances. Les systèmes de missiles actuels pourraient être vulnérables."
-     },
-     {
-      "emoji": "👁️",
-      "titre": "À surveiller",
-      "texte": "Les réactions diplomatiques des États-Unis et de ses alliés à cette capacité chinoise. Les investissements défensifs spatiaux que les États-Unis et d'autres puissances pourraient annoncer."
+      "texte": "Les investigations du Congrès américain sur Nvidia et le respect des sanctions technologiques. Les conséquences légales et commerciales pour Nvidia si l'accord est confirmé."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "💱",
-   "titre": "Le pari dollar des gérants remet en question la trajectoire 2027",
-   "teaser": "La déception sur l'emploi américain fragilise les positions long dollar des gestionnaires avant la semaine clé de la Fed.",
-   "contenu": "Les gestionnaires d'actifs sont entrés lourdement « long dollar » en semaine de réunion de la Fed. Le rapport sur les salaires de novembre a déçu avec une baisse de 6 000 emplois, remettant en question la trajectoire des taux en 2027. Cette dynamique pourrait inverser le consensus haussier sur le dollar et forcer un repositionnement majeur des portefeuilles.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-   "publishedAt": "2026-12-07T11:01:00.000Z",
-   "sujet": "Gestionnaires actifs pariés dollar, miss emploi USA remet en question 2027",
+   "emoji": "📈",
+   "titre": "BCE : hausse des taux quasi-certaine le 17 décembre, sans aide pour la France",
+   "teaser": "Philip Lane, chef économiste de la BCE, confirme une hausse des taux très probable le 17 décembre et refuse tout secours budgétaire sans redressement français.",
+   "contenu": "Philip Lane, numéro deux de la Banque centrale européenne, a confirmé qu'une hausse des taux d'intérêt est presque certaine le 17 décembre. L'institution refuse d'intervenir en faveur de la France sans plan budgétaire solide de sa part. La BCE estime que l'inflation perdure au-delà des seuls facteurs énergétiques. Cette position durcit la pression sur les finances publiques françaises. Elle signale que la BCE privilégie la rigueur budgétaire aux interventions de secours.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+   "publishedAt": "2026-12-08T05:30:29.000Z",
+   "sujet": "BCE: hausse taux 17 décembre quasi-certaine, inflation perdure",
    "comprendre": {
     "sections": [
      {
-      "emoji": "💰",
+      "emoji": "🏦",
       "titre": "Contexte",
-      "texte": "Le dollar américain a connu une période de force, notamment soutenu par des anticipations de taux d'intérêt plus élevés. Les décisions de la Fed sont cruciales pour orienter les investissements mondiaux."
+      "texte": "La Banque centrale européenne contrôle les taux d'intérêt pour l'ensemble de la zone euro, dont la France. L'inflation reste une préoccupation majeure pour l'institution."
      },
      {
-      "emoji": "📉",
+      "emoji": "📢",
       "titre": "Ce qui s'est passé",
-      "texte": "Les gestionnaires d'actifs ont pris de grosses positions « long dollar » avant la réunion de la Fed. Le rapport sur les salaires de novembre a déçu avec une baisse de 6 000 emplois, ce qui remet en question la trajectoire des taux en 2027."
+      "texte": "Philip Lane, numéro deux de la BCE, a confirmé qu'une hausse des taux d'intérêt est quasi-certaine le 17 décembre. La BCE refuse d'intervenir en faveur de la France sans un plan budgétaire solide de sa part."
      },
      {
-      "emoji": "🔄",
+      "emoji": "💔",
       "titre": "Impact",
-      "texte": "Cette dynamique pourrait inverser le consensus haussier sur le dollar établi précédemment. Les portefeuilles d'investisseurs pourraient devoir être massivement repositionnés."
+      "texte": "Cette décision renforce la pression sur les finances publiques françaises. La BCE privilégie la rigueur budgétaire aux interventions de secours, ce qui contraint la France à maîtriser ses dépenses."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Les décisions de politique monétaire future de la Fed et leur impact sur le dollar. Les mouvements des devises et des marchés obligataires qui en découleront."
+      "texte": "La mise en place d'un plan budgétaire solide par le gouvernement français pour obtenir le soutien de la BCE. L'impact des hausses de taux sur l'économie française et le financement public."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "💰",
+   "titre": "Fed : l'inflation durable pourrait justifier une nouvelle hausse de taux au printemps",
+   "teaser": "Un sondage de la Fed après le relèvement de décembre pointe vers un problème d'inflation structurelle justifiant possiblement une hausse supplémentaire avant le printemps.",
+   "contenu": "Un sondage de la Réserve fédérale américaine indique que la majorité des répondants considère l'inflation comme un problème structurel plus large que les seuls facteurs énergétiques. Cette perception pourrait justifier une nouvelle hausse de taux après décembre, potentiellement au printemps. Le sondage intervient dans un contexte où la Fed vient de relever ses taux. Cette évaluation suggère que la bataille contre l'inflation n'est pas gagnée.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "publishedAt": "2026-12-08T12:35:41.000Z",
+   "sujet": "Fed: inflation durable, risque hausse taux supplémentaire printemps",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "📊",
+      "titre": "Contexte",
+      "texte": "La Réserve fédérale américaine a récemment relevé ses taux d'intérêt pour combattre l'inflation. Les décisions de la Fed influencent les marchés mondiaux et les taux d'intérêt globaux."
+     },
+     {
+      "emoji": "📢",
+      "titre": "Ce qui s'est passé",
+      "texte": "Un sondage de la Fed montre que la majorité des répondants considère l'inflation comme un problème structurel, au-delà des seuls facteurs énergétiques. Cette perception pourrait justifier une nouvelle hausse de taux après décembre, potentiellement au printemps."
+     },
+     {
+      "emoji": "📈",
+      "titre": "Impact",
+      "texte": "Cette évaluation suggère que la bataille contre l'inflation n'est pas gagnée et pourrait justifier une période prolongée de taux élevés. Cela affecte les emprunts, les investissements et la croissance économique mondiale."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les données d'inflation américaines et les décisions de la Fed au printemps 2027. L'impact des hausses de taux prolongées sur la croissance économique aux États-Unis et mondialement."
      }
     ]
    }
@@ -184,180 +149,209 @@
  ],
  "enbref": [
   {
-   "texte": "OpenAI dit que le gouvernement américain souhaite resserrer les liens avec les firmes d'IA autour des enjeux de sécurité.",
+   "texte": "Marine Le Pen promet d'obliger les banques à rémunérer les comptes courants et à assurer la gratuité des services essentiels.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/assurance-banque/face-a-des-gouvernements-faibles-face-au-lobby-bancaire-marine-le-pen-veut-obliger-les-banques-a-remunerer-les-comptes-courants-des-francais_AD-202612080493.html"
+  },
+  {
+   "texte": "Trump aurait pu perdre jusqu'à 104 millions de dollars sur ses positions Nvidia avant d'aider à réintégrer Jensen Huang.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+  },
+  {
+   "texte": "Le président de Microsoft estime que l'IA 'échappe à notre contrôle' et appelle à une régulation gouvernementale stricte.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+  },
+  {
+   "texte": "Le Royaume-Uni s'engage à abolir le timbre droit sur les actions de la plupart des entreprises, soutenu par la Bourse de Londres.",
    "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "texte": "Le marché des actions est devenu impossible à valoriser tant les ratios traditionnels sont faussés par la montée des bénéfices.",
-   "source": "The Economist",
-   "lien": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
-  },
-  {
-   "texte": "Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement en cas de recours au 49.3 sur le budget 2027.",
-   "source": "Le Figaro",
-   "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207"
-  },
-  {
-   "texte": "Tesla et SpaceX abandonnent les négociations de fusion, les deux sociétés d'Elon Musk n'ayant pu s'accorder sur la valorisation.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+   "lien": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Tesla et SpaceX abandonnent négociations fusion, désaccord valorisation",
-    "kind": "deal",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Annonce officielle d'abandon de négociations entre deux géants Musk, mais impact limité (fusion peu probable en pratique); affecte surtout les perspectives de restructuration Musk.",
-    "placement": "bref"
-   },
-   {
-    "label": "OpenAI dit gouvernement US réclame coordination sécurité AI",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal de rapprochement régulateur-industrie AI après découverte failles cryptographie; impact limité immédiat mais indicateur de durcissement régulation.",
-    "placement": "bref"
-   },
-   {
-    "label": "Eli Lilly drogue obésité beat Zepbound en essai phase 3",
+    "label": "Macron annonce 8 réacteurs EPR2 supplémentaires, 14 au total",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
-    "coverage": 1,
-    "raison": "Résultat clinique majeur d'une biotech leader face à concurrence intense obésité; dépôt FDA Q1 2027 signale course accélérée, impact valorisation Lilly et secteur.",
+    "coverage": 3,
+    "raison": "Décision politique majeure d'investissement infrastructure énergétique (relance nucléaire la plus importante depuis les années 1970), impact budgétaire et stratégique considérable pour la France et l'",
     "placement": "principal"
    },
    {
-    "label": "Blue Origin première levée externe, valorisation 140 milliards",
+    "label": "Tesla et SpaceX abandonnent fusion, désaccord valorisation",
     "kind": "deal",
     "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Premier financement externe majeur Blue Origin marque tournant stratégique; valorisation 140 Md$ signale appétit capital-risque space, change dynamique secteur vs SpaceX/concurrence.",
-    "placement": "deal"
-   },
-   {
-    "label": "Palantir et Anduril entrent top 100 fabricants armes mondiaux",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "AI/defense majors breakers classement SIPRI; marché armes +7,7% à 706 Md€ record 2025, tensions géopolitiques aliment boom, impact valorisation tech défense et M&A secteur.",
-    "placement": "principal"
-   },
-   {
-    "label": "Murs 24h/24 trading action à New York dimanche, risques retail",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Wall Street passe 23h/jour trading, permet hub Asia trade heures decalées; volonté régulateur étendre liquidité mais pose risques retail retail, change microstructure marchés.",
-    "placement": "principal"
-   },
-   {
-    "label": "China teste arme spatiale interception missiles orbite",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Test armement spatial chinois premier jamais réalisé selon officiel US; escalade majeure compétition espace militaire, impact géopolitique et chaînes approvisionnement defense/space.",
-    "placement": "principal"
-   },
-   {
-    "label": "Procureur général dit pas de crime Nvidia, enquête continue",
-    "kind": "domaine",
-    "tier": "B",
     "nouveau": false,
-    "coverage": 2,
-    "raison": "Sujet Jensen Huang/Nvidia déjà traité 2026-12-05 et 2026-12-04; déclaration procureur apaise mais enquête perdure, ticker faible vs annonces antérieures.",
+    "coverage": 3,
+    "raison": "Sujet traité le 7 décembre, aucun fait nouveau marquant aujourd'hui, reprise et commentaires.",
     "placement": null
    },
    {
-    "label": "Valuation marchés actions devient impossible, gains confondent ratios",
+    "label": "New York Times acquiert Letterboxd pour 330 millions",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Acquisition tech importante mais de taille modérée; Letterboxd est plateforme niche média/cinéma, impact limité comparé aux méga-deals du secteur.",
+    "placement": null
+   },
+   {
+    "label": "Trump avait jusqu'à 104 millions à perdre avec Nvidia avant aide",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Economist analyse fondamentale: gains élevés brouillent PE/PB usuels; signal important pour investisseurs mais opinion renforcée par débats octobre-novembre, tier B par utilité analytique.",
+    "raison": "Révèle conflits d'intérêts potentiels de Trump dans décisions tech/semiconducteurs; utile pour comprendre dynamiques Washington-Silicon Valley mais ampleur d'impact incertaine.",
     "placement": "bref"
    },
    {
-    "label": "Gestionnaires actifs pariés dollar, miss emploi USA remet en question 2027",
+    "label": "Nvidia accord secret avec Chine selon DeepSeek, aide technologie IA",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "November payrolls -6000 vs +90000 attendu impacte stratégies taux/dollar 2027; asset managers surexposés dollar avant chiffre, pivot possible, affecte dynamique marchés devises/taux.",
+    "raison": "Enjeu géopolitique majeur et régulation: accord non-public entre Nvidia et autorités chinoises accélérant capacités IA chinoises, impact direct sur sanctions technologiques USA-Chine et compétition mo",
     "placement": "principal"
    },
    {
-    "label": "Marine Le Pen promet ne pas censurer budget 2027 par 49.3",
+    "label": "BCE: hausse taux 17 décembre quasi-certaine, inflation perdure",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal clair de Philip Lane (numéro 2 BCE) sur décision imminente; inflation plus large qu'énergétique seul; impact direct marchés taux et actifs européens.",
+    "placement": "principal"
+   },
+   {
+    "label": "Fed: inflation durable, risque hausse taux supplémentaire printemps",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Sondage Fed montre consensus optimisme taux baisse révolu; inflation percée comme structurelle, resserrement monétaire prolongé, impact majeur valorisations et trajectoire 2027.",
+    "placement": "principal"
+   },
+   {
+    "label": "Ulrich Siegmund (AfD) élu ministre-président Saxe-Anhalt, première depuis 1945",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Événement politique majeur en Allemagne (extrême-droite au pouvoir régional premier fois post-IIWW), parlé partout; impact économique/politique allemande et européenne mais pas action marché immédiate",
+    "placement": null
+   },
+   {
+    "label": "Microsoft president: AI 'slipping beyond control', appelle régulation",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Signal politique France: RN accepte mauvais budget vs chaos; stabilise incertitude budgétaire française court terme mais reflète contexte politique déjà traité 2026-12-05.",
+    "raison": "Signal majeur d'un géant tech sur risques AI non maîtrisés; impact régulation et sentiment investisseurs tech, mais opinion de leader plutôt que décision officielle.",
     "placement": "bref"
    },
    {
-    "label": "Anything ferme app-builder IA 1 an après 100 Md valorisation",
+    "label": "Marine Le Pen promet forcer banques rémunérer comptes courants",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Promesse électorale affectant secteur bancaire français; utile pour secteur mais opinion politique non binding, impact limité jusqu'à élection effective.",
+    "placement": "bref"
+   },
+   {
+    "label": "Inco AI lève 45 millions, agents IA accélèrent inférence",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Startup IA écho après bust rapide; signale correction consolidation secteur no-code/AI mais échelle mineure vs Baseten/Anthropic.",
+    "raison": "Financement startup jeune IA niche; techniquement intéressant mais série A classique, pas signal macro marché.",
     "placement": null
    },
    {
-    "label": "Binance co-CEO risque quantum 'rumeur infondée', bitcoin bottom proche",
+    "label": "Trump menace retirer troupes, couper aide Ukraine si shutdown",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal géopolitique majeur USA-Ukraine-Europe; parlé partout mais menace politique, impact réel incertain jusqu'à action concrète.",
+    "placement": null
+   },
+   {
+    "label": "Royaume-Uni: AfD défend abolir timbre droit sur actions plupart entreprises",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Mesure fiscale UK marché titres; impact potentiel attractivité LSE mais annonce électorale, backing LSE notable.",
+    "placement": "bref"
+   },
+   {
+    "label": "Australie: bannir réseaux sociaux moins de 16 ans à partir mai",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Régulation tech majeure annoncée (200 services concernés); impact géopolitique régulation globale mais spécifique Australie, affecte Meta, Google, TikTok.",
+    "placement": null
+   },
+   {
+    "label": "DOTFILE regtech parisienne lève 10,2 millions pour USA",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Serie A français croissance, but expansif classique; impact limité, sauf suivi regtech français.",
+    "placement": null
+   },
+   {
+    "label": "Sondage présidentielle France: Lisnard battrait Le Pen au second tour",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Nouveau sondage premier depuis mars donnant RN perdant; parlé partout milieux affaires français; impact politique/fiscal France mais sondage, pas vote.",
+    "placement": null
+   },
+   {
+    "label": "Budget Sécurité sociale 2027: gouvernement suspend 49.3, RN indécis",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Situation budgétaire France instable, risque 49.3; impact politique/fiscal mais évolution quotidienne, pas décision finale.",
+    "placement": null
+   },
+   {
+    "label": "S&P 500 2026 retour seulement 7,1% vs moyenne 8%, après Nvidia Tesla Bitcoin",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Opinion crypto sur quantum+prix; bruit de marché sans fait officiel, Binance minimise risque post-breaches cryptographie OpenAI/Anthropic.",
+    "raison": "Analyse année presque finie, rendements stocks USA légèrement en-dessous normale; utile contexte mais commentaire rétrospectif, pas signal prospectif.",
     "placement": null
    },
    {
-    "label": "Musk dit shares SpaceX vers Trump Accounts dans une semaine",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce Musk distribution shares à Trump Accounts détail opérationnel/politique; minor signal structuration SpaceX post-élection mais pas impact macro investisseurs.",
-    "placement": null
-   },
-   {
-    "label": "DOJ enquête Alice Huang Megaspeed violations agent étranger",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Enquête DOJ personnage mineur Megaspeed; détail géopolitique/compliance sans portée majeure M&A ou secteur.",
-    "placement": null
-   },
-   {
-    "label": "Divers (politique, people, faits divers, tribunes)",
+    "label": "Divers: politique intérieure France non-budgétaire, tech mineure, faits divers",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
-    "coverage": 2,
-    "raison": "Regroupe articles sans pertinence domaine: Notre-Dame vitraux, Mélenchon médias, Sarkozy-Kadhafi procès, vélos entreprise, Ukraine/Zelensky situational, décrochage Allemagne opinion, Kenya sports univ",
+    "coverage": 1,
+    "raison": "Tribunes politiques, conseils intemporels, startups niche, petits faits divers, details techniques, opinions, storytelling, issues UK/Australie secondaires, infrastructure US, rapports travailleurs.",
     "placement": null
    }
   ],
-  "warnings": []
+  "warnings": [
+   "Sujet très repris non retenu (3 médias): Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+  ]
  },
  "profile": "finance",
- "date": "2026-12-07",
- "_date": "2026-12-07",
- "generatedAt": "2026-12-07T12:24:10.346Z",
- "sourceCount": 52,
- "costUSD": 0.0365
+ "date": "2026-12-08",
+ "_date": "2026-12-08",
+ "generatedAt": "2026-12-08T13:49:32.002Z",
+ "sourceCount": 59,
+ "costUSD": 0.0363
 }
