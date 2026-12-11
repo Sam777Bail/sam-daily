@@ -1,0 +1,337 @@
+{
+ "titre": "Pétrole chute sur désescalade Iran, Nvidia en crise au Congrès",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "economie",
+   "emoji": "🛢️",
+   "titre": "Le pétrole chute 5% sur les espoirs de désescalade avec l'Iran",
+   "teaser": "Les prix du brut tombent au plus bas depuis août après des évolutions politiques aux États-Unis et en Israël.",
+   "contenu": "Les prix du pétrole ont chuté de plus de 5% vendredi, atteignant leur niveau le plus bas depuis août. Cette baisse fait suite à des développements politiques aux États-Unis et en Israël qui alimentent l'espoir d'une désescalade du conflit iranien. Les investisseurs anticipent un apaisement des tensions au Moyen-Orient, traditionnellement facteur de hausse des cours. Cette amélioration des perspectives géopolitiques allège les primes de risque sur l'énergie.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-11T13:53:36.000Z",
+   "sujet": "Pétrole chute 5% sur espoirs désescalade Iran",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "⛽",
+      "titre": "Contexte",
+      "texte": "Le pétrole est sensible aux tensions géopolitiques, notamment au Moyen-Orient. Une escalade des conflits fait généralement monter les prix, car elle menace l'approvisionnement énergétique mondial."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "Les prix du pétrole ont baissé de plus de 5% vendredi et atteint leur plus bas niveau depuis août. Cette chute suit des développements politiques aux États-Unis et en Israël qui laissent espérer une désescalade du conflit avec l'Iran."
+     },
+     {
+      "emoji": "💰",
+      "titre": "Impact",
+      "texte": "Une baisse du pétrole réduit les coûts énergétiques pour les entreprises et les ménages. L'apaisement des tensions géopolitiques allège aussi les primes de risque sur les marchés énergétiques."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les évolutions politiques réelles aux États-Unis et en Israël qui pourraient confirmer ou infirmer les espoirs de désescalade. Tout retournement géopolitique pourrait relancer rapidement les prix du pétrole."
+     }
+    ]
+   }
+  },
+  {
+   "section": "monde",
+   "emoji": "⚔️",
+   "titre": "Un attentat à Kiev tue le général Sirchenko, plus haut gradé ukrainien en dix ans",
+   "teaser": "Une voiture piégée frappe la hiérarchie militaire ukrainienne en plein centre-ville vendredi.",
+   "contenu": "Un attentat à la voiture piégée a tué quatre militaires ukrainiens à Kiev vendredi, dont le général de brigade Serhiy Sirchenko, 51 ans, considéré comme un héros du pays. Sirchenko est le plus haut gradé ukrainien tué depuis plus de dix ans de conflit. Parmi les victimes figurent également deux officiers d'active. Le service de sécurité ukrainien attribue l'attaque à la Russie. Cet acte frappe directement la hiérarchie militaire en plein centre de la capitale.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+   "publishedAt": "2026-12-11T18:32:34.000Z",
+   "sujet": "Attentat Kiev: général Sirchenko et 3 militaires tués par Russie",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🇺🇦",
+      "titre": "Contexte",
+      "texte": "L'Ukraine est en conflit armé avec la Russie depuis plus de dix ans. Les généraux de haut rang sont des cibles symboliques fortes pour déstabiliser le commandement militaire."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Ce qui s'est passé",
+      "texte": "Une voiture piégée a explosé à Kiev vendredi, tuant quatre militaires ukrainiens, dont le général de brigade Serhiy Sirchenko, 51 ans. Sirchenko était le plus haut gradé ukrainien tué depuis dix ans. Le service de sécurité ukrainien attribue l'attaque à la Russie."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Cet attentat frappe directement la hiérarchie militaire en plein centre de la capitale. Il souligne la vulnérabilité de Kiev et porte un coup symbolique aux forces ukrainiennes."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "La riposte ou la réaction ukrainienne aux accusations contre la Russie. Les répercussions sur le moral et la stabilité du commandement militaire ukrainien dans les semaines à venir."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "Jensen Huang convoqué au Congrès, Nvidia accusée de smuggling vers la Chine",
+   "teaser": "Le PDG de Nvidia fait face à la colère des législateurs après des aveux sur des puces exportées illégalement.",
+   "contenu": "Jensen Huang a comparu devant le Congrès et affronté le courroux des élus américains malgré ses promesses de réformer les ventes de puces IA. L'entreprise a admis peu avant que ses puces IA avaient été introduites en contrebande en Chine, alimentant les inquiétudes sur la sécurité nationale. Les législateurs, notamment de la Commission du renseignement, se sont dits préoccupés par le respect des contrôles d'exportation américains. Un élu a déclaré : « Je ne sais pas si c'est une activité criminelle ou juste une négligence incroyable ». Nvidia fait face à des critiques pointant une priorité donnée aux profits plutôt qu'à l'intérêt national.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "publishedAt": "2026-12-11T15:59:27.000Z",
+   "sujet": "Nvidia: Jensen Huang convoqué, colérique Congrès smuggling Chine",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "Les États-Unis contrôlent l'export des puces IA avancées vers la Chine pour des raisons de sécurité nationale. Les violations de ces contrôles soulèvent des enjeux géopolitiques majeurs."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "Ce qui s'est passé",
+      "texte": "Jensen Huang s'est présenté au Congrès et a affronté des critiques acerbes. Nvidia a admis que ses puces IA avaient été introduites en contrebande en Chine, violant les contrôles d'exportation américains. Les législateurs, notamment de la Commission du renseignement, ont exprimé de graves préoccupations."
+     },
+     {
+      "emoji": "⚖️",
+      "titre": "Impact",
+      "texte": "Nvidia fait face à une pression politique intense et à des accusations mêlant profits et négligence vis-à-vis de la sécurité nationale. Cela pourrait entraîner des sanctions ou un renforcement des contrôles réglementaires."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les actions légales possibles du gouvernement américain contre Nvidia. L'évolution des contrôles d'exportation des puces IA et leurs implications pour l'industrie tech américaine."
+     }
+    ]
+   }
+  },
+  {
+   "section": "monde",
+   "emoji": "🕊️",
+   "titre": "Trump annonce un accord de cessez-le-feu Ukraine-Russie et échange de 3404 prisonniers",
+   "teaser": "Le président américain déclare que Poutine a accepté une trêve des fêtes avec échange de combattants.",
+   "contenu": "Donald Trump a annoncé vendredi qu'il avait finalisé les détails d'un accord avec Vladimir Poutine incluant une trêve dite « des fêtes » en Ukraine. L'accord prévoit un échange de 3404 prisonniers entre la Russie et l'Ukraine. Trump n'a fourni aucun détail supplémentaire sur les conditions ou la durée de cette trêve. Cette annonce intervient dans un contexte de négociations intensifiées pour trouver une sortie au conflit.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+   "publishedAt": "2026-12-11T18:05:32.000Z",
+   "sujet": "Trump annonce accord ceasefire Ukraine-Russie 3400 prisonniers",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "Le conflit Ukraine-Russie dure depuis plus de dix ans avec des milliers de morts. Les négociations pour la paix impliquent régulièrement des échanges de prisonniers comme geste de bonne volonté."
+     },
+     {
+      "emoji": "🤝",
+      "titre": "Ce qui s'est passé",
+      "texte": "Donald Trump a annoncé vendredi qu'il avait finalisé un accord avec Vladimir Poutine incluant une trêve dite « des fêtes » en Ukraine. L'accord prévoit l'échange de 3404 prisonniers entre la Russie et l'Ukraine. Trump n'a fourni aucun détail sur les conditions ou la durée de cette trêve."
+     },
+     {
+      "emoji": "✌️",
+      "titre": "Impact",
+      "texte": "Une trêve, même temporaire, pourrait permettre des négociations plus approfondies et laisser respirer les civils. L'échange de prisonniers représente un geste d'apaisement significatif entre les belligérants."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "La mise en œuvre concrète de cette trêve et sa durée réelle. Les conditions sous-jacentes de l'accord qui pourraient mener à un cessez-le-feu plus permanent. Les détails que Trump s'engage à révéler."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Gadi Eisenkot, ancien chef militaire, devient premier ministre d'Israël après un vote serré du Knesset, évinçant Benjamin Netanyahu.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
+  },
+  {
+   "texte": "Tom Brown, cofondateur d'Anthropic, va donner des actions de son entreprise à près de 20 millions d'enfants américains via les Trump Accounts.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+  },
+  {
+   "texte": "Austen Goolsbee, président de la Réserve fédérale de Chicago, s'inquiète d'une inflation des services qui s'aggrave, notamment liée aux investissements en intelligence artificielle.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+  },
+  {
+   "texte": "Une panne du prestataire 401(k) Principal Financial Group perturbe les systèmes d'épargne-retraite chez American Express, McCormick et d'autres entreprises.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Pétrole chute 5% sur espoirs désescalade Iran",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Baisse majeure des prix pétroliers suite à signaux politiques US-Israël sur négociations Iran; impact direct sur marchés énergétiques et inflation mondiale",
+    "placement": "principal"
+   },
+   {
+    "label": "Nvidia: Jensen Huang convoqué, colérique Congrès smuggling Chine",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Audition tendue au Congrès américain sur exportation chips vers Chine; risque réglementaire majeur et enjeu sécurité nationale; action Nvidia perd tous ses gains",
+    "placement": "principal"
+   },
+   {
+    "label": "Netflix remporte droits mondiaux 2030-2034 pour 3,8 milliards",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Méga-deal média Netflix vs Amazon-Fox; signale pivot streaming vers contenus live événementiels, mais hors cœur finance/marchés",
+    "placement": null
+   },
+   {
+    "label": "Trump annonce accord ceasefire Ukraine-Russie 3400 prisonniers",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce géopolitique majeure d'impact mondial sur marchés énergétiques, risk-off, et trajectoire conflits; tout le monde en parle",
+    "placement": "principal"
+   },
+   {
+    "label": "Gadi Eisenkot devient premier ministre Israël, Netanyahu évincé",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Changement de gouvernement Israël après vote serré; événement majeur affectant géopolitique Moyen-Orient et marchés",
+    "placement": "bref"
+   },
+   {
+    "label": "Inflation services persiste, Fed s'inquiète, Goolsbee alerte",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Préoccupation Fed sur inflation persistante services et AI buildout; signal avant décisions taux printemps déjà signalé 2026-12-08, peu de nouveau",
+    "placement": "bref"
+   },
+   {
+    "label": "Principal Financial outage frappe 401(k), Amex et McCormick affectés",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Panne infrastructure 401(k) aux USA; risque opérationnel et continuité affaires pour employeurs, mais portée limitée à un fournisseur",
+    "placement": "bref"
+   },
+   {
+    "label": "Anthropic: Tom Brown donne actions à 20 millions enfants via Trump Accounts",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Annonce philanthropique fondateur Anthropic de donner parts aux enfants; curiosité sur governance et fiscalité, mais pas impact majeur sur valorisation/stratégie",
+    "placement": "bref"
+   },
+   {
+    "label": "Économie UK stagne octobre, croissance globale solide",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Données macro octobre UK faibles attendu; confirme ralentissement mais croissance annuelle robuste, signal mineur avant prochaines données",
+    "placement": null
+   },
+   {
+    "label": "Karman SpaceX-inspired lève 320M pour refroidir data centers",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Financement majeur startup cooling infra data centers; pertinent pour tendance investissement AI infra, mais pas transaction de premier plan",
+    "placement": null
+   },
+   {
+    "label": "Data centers Texas: 344 projets passent audit ERCOT",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Contrôle régulateur sur boom data centers Texas; signal de frein régulateur mais volume importante activité, suivi suite retards AI infra",
+    "placement": null
+   },
+   {
+    "label": "OVHCloud retrouve SBF120, M6 sort indice",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Reclassement indice boursier; recomposition technique mineure du SBF 120, non-événement pour stratégies d'investissement",
+    "placement": null
+   },
+   {
+    "label": "Congrès US évite shutdown après vote Sénat",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accord bipartisan sur financement fédéral USA; supprime risque shutdown mais sujet récurrent, peu d'impact marché désormais",
+    "placement": null
+   },
+   {
+    "label": "Attentat Kiev: général Sirchenko et 3 militaires tués par Russie",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Attentat géopolitique majeur en Ukraine tuant général haut gradé; tout le monde en parle, impacte perception escalade Russie-Ukraine",
+    "placement": "principal"
+   },
+   {
+    "label": "Budget France 2027: Lecornu 118 amendements avant 49.3",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite du budget défendu par 49.3 déjà traité 2026-12-09; détail procédure législative, peu nouveau aujourd'hui",
+    "placement": null
+   },
+   {
+    "label": "Dario Amodei Anthropic CEO Time Person of Year 2026",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Reconnaissance médias sur CEO AI avant date, sujet culturel majeur mais pas d'impact affaires; repris hier par prédiction markets",
+    "placement": null
+   },
+   {
+    "label": "Divers: politique intérieure France, UK régulation essence, littérature, RH, divertissement",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Tribunes, politique intérieure France/UK, procédures judiciaires Le Pen, divertissement (Groland, Skydance), faits divers maires, conseils RH, tech secondaire hors domaine",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-11",
+ "_date": "2026-12-11",
+ "generatedAt": "2026-12-11T18:53:12.358Z",
+ "sourceCount": 54,
+ "costUSD": 0.0343
+}
