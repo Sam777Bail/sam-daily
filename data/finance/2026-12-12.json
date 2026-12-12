@@ -1,0 +1,275 @@
+{
+ "titre": "Serbie: catastrophe industrielle, 11 morts et 1600 blessés",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "monde",
+   "emoji": "🔥",
+   "titre": "Explosion massive dans une usine d'explosifs près de Belgrade",
+   "teaser": "Une série de déflagrations extrêmement puissantes a ravagé une usine d'armement en Serbie, faisant au moins 11 morts et plus de 1600 blessés.",
+   "contenu": "Une énorme explosion suivie de détonations en chaîne s'est produite dans une usine d'explosifs de la banlieue de Belgrade. Le bilan atteint au minimum 11 décès et 1600 blessés hospitalisés, dont des enfants. Les déflagrations visibles depuis Belgrade ont soufflé portes et fenêtres de nombreuses habitations et provoqué une secousse sismique de magnitude 2,8. Les autorités redoutent un bilan humain plus lourd. La Serbie a décrété un deuil national de trois jours.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+   "publishedAt": "2026-12-12T14:33:28.000Z",
+   "sujet": "Explosion usine d'explosifs Serbie: 11 morts, 1600+ blessés",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏭",
+      "titre": "Contexte",
+      "texte": "La Serbie possède des installations industrielles d'explosifs dans la région de Belgrade. Ces sites sont des infrastructures sensibles dont les accidents peuvent avoir des conséquences graves sur les zones densément peuplées."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Ce qui s'est passé",
+      "texte": "Une explosion massive suivie de détonations en chaîne s'est produite dans une usine d'explosifs près de Belgrade. Les déflagrations ont causé au minimum 11 décès et 1600 blessés hospitalisés, endommagé habitations et provoqué une secousse sismique de magnitude 2,8."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Le drame touche aussi des enfants parmi les victimes. Les dégâts matériels s'étendent à l'ensemble du quartier avec portes et fenêtres soufflées. La Serbie a déclaré un deuil national de trois jours."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les autorités craignent un bilan final plus lourd que les chiffres actuels. Les investigations détermineront les causes de cette explosion majeure."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "🏛️",
+   "titre": "Le Congrès américain vote le budget jusqu'à mars 2027",
+   "teaser": "Le Sénat américain a approuvé un projet de loi de financement évitant de justesse un shutdown gouvernemental.",
+   "contenu": "Le Sénat a voté un projet de loi de financement qui reconduira les dépenses publiques au niveau actuel jusqu'à mars 2027. Cette approbation intervient au dernier moment pour éviter une fermeture gouvernementale. Le texte reconduira les financements sans augmentation majeure.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "publishedAt": "2026-12-12T02:05:02.000Z",
+   "sujet": "Congrès: projet loi financement jusqu'à mars 2027, shutdown évité",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏛️",
+      "titre": "Contexte",
+      "texte": "Le gouvernement américain doit renouveler régulièrement son autorisation de dépenses pour fonctionner. Sans accord, une fermeture gouvernementale (shutdown) paralyse les services fédéraux."
+     },
+     {
+      "emoji": "✅",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le Sénat a voté un projet de loi de financement reconduisant les dépenses au niveau actuel jusqu'à mars 2027. Ce vote intervient au dernier moment pour éviter une fermeture gouvernementale. Les financements sont reconduits sans augmentation majeure."
+     },
+     {
+      "emoji": "💰",
+      "titre": "Impact",
+      "texte": "Le gouvernement américain pourra continuer à fonctionner normalement. Les services fédéraux restent opérationnels pendant cette période."
+     },
+     {
+      "emoji": "📅",
+      "titre": "À surveiller",
+      "texte": "Un nouveau vote sera nécessaire en mars 2027 pour reconduire le financement. Les débats budgétaires pourraient reprendre à cette date."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "OpenAI a manqué ses objectifs de revenus en novembre 2026",
+   "teaser": "OpenAI a enregistré un ralentissement significatif de ses revenus et n'a pas atteint ses cibles en novembre.",
+   "contenu": "OpenAI a manqué la majorité de ses objectifs de revenus pour novembre 2026, selon les informations disponibles. Cette contreperformance reflète un ralentissement majeur des revenus de la plateforme. Le chiffre contraste avec la trajectoire de croissance antérieure de la startup.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "publishedAt": "2026-12-12T17:27:55.000Z",
+   "sujet": "OpenAI manque ses cibles de revenus novembre 2026",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "OpenAI est une startup de l'intelligence artificielle très suivie par les investisseurs. Sa croissance des revenus est un indicateur clé de la demande pour ses services d'IA."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "OpenAI a manqué la majorité de ses objectifs de revenus en novembre 2026. Cette contreperformance reflète un ralentissement majeur des revenus de la plateforme."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Ce résultat contraste fortement avec la trajectoire de croissance antérieure de la startup. Les investisseurs pourraient réviser leurs attentes sur la performance d'OpenAI."
+     },
+     {
+      "emoji": "🔮",
+      "titre": "À surveiller",
+      "texte": "Les raisons exactes du ralentissement des revenus restent à clarifier. L'évolution des revenus sur les prochains mois indiquera si c'est un creux temporaire ou une tendance durable."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Ryanair et Jet2 ont subi une fuite de données affectant environ 575000 passagers, selon les autorités britanniques.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "L'approbation de Trump sur sa gestion de l'inflation a atteint un creux record selon le sondage CNBC All-America Economic Survey.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
+  },
+  {
+   "texte": "Le décès de Warren Buffett pourrait rendre Berkshire Hathaway plus vulnérable aux attaques des investisseurs activistes, selon le Wall Street Journal.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+  },
+  {
+   "texte": "Les entreprises de cybersécurité recrutent d'urgence face à l'intensification des cyberattaques et des alertes fédérales.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Explosion usine d'explosifs Serbie: 11 morts, 1600+ blessés",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Catastrophe majeure avec bilan lourd, deuil national déclaré, couverture massive; événement dont tout le monde parle aujourd'hui",
+    "placement": "principal"
+   },
+   {
+    "label": "OpenAI manque ses cibles de revenus novembre 2026",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal faible de ralentissement pour géant de l'IA à suivi important, mais rumeur/reportage sans confirmation officielle",
+    "placement": "principal"
+   },
+   {
+    "label": "Nvidia: retard dépôt rapports, scrutin Trump et sécurité nationale",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite du dossier Huang/espionnage/sécurité du 10-11 déc; nouvelle couche: retard de dépôt et questions sur clearance soulevées au Congrès, impacte crédibilité et capacité opérationnelle du leader du s",
+    "placement": null
+   },
+   {
+    "label": "Belgique: PM Bart De Wever démissionne sur crise budgétaire",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Instabilité politique majeure en UE, deuxième refus après novembre; peut impacter stabilité budgétaire zone euro et sentiment de risque politique",
+    "placement": null
+   },
+   {
+    "label": "Ryanair et Jet2 victimes de fuite données 575k passagers",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Cyberattaque significative sur compagnies de transport; signal de pression accrue sur sécurité IT, mentionné dans contexte vague d'onslaught cyber",
+    "placement": "bref"
+   },
+   {
+    "label": "Congrès: projet loi financement jusqu'à mars 2027, shutdown évité",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal majeur de stabilité politique USA; vote crucial qui élimine risque shutdown immédiat et fixe calendrier budgétaire jusqu'à mars",
+    "placement": "principal"
+   },
+   {
+    "label": "Trump approbation inflation chute record (sondage CNBC)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Sondage sur sentiment politique vs enjeu économique; utile pour gauge volatilité politique autour inflation/coût de vie, mais opinion plutôt que donnée factuelle",
+    "placement": "bref"
+   },
+   {
+    "label": "Buffett mort: Berkshire Hathaway craint vulnérabilité aux activistes",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Suite du décès reporté hier; concern board sur risque activiste post-Buffett pertinent pour investisseurs BRK, mais spéculatif (rapporté par WSJ, pas annonce officielle)",
+    "placement": "bref"
+   },
+   {
+    "label": "Tom Brown (Anthropic) offre parts IA à enfants USA 2022-2026",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite sujet 11 déc; geste de communication/PR sur richesse IA générative, intérêt secondaire pour investisseurs/deal world",
+    "placement": null
+   },
+   {
+    "label": "Cyberattaques intensification: firmes sécurité recrutent d'urgence",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Trend macro: escalade menaces cyber, pression RH et ressources dans secteur défense; signal d'alerte générale mais sans cibles ou deals spécifiques",
+    "placement": "bref"
+   },
+   {
+    "label": "Principal Financial outage 401(k): disruptions AmEx, McCormick persist",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite outage 11 déc; nouvelle: durée prolongée au-delà 24h, impact corporate notifications, risque réputationnel et conformité pour Principal",
+    "placement": null
+   },
+   {
+    "label": "Kalshi: contrats élection et sports dominent bloc trades",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Plateforme prédiction/dérivés marginale pour institutionnels; dato intéressant sur nouveaux hedge instruments mais niche",
+    "placement": null
+   },
+   {
+    "label": "Nouveaux règles Medicaid 2027: exigences travail et exemptions",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal réglementaire USA post-Trump; impacte marché santé et RH mais détail politique plutôt que choc économique immédiat",
+    "placement": null
+   },
+   {
+    "label": "Divers",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Rugby (Servat éviction), PSG/Paris FC derby, tribunes opinion (Bitcoin), décor vitrines Noël, SpaceX wall, Maroc-Espagne migration, Threads feature, Fauna robots, livres Noël, Best of Tech&Co replays,",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-12",
+ "_date": "2026-12-12",
+ "generatedAt": "2026-12-12T17:32:10.453Z",
+ "sourceCount": 45,
+ "costUSD": 0.0268
+}
