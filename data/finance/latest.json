@@ -1,5 +1,5 @@
 {
- "titre": "Serbie: catastrophe industrielle, 11 morts et 1600 blessés",
+ "titre": "Serbie endeuillée, commerce USA-Vietnam s'accélère, tensions au Moyen-Orient",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -8,105 +8,140 @@
  "articles": [
   {
    "section": "monde",
-   "emoji": "🔥",
-   "titre": "Explosion massive dans une usine d'explosifs près de Belgrade",
-   "teaser": "Une série de déflagrations extrêmement puissantes a ravagé une usine d'armement en Serbie, faisant au moins 11 morts et plus de 1600 blessés.",
-   "contenu": "Une énorme explosion suivie de détonations en chaîne s'est produite dans une usine d'explosifs de la banlieue de Belgrade. Le bilan atteint au minimum 11 décès et 1600 blessés hospitalisés, dont des enfants. Les déflagrations visibles depuis Belgrade ont soufflé portes et fenêtres de nombreuses habitations et provoqué une secousse sismique de magnitude 2,8. Les autorités redoutent un bilan humain plus lourd. La Serbie a décrété un deuil national de trois jours.",
+   "emoji": "🚨",
+   "titre": "Explosion en Serbie : le bilan révisé à 13 morts et 1800 blessés",
+   "teaser": "Une usine d'explosifs de Belgrade a connu plusieurs déflagrations, provoquant une secousse de magnitude 2,8 et enclenchant trois jours de deuil national.",
+   "contenu": "Plusieurs explosions se sont produites dans une usine d'explosifs en banlieue de Belgrade, spécialisée dans la fabrication d'explosifs à usages militaire et civil. Le bilan s'élève à 13 morts et environ 1800 blessés. L'Institut national de sismologie a enregistré une secousse de magnitude 2,8. Les autorités serbes ne peuvent pas affirmer avec certitude s'il s'agit d'un sabotage, d'un accident isolé ou d'une erreur humaine. La Serbie entre dans une période officielle de trois jours de deuil national.",
    "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-   "publishedAt": "2026-12-12T14:33:28.000Z",
-   "sujet": "Explosion usine d'explosifs Serbie: 11 morts, 1600+ blessés",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+   "publishedAt": "2026-12-13T10:16:57.000Z",
+   "sujet": "Explosion usine d'explosifs Serbie: bilan révisé à 13 morts, 1800 blessés",
    "comprendre": {
     "sections": [
      {
       "emoji": "🏭",
       "titre": "Contexte",
-      "texte": "La Serbie possède des installations industrielles d'explosifs dans la région de Belgrade. Ces sites sont des infrastructures sensibles dont les accidents peuvent avoir des conséquences graves sur les zones densément peuplées."
+      "texte": "La Serbie possède une usine d'explosifs en banlieue de Belgrade qui produit des explosifs à usage militaire et civil. Cette installation est un site stratégique pour le pays."
      },
      {
       "emoji": "💥",
       "titre": "Ce qui s'est passé",
-      "texte": "Une explosion massive suivie de détonations en chaîne s'est produite dans une usine d'explosifs près de Belgrade. Les déflagrations ont causé au minimum 11 décès et 1600 blessés hospitalisés, endommagé habitations et provoqué une secousse sismique de magnitude 2,8."
+      "texte": "Plusieurs explosions se sont produites dans l'usine, faisant 13 morts et environ 1800 blessés. L'Institut national de sismologie a enregistré une secousse de magnitude 2,8. Les autorités ne savent pas encore s'il s'agit d'un sabotage, d'un accident ou d'une erreur humaine."
      },
      {
       "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Le drame touche aussi des enfants parmi les victimes. Les dégâts matériels s'étendent à l'ensemble du quartier avec portes et fenêtres soufflées. La Serbie a déclaré un deuil national de trois jours."
+      "texte": "Le bilan humain est lourd avec de nombreux blessés. La Serbie entre dans une période officielle de trois jours de deuil national en réaction à cette tragédie."
      },
      {
       "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Les autorités craignent un bilan final plus lourd que les chiffres actuels. Les investigations détermineront les causes de cette explosion majeure."
+      "texte": "L'enquête sur les causes réelles de l'explosion sera cruciale. Selon les conclusions, cela pourrait avoir des implications sécuritaires ou géopolitiques importantes pour la région."
      }
     ]
    }
   },
   {
-   "section": "economie",
-   "emoji": "🏛️",
-   "titre": "Le Congrès américain vote le budget jusqu'à mars 2027",
-   "teaser": "Le Sénat américain a approuvé un projet de loi de financement évitant de justesse un shutdown gouvernemental.",
-   "contenu": "Le Sénat a voté un projet de loi de financement qui reconduira les dépenses publiques au niveau actuel jusqu'à mars 2027. Cette approbation intervient au dernier moment pour éviter une fermeture gouvernementale. Le texte reconduira les financements sans augmentation majeure.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "publishedAt": "2026-12-12T02:05:02.000Z",
-   "sujet": "Congrès: projet loi financement jusqu'à mars 2027, shutdown évité",
+   "section": "business",
+   "emoji": "📋",
+   "titre": "États-Unis et Vietnam scellent un accord commercial majeur au G20",
+   "teaser": "Le Vietnam supprime les droits de douane sur de nombreux produits américains dans un accord que Trump doit signer lundi en Floride.",
+   "contenu": "Un nouvel accord commercial entre les États-Unis et le Vietnam sera signé en marge du sommet du G20 en Floride lundi. Le Vietnam s'engage à supprimer les droits de douane sur de nombreux produits américains. Le représentant de la Maison Blanche au Commerce, Jamieson Greer, a qualifié le Vietnam de « nouveau marché très prometteur » pour les États-Unis. Cet accord s'inscrit dans la stratégie commerciale plus large de l'administration Trump.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/un-nouveau-marche-tres-prometteur-pour-les-etats-unis-le-vietnam-va-supprimer-les-droits-de-douane-sur-de-nombreux-produits-americains_AD-202612130318.html",
+   "publishedAt": "2026-12-13T15:31:01.000Z",
+   "sujet": "Accord commercial USA-Vietnam: suppression droits de douane",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🏛️",
+      "emoji": "🌏",
       "titre": "Contexte",
-      "texte": "Le gouvernement américain doit renouveler régulièrement son autorisation de dépenses pour fonctionner. Sans accord, une fermeture gouvernementale (shutdown) paralyse les services fédéraux."
+      "texte": "Le Vietnam et les États-Unis entretiennent des relations commerciales croissantes. Cette négociation s'inscrit dans la stratégie commerciale plus large de l'administration Trump."
      },
      {
-      "emoji": "✅",
+      "emoji": "✍️",
       "titre": "Ce qui s'est passé",
-      "texte": "Le Sénat a voté un projet de loi de financement reconduisant les dépenses au niveau actuel jusqu'à mars 2027. Ce vote intervient au dernier moment pour éviter une fermeture gouvernementale. Les financements sont reconduits sans augmentation majeure."
+      "texte": "Un nouvel accord commercial entre les États-Unis et le Vietnam sera signé lundi en marge du G20 en Floride. Le Vietnam s'engage à supprimer les droits de douane sur de nombreux produits américains. Le représentant de la Maison Blanche au Commerce a qualifié le Vietnam de « nouveau marché très prometteur »."
      },
      {
-      "emoji": "💰",
+      "emoji": "📈",
       "titre": "Impact",
-      "texte": "Le gouvernement américain pourra continuer à fonctionner normalement. Les services fédéraux restent opérationnels pendant cette période."
+      "texte": "Cet accord ouvre le marché vietnamien aux produits américains et renforce les liens commerciaux entre les deux pays. Il reflète les priorités commerciales de l'administration américaine actuelle."
      },
      {
-      "emoji": "📅",
+      "emoji": "📋",
       "titre": "À surveiller",
-      "texte": "Un nouveau vote sera nécessaire en mars 2027 pour reconduire le financement. Les débats budgétaires pourraient reprendre à cette date."
+      "texte": "Les détails spécifiques de l'accord et son impact sur les entreprises des deux pays seront importants à suivre. Les réactions d'autres partenaires commerciaux méritent attention."
      }
     ]
    }
   },
   {
-   "section": "tech",
-   "emoji": "🤖",
-   "titre": "OpenAI a manqué ses objectifs de revenus en novembre 2026",
-   "teaser": "OpenAI a enregistré un ralentissement significatif de ses revenus et n'a pas atteint ses cibles en novembre.",
-   "contenu": "OpenAI a manqué la majorité de ses objectifs de revenus pour novembre 2026, selon les informations disponibles. Cette contreperformance reflète un ralentissement majeur des revenus de la plateforme. Le chiffre contraste avec la trajectoire de croissance antérieure de la startup.",
-   "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "publishedAt": "2026-12-12T17:27:55.000Z",
-   "sujet": "OpenAI manque ses cibles de revenus novembre 2026",
+   "section": "monde",
+   "emoji": "⚓",
+   "titre": "Iran : trois pétroliers visés par des mines dans le détroit d'Ormuz",
+   "teaser": "L'Iran accuse trois navires-citernes d'avoir heurté des mines et pris feu dans le détroit hautement stratégique, malgré une escorte militaire américaine.",
+   "contenu": "Selon la Marine de la Garde révolutionnaire iranienne, trois pétroliers ont heurté des mines et ont pris feu dans le détroit d'Ormuz. Ces incidents se sont produits malgré la présence d'escortes militaires américaines chargées de protéger le transit dans ce passage économiquement crucial. Ces événements raviven les tensions géopolitiques autour de cette voie maritime stratégique.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "publishedAt": "2026-12-13T13:40:54.000Z",
+   "sujet": "Iran: trois pétroliers touchent mines, prennent feu détroit Hormuz",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🤖",
+      "emoji": "🚢",
       "titre": "Contexte",
-      "texte": "OpenAI est une startup de l'intelligence artificielle très suivie par les investisseurs. Sa croissance des revenus est un indicateur clé de la demande pour ses services d'IA."
+      "texte": "Le détroit d'Ormuz est une voie maritime stratégique et économiquement cruciale pour le commerce mondial. Les escortes militaires américaines y assurent la protection des navires."
      },
      {
-      "emoji": "📉",
+      "emoji": "⚓",
       "titre": "Ce qui s'est passé",
-      "texte": "OpenAI a manqué la majorité de ses objectifs de revenus en novembre 2026. Cette contreperformance reflète un ralentissement majeur des revenus de la plateforme."
+      "texte": "Trois pétroliers ont heurté des mines et ont pris feu dans le détroit d'Ormuz selon la Marine de la Garde révolutionnaire iranienne. Ces incidents se sont produits malgré la présence d'escortes militaires américaines chargées de protéger le transit."
+     },
+     {
+      "emoji": "🔥",
+      "titre": "Impact",
+      "texte": "Ces incidents menacent la stabilité du commerce maritime mondial et mettent en évidence la vulnérabilité des routes commerciales stratégiques. Ils raviven les tensions géopolitiques existantes."
      },
      {
       "emoji": "⚡",
-      "titre": "Impact",
-      "texte": "Ce résultat contraste fortement avec la trajectoire de croissance antérieure de la startup. Les investisseurs pourraient réviser leurs attentes sur la performance d'OpenAI."
+      "titre": "À surveiller",
+      "texte": "L'identification de la source des mines est cruciale pour comprendre les acteurs impliqués. Les réactions américaines et internationales à ces attaques seront déterminantes pour la stabilité régionale."
+     }
+    ]
+   }
+  },
+  {
+   "section": "politique",
+   "emoji": "🤝",
+   "titre": "Trump rencontrera Xi Jinping au sommet du G20 en Floride lundi",
+   "teaser": "Un sommet bilatéral entre le président américain et le leader chinois est attendu en marge de la réunion du G20.",
+   "contenu": "Le président Donald Trump est attendu pour rencontrer le président chinois Xi Jinping lors du sommet du G20 qui se tiendra en Floride lundi. Cette rencontre au sommet intervient dans un contexte de tensions commerciales et géopolitiques entre les deux puissances. Le timing coïncide avec la signature de l'accord avec le Vietnam, marquant une semaine diplomatique chargée pour l'administration américaine.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "publishedAt": "2026-12-12T20:28:14.000Z",
+   "sujet": "Trump rencontre Xi Jinping sommet G20 Floride: sommet bilatéral attendu",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤝",
+      "titre": "Contexte",
+      "texte": "Les États-Unis et la Chine connaissent des tensions commerciales et géopolitiques importantes depuis plusieurs années. Les rencontres au sommet restent rares et symboliquement importantes."
      },
      {
-      "emoji": "🔮",
+      "emoji": "🎯",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le président Trump rencontrera le président Xi Jinping lors du sommet du G20 en Floride lundi. Cette rencontre coïncide avec la signature de l'accord commercial États-Unis-Vietnam."
+     },
+     {
+      "emoji": "🌐",
+      "titre": "Impact",
+      "texte": "Cette rencontre est une occasion de dialoguer directement sur les tensions bilatérales. Elle marque une semaine diplomatique chargée pour l'administration américaine avec plusieurs initiatives commerciales."
+     },
+     {
+      "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les raisons exactes du ralentissement des revenus restent à clarifier. L'évolution des revenus sur les prochains mois indiquera si c'est un creux temporaire ou une tendance durable."
+      "texte": "Le contenu et les résultats de cette rencontre au sommet seront essentiels pour évaluer les perspectives des relations sino-américaines. Les déclarations après la réunion fourniront des indications sur d'éventuels accords ou désaccords."
      }
     ]
    }
@@ -114,162 +149,243 @@
  ],
  "enbref": [
   {
-   "texte": "Ryanair et Jet2 ont subi une fuite de données affectant environ 575000 passagers, selon les autorités britanniques.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+   "texte": "Canada et Inde normalisent leurs relations avec un accord de libre-échange supprimant ou réduisant les droits de douane sur plus de 95% des échanges.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/quasiment-tous-les-droits-de-douane-sont-reduits-ou-supprimes-le-canada-et-l-inde-scellent-leur-reconciliation-avec-un-accord-de-libre-echange_AD-202612130270.html"
   },
   {
-   "texte": "L'approbation de Trump sur sa gestion de l'inflation a atteint un creux record selon le sondage CNBC All-America Economic Survey.",
+   "texte": "Le PDG d'Anthropic, Dario Amodei, avertit que les dirigeants technologiques comme Jensen Huang et Mark Zuckerberg sous-estiment la nature imprévisible des systèmes d'IA.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
+   "lien": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
   },
   {
-   "texte": "Le décès de Warren Buffett pourrait rendre Berkshire Hathaway plus vulnérable aux attaques des investisseurs activistes, selon le Wall Street Journal.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+   "texte": "D'anciens responsables de la sécurité chez OpenAI et Anthropic demandent aux législateurs de freiner le développement de l'IA en réponse aux pressions compétitives internes.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
   },
   {
-   "texte": "Les entreprises de cybersécurité recrutent d'urgence face à l'intensification des cyberattaques et des alertes fédérales.",
+   "texte": "Les hedge funds détectent un repricing rapide du risque sur les marchés 2026, les fortes ventes d'actions et la volatilité accrue redessinent les stratégies d'investissement.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+   "lien": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Explosion usine d'explosifs Serbie: 11 morts, 1600+ blessés",
+    "label": "Accord commercial USA-Vietnam: suppression droits de douane",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accord de libre-échange majeur signé en marge du G20, réduction/suppression de droits de douane sur 95% des échanges, impact direct sur les tarifs douaniers de Trump et la géopolitique commerciale mon",
+    "placement": "principal"
+   },
+   {
+    "label": "Canada-Inde: accord de libre-échange, droits de douane réduits",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accord commercial significatif réduisant droits de douane sur 95% des échanges, utile pour comprendre le contexte de négociations commerciales mondiales post-Trump, mais moins central que l'accord USA",
+    "placement": "bref"
+   },
+   {
+    "label": "Explosion usine d'explosifs Serbie: bilan révisé à 13 morts, 1800 blessés",
     "kind": "conversation",
     "tier": "A",
     "nouveau": true,
     "coverage": 2,
-    "raison": "Catastrophe majeure avec bilan lourd, deuil national déclaré, couverture massive; événement dont tout le monde parle aujourd'hui",
+    "raison": "Sujet déjà couvert le 12 décembre (11 morts, 1600+ blessés), mise à jour du bilan avec découverte de nouveaux corps et deuil national déclaré; événement majeur de portée géopolitique (usine d'explosif",
     "placement": "principal"
    },
    {
-    "label": "OpenAI manque ses cibles de revenus novembre 2026",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal faible de ralentissement pour géant de l'IA à suivi important, mais rumeur/reportage sans confirmation officielle",
-    "placement": "principal"
-   },
-   {
-    "label": "Nvidia: retard dépôt rapports, scrutin Trump et sécurité nationale",
+    "label": "Droits de douane Trump: 20% sur produits européens, guerre commerciale",
     "kind": "domaine",
     "tier": "A",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Suite du dossier Huang/espionnage/sécurité du 10-11 déc; nouvelle couche: retard de dépôt et questions sur clearance soulevées au Congrès, impacte crédibilité et capacité opérationnelle du leader du s",
+    "raison": "Annoncé le 2 avril 2026, article de rappel/contextualisation de politique tarifaire majeure; repris ici car contexte d'accords commerciaux simultanés, mais pas de fait nouveau marquant aujourd'hui.",
     "placement": null
    },
    {
-    "label": "Belgique: PM Bart De Wever démissionne sur crise budgétaire",
+    "label": "Pape Léon XIV crée sept nouveaux cardinaux, dont Laurent Ulrich (Paris)",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Événement majeur dans l'Église catholique (consistoire février 2027), promotionde l'archevêque de Paris, sujet dont tous les médias parlent mais sans impact direct sur finance/marchés.",
+    "placement": null
+   },
+   {
+    "label": "Duralex: État accorde prêt 4 millions euros, sortie redressement judiciaire",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 2,
+    "raison": "Prêt d'État validé en octobre, publié au Journal officiel dimanche; deal de restructuration PME, mais ampleur modeste et sans impact macro/marchés directs; utile contexte sur politique industrielle fr",
+    "placement": null
+   },
+   {
+    "label": "Anthropic CEO Dario Amodei: AI technology 'unpredictable', leaders underestimate risques",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal d'alerte d'un leader majeur du secteur IA sur imprévisibilité technologique; relevant pour compréhension des valuations et régulation tech, mais opinion plutôt que fait officiel.",
+    "placement": "bref"
+   },
+   {
+    "label": "OpenAI manque cibles revenus novembre, ralentissement majeur rapporté",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Sujet déjà couvert 12 décembre; relayé à nouveau aujourd'hui, illustre tendance inquiétante pour valuation AI; mais pas de fait nouveau marquant depuis hier.",
+    "placement": null
+   },
+   {
+    "label": "Principal Financial Group: outage 401(k) bloque clients plusieurs jours",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Sujet déjà couvert 11 décembre (outage frappe 401k, Amex, McCormick); relayé aujourd'hui avec témoignage client; illustre fragilité infrastructure financière mais sans impact nouveal majeur.",
+    "placement": null
+   },
+   {
+    "label": "Iran: trois pétroliers touchent mines, prennent feu détroit Hormuz",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Incident militaire en zone critique pour énergie mondiale (détroit Hormuz); risque d'escalade géopolitique Iran-USA; impact potentiel sur pétrole/gaz, à suivre absolument.",
+    "placement": "principal"
+   },
+   {
+    "label": "David Lisnard meeting présidentiel Lyon: programme 35h, retraite, immigration",
     "kind": "conversation",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Instabilité politique majeure en UE, deuxième refus après novembre; peut impacter stabilité budgétaire zone euro et sentiment de risque politique",
+    "raison": "Événement politique majeur (12-15k personnes), candidat libéral percée sondages; sujet conversationnel dont tous parlent, mais sans impact direct sur marchés/réglementation financière à court terme.",
     "placement": null
    },
    {
-    "label": "Ryanair et Jet2 victimes de fuite données 575k passagers",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
+    "label": "Macron tournée Antilles fin mandat: mea culpa, valorisation bilan",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": false,
     "coverage": 1,
-    "raison": "Cyberattaque significative sur compagnies de transport; signal de pression accrue sur sécurité IT, mentionné dans contexte vague d'onslaught cyber",
-    "placement": "bref"
+    "raison": "Fait politique intérieur français sans impact macro/marchés; tournée de fin de mandat, reportage contextuel.",
+    "placement": null
    },
    {
-    "label": "Congrès: projet loi financement jusqu'à mars 2027, shutdown évité",
+    "label": "Trump rencontre Xi Jinping sommet G20 Floride: sommet bilatéral attendu",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Signal majeur de stabilité politique USA; vote crucial qui élimine risque shutdown immédiat et fixe calendrier budgétaire jusqu'à mars",
+    "raison": "Rencontre de haut niveau USA-Chine en marge G20; signal fort géopolitique dans contexte guerres commerciales/technologiques; impact potentiel sur sanctions, tech, marchés.",
     "placement": "principal"
    },
    {
-    "label": "Trump approbation inflation chute record (sondage CNBC)",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Sondage sur sentiment politique vs enjeu économique; utile pour gauge volatilité politique autour inflation/coût de vie, mais opinion plutôt que donnée factuelle",
-    "placement": "bref"
-   },
-   {
-    "label": "Buffett mort: Berkshire Hathaway craint vulnérabilité aux activistes",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Suite du décès reporté hier; concern board sur risque activiste post-Buffett pertinent pour investisseurs BRK, mais spéculatif (rapporté par WSJ, pas annonce officielle)",
-    "placement": "bref"
-   },
-   {
-    "label": "Tom Brown (Anthropic) offre parts IA à enfants USA 2022-2026",
+    "label": "Banques européennes manquent d'échelle continentale, consolidation lente",
     "kind": "domaine",
     "tier": "B",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Suite sujet 11 déc; geste de communication/PR sur richesse IA générative, intérêt secondaire pour investisseurs/deal world",
+    "raison": "Analyse Economist sur consolidation bancaire Europe; tendance de long terme, pas de fait nouveau marquant aujourd'hui.",
     "placement": null
    },
    {
-    "label": "Cyberattaques intensification: firmes sécurité recrutent d'urgence",
+    "label": "Ex-OpenAI et Anthropic safety staff demandent législation freinage IA",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Trend macro: escalade menaces cyber, pression RH et ressources dans secteur défense; signal d'alerte générale mais sans cibles ou deals spécifiques",
+    "raison": "Signal d'inquiétude interne ex-salariés IA majors sur sécurité vs concurrence; relevant pour régulation et risques systémiques tech, mais opinion/plaidoyer plutôt que décision officielle.",
     "placement": "bref"
    },
    {
-    "label": "Principal Financial outage 401(k): disruptions AmEx, McCormick persist",
+    "label": "Hedge funds signalent repricing risque rapide marché 2026, volatilité",
     "kind": "domaine",
-    "tier": "A",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal de professionnels marchés sur volatilité/ajustement risque; utile pour surveillance tensions marchés, mais analyse plutôt que fait officiel.",
+    "placement": "bref"
+   },
+   {
+    "label": "Janus Henderson: avertissement bull market, dilemme Fed croissance",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Gestionnaire asset management alerte sur risque croissance/risque marché; utile signl, mais prévision/opinion plutôt que donnée macro officielle.",
+    "placement": null
+   },
+   {
+    "label": "BP: attention déploiement gains géopolitiques Iran, rachat actions?",
+    "kind": "domaine",
+    "tier": "B",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Suite outage 11 déc; nouvelle: durée prolongée au-delà 24h, impact corporate notifications, risque réputationnel et conformité pour Principal",
+    "raison": "Spéculation investisseurs sur usage gains Iran (guerre commerciale); impact pétrole positif, mais article d'analyse sans décision d'entreprise nouvelle.",
     "placement": null
    },
    {
-    "label": "Kalshi: contrats élection et sports dominent bloc trades",
+    "label": "Somali Airlines reprend service après 35 ans disparition",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fait historique/conversationnel (retour compagnie aérienne), mais sans impact finance/marchés.",
+    "placement": null
+   },
+   {
+    "label": "Marine Le Pen juge Macron sans légitimité pour accord budget UE",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Polémique politique française intérieure; déclaration candidate opposition, sans impact décision officielle.",
+    "placement": null
+   },
+   {
+    "label": "Secteur défense allemand profite chômage industrie auto, recrutement",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Plateforme prédiction/dérivés marginale pour institutionnels; dato intéressant sur nouveaux hedge instruments mais niche",
+    "raison": "Trend géopolitique: redéploiement ressources vers défense face crise auto; signal d'économie réelle allemande et tensions géopolitiques.",
     "placement": null
    },
    {
-    "label": "Nouveaux règles Medicaid 2027: exigences travail et exemptions",
-    "kind": "domaine",
-    "tier": "B",
+    "label": "Lee Majors acteur décédé 87 ans, L'homme qui valait 3 milliards",
+    "kind": "conversation",
+    "tier": "C",
     "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal réglementaire USA post-Trump; impacte marché santé et RH mais détail politique plutôt que choc économique immédiat",
+    "coverage": 2,
+    "raison": "Décès personnalité people/divertissement; sujet conversationnel majeur dans médias généralistes, sans rapport finance.",
     "placement": null
    },
    {
-    "label": "Divers",
+    "label": "Divers: politique intérieure, tech mineure, faits divers, lifestyle",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 2,
-    "raison": "Rugby (Servat éviction), PSG/Paris FC derby, tribunes opinion (Bitcoin), décor vitrines Noël, SpaceX wall, Maroc-Espagne migration, Threads feature, Fauna robots, livres Noël, Best of Tech&Co replays,",
+    "raison": "Regroupement articles sans pertinence finance/marchés: politique intérieure France (mouvements lycéens, campagne présidentielle détails), tech anecdotique (Tetris AI, neuralese Microsoft), faits diver",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-12",
- "_date": "2026-12-12",
- "generatedAt": "2026-12-12T17:32:10.453Z",
- "sourceCount": 45,
- "costUSD": 0.0268
+ "date": "2026-12-13",
+ "_date": "2026-12-13",
+ "generatedAt": "2026-12-13T16:52:21.762Z",
+ "sourceCount": 49,
+ "costUSD": 0.0373
 }
