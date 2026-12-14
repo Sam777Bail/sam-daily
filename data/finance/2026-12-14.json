@@ -1,0 +1,446 @@
+{
+ "titre": "G20 Miami: Poutine contre-attaque, tech en chaos, Microsoft et Meta paralysées",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "politique",
+   "emoji": "🌍",
+   "titre": "G20 Miami: Poutine défend l'offensive ukrainienne, dénonce les sanctions occidentales",
+   "teaser": "En visioconférence depuis la Russie, le président russe réfute le qualificatif d'invasion et accuse l'Occident de provoquer une désindustrialisation européenne.",
+   "contenu": "Vladimir Poutine s'est exprimé par visioconférence depuis sa résidence de Valdaï pour participer au G20 accueilli par Donald Trump en Floride. Il a légitimé son opération militaire de 2022 en Ukraine, refusant de la qualifier d'invasion. Poutine a fustigé les sanctions occidentales, les accusant de se traduire en Europe par une désindustrialisation. Le sommet rassemble les chefs d'État et de gouvernement pour deux jours, avec l'Ukraine et le commerce sino-américain au cœur des enjeux. Plusieurs rencontres bilatérales sont programmées.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/elles-se-traduisent-pour-l-europe-par-une-desindustrialisation-devant-le-g20-vladimir-poutine-fustige-les-sanctions-occidentales-contre-la-russie_AD-202612140670.html",
+   "publishedAt": "2026-12-14T17:08:02.000Z",
+   "sujet": "G20 Miami: Poutine défend offensive Ukraine, fustige sanctions occidentales",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "Le G20 réunit les principaux dirigeants économiques mondiaux. Vladimir Poutine participe via visioconférence depuis la Russie, tandis que Donald Trump accueille le sommet en Floride."
+     },
+     {
+      "emoji": "📢",
+      "titre": "Ce qui s'est passé",
+      "texte": "Poutine a défendu l'offensive militaire de 2022 en Ukraine en refusant de l'appeler une invasion. Il a aussi critiqué les sanctions occidentales, les accusant de causer une désindustrialisation en Europe."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Ces déclarations renforcent les tensions géopolitiques au G20. Elles compliquent les discussions sur l'Ukraine et le commerce mondial."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les rencontres bilatérales prévues au sommet et les positions que prendront les autres pays face aux arguments russes sur les sanctions."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "🏢",
+   "titre": "ASML prise entre Washington et La Haye au G20 sur les restrictions chinoises",
+   "teaser": "Le Premier ministre des Pays-Bas compte confronter Trump sur les contrôles d'exportation américains qui menaceraient les ventes de la géante des puces à la Chine.",
+   "contenu": "ASML, fournisseur crucial des puces IA de Nvidia, se retrouve au cœur d'une dispute commerciale au G20 de Miami. Le Premier ministre néerlandais Rob Jetten entend presser Donald Trump sur les restrictions d'exportation américaines proposées, qui impacteraient directement les ventes d'ASML vers la Chine. Cette tension illustre les enjeux géopolitiques croissants autour de la technologie des semi-conducteurs.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+   "publishedAt": "2026-12-14T14:32:45.000Z",
+   "sujet": "ASML export controls dispute: PM Pays-Bas pressera Trump au G20",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "ASML est un fournisseur clé de technologie pour les puces IA. Les semi-conducteurs sont devenus un enjeu majeur de concurrence entre les États-Unis et la Chine."
+     },
+     {
+      "emoji": "📢",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le Premier ministre néerlandais Rob Jetten compte presser Trump au G20 sur les restrictions d'exportation américaines proposées, qui affecteraient directement les ventes d'ASML vers la Chine."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "ASML se trouve prise entre les intérêts américains et néerlandais, risquant une réduction de ses marchés lucratifs. Les tensions commerciales s'intensifient autour de la technologie."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "La position finale de Trump sur les restrictions d'exportation et les négociations entre les États-Unis et les Pays-Bas."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "Google rénove Gemini pour affronter Muse et Dots dans les agents IA",
+   "teaser": "L'agent Gemini repensé peut désormais passer des appels, effectuer des achats et gérer proactivement agendas et messageries.",
+   "contenu": "Google a refondu son agent IA Gemini pour mieux rivaliser avec les nouveaux venus Muse et Dots. Le nouvel agent peut effectuer des achats, appeler des entreprises et gérer de façon proactive les agendas et boîtes mail des utilisateurs. Cette version redessinée est déployée aux États-Unis, Canada, Australie et Corée du Sud. L'initiative reflète l'intensification de la concurrence dans le marché des agents IA autonomes.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "publishedAt": "2026-12-14T17:00:00.000Z",
+   "sujet": "Google redessine agent Gemini pour rivaliser avec Muse et Dots",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "Le marché des agents IA autonomes se développe rapidement avec plusieurs entreprises qui lancent de nouveaux produits. La concurrence s'intensifie entre les géants technologiques."
+     },
+     {
+      "emoji": "📢",
+      "titre": "Ce qui s'est passé",
+      "texte": "Google a refondu son agent IA Gemini pour mieux rivaliser avec Muse et Dots. Le nouvel agent peut effectuer des achats, appeler des entreprises et gérer les agendas et emails des utilisateurs."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Google renforce sa position face à la concurrence émergente dans les agents IA. Les utilisateurs disposent désormais d'outils plus autonomes et capables de gérer des tâches complexes."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "L'adoption de Gemini par les utilisateurs et les réactions de Muse et Dots face à cette amélioration."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Meta résout rapidement l'outage sur Instagram, Facebook et WhatsApp après dysfonctionnements d'envoi d'images et d'affichage de profils.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "Le gouvernement français impose la TVA à 20% sur Canal+ via l'article 49.3 malgré le rejet unanime de l'Assemblée et du Sénat, le groupe dénonce une pénalisation de l'exception culturelle.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
+  },
+  {
+   "texte": "Microsoft 365 et Teams connaissent une panne mondiale affectant principalement l'Europe, perturbant l'accès à SharePoint, OneDrive et autres services essentiels.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+  },
+  {
+   "texte": "Oracle publie ses résultats ce soir sous tension alors que les investisseurs s'inquiètent de la hausse des coûts en capital liée aux dépenses IA massives.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "G20 Miami: Poutine défend offensive Ukraine, fustige sanctions occidentales",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 3,
+    "raison": "Sommet majeur avec enjeux géopolitiques et commerciaux mondiaux (Ukraine, USA-Chine); Poutine défend en direct son offensive militaire devant les leaders mondiaux.",
+    "placement": "principal"
+   },
+   {
+    "label": "BP sort de la mer du Nord après 60 ans pour 3,6 milliards de dollars",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Transaction majeure dans l'énergie; impact sur stratégie énergétique britannique et allocation du capital de BP, mais limité géographiquement.",
+    "placement": null
+   },
+   {
+    "label": "Google redessine agent Gemini pour rivaliser avec Muse et Dots",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Avancée tech IA notable (achats, appels, gestion calendrier) mais produit concurrent régional; impact marché secondaire vs Nvidia/OpenAI.",
+    "placement": "principal"
+   },
+   {
+    "label": "Panne majeure Meta (Instagram, Facebook, WhatsApp) résolue rapidement",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Outage massive d'une des plus grandes infrastructures numériques mondiales; risque opérationnel et perception de résilience, mais résolu.",
+    "placement": "bref"
+   },
+   {
+    "label": "France: TVA Canal+ maintenue à 20% via 49.3 malgré rejets parlementaires",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Décision fiscale impactant groupe majeur français et secteur audiovisuel; illustre fragmentation gouvernance budgétaire française, mais portée sectorielle.",
+    "placement": "bref"
+   },
+   {
+    "label": "Microsoft 365 et Teams en panne mondiale (surtout Europe)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Outage infrastructure critique mondiale affectant entreprises et opérations; mais résolution en cours, sans impact durable signalé.",
+    "placement": "bref"
+   },
+   {
+    "label": "Banque du Japon relèvement des taux attendu vendredi",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Décision banque centrale majeure sur politique monétaire, mais annoncée/attendue, pas de nouvel élément aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "BCE dévoile design nouveaux billets euros (fleuves et oiseaux)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce officielle BCE, mais enjeu cosmétique sans impact économique ou marché; détail communication institutionnelle.",
+    "placement": null
+   },
+   {
+    "label": "Oracle résultats ce soir, inquiétudes sur coûts capitaux IA",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce résultats géant tech majeur tonight; signal sur CapEx IA et rentabilité, contexte d'inquiétudes sur durabilité investissements tech.",
+    "placement": "bref"
+   },
+   {
+    "label": "Nexity supprime 475 postes (27% effectifs promotion) en crise immobilière",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Plan social majeur numéro 1 promoteur français; signal détresse secteur immobilier résidentiel français, mais limité géographiquement.",
+    "placement": null
+   },
+   {
+    "label": "Cyberattaque: milliers de sites gouvernementaux USA exposés (Microsoft flaw)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Faille sécurité majeure affectant centaines d'infrastructures gouvernementales USA; risque systémique cyber généralisé, mais déjà connu dimanche.",
+    "placement": null
+   },
+   {
+    "label": "JPMorgan: dépenses infra IA atteindront plafond 2027, puis plateau",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal majeur M&A head JPMorgan sur ralentissement investissements IA; impacte valorisations tech et attentes marché pour 2027-2028.",
+    "placement": null
+   },
+   {
+    "label": "Hedge fund Altana Wealth parie contre assureurs-vie sur risque crédit privé",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Alerte secteur financier majeur: risque de fire sale assureurs 2027; reprend thème déjà porté mais positionne court structuré.",
+    "placement": null
+   },
+   {
+    "label": "Stellantis réduit production Amérique du Nord (inventaires excédentaires)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce production géant auto; ajustement baissier capacité marché NA, signal faiblesse demande automobile USA.",
+    "placement": null
+   },
+   {
+    "label": "Panne Principal Financial Group: 401(k) disruption Darden, Stanley Black & Decker",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Outage prestations retraite USA, mais limité prestataire spécifique; impact corporatif secondaire, résolution attendue.",
+    "placement": null
+   },
+   {
+    "label": "ASML export controls dispute: PM Pays-Bas pressera Trump au G20",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Croisement géopolitique-tech-marché majeur: restrictions USA sur ASML-Chine discutées au G20; impact chips IA et supply-chain Nvidia/industrie.",
+    "placement": "principal"
+   },
+   {
+    "label": "Kara lève 8,2M$ pour refroidir puces IA avec diamants synthétiques",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Financement seed-stage deeptech IA; innovation intéressante mais pré-commerciale, impact mineur marché court terme.",
+    "placement": null
+   },
+   {
+    "label": "Cyberattaques: AJ Bell (UK) victime incident sécurité, 575k passagers affectés",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Incident cyber confirmé mais suite de tendance déjà rapportée hier (Ryanair/Jet2); nouvelle victime confirme vague mais pas événement distinct.",
+    "placement": null
+   },
+   {
+    "label": "France budget 2027: motions censure rejetées, première partie PLF adoptée",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Vote officiel budgétaire France; stabilité gouvernementale court terme confirmée, impact fiscal/économie française, mais déjà espéré.",
+    "placement": null
+   },
+   {
+    "label": "CNews: Arcom prononce amendes record 650k€ (groupe Bolloré)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Sanction régulation audiovisuelle majeure; impact groupe Bolloré secondaire, enjeu régalien français local.",
+    "placement": null
+   },
+   {
+    "label": "Vinci Concessions menace hausse tarifs péages jusqu'à 61,8% (encadrement strict)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Annonce tarifaire secteur infrastructure France; impact utilisateurs mais hausse finalement encadrée légalement.",
+    "placement": null
+   },
+   {
+    "label": "Trump menace offensive militaire USA contre Iran, impacte débat défense",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Escalade géopolitique majeure (Iran) affectant budget défense USA; impacte pétrole/énergie/marché à terme, mais énoncé rhétorique.",
+    "placement": null
+   },
+   {
+    "label": "Israël: Yaïr Golan (gauche) nouveau ministre sécurité, dépolitise institution",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suivi politique interne Israël post-Eisenkot; angle RH ministériel, sans impact marché ou transactions majeure identifié.",
+    "placement": null
+   },
+   {
+    "label": "France politique: Gabriel Attal maintient candidature présidentielle 2027",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Polémique politique interne française (primaire droite-centre annulée); sans impact économique ou marché.",
+    "placement": null
+   },
+   {
+    "label": "Belgique gouvernement chute, ex-coalition redoute élections anticipées",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Politique intérieure Belgique; sans impact macro économique immédiat si reconstruction gouvernementale probante.",
+    "placement": null
+   },
+   {
+    "label": "DOJ n'engage pas action contre Lisa Cook avant audition",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Procédure politique USA (nomination Fed); détail juridique sans impact marché.",
+    "placement": null
+   },
+   {
+    "label": "ECB nominations President et Executive Board members",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Processus succession BCE, mais avis technique déjà connu/processus établi; pas décision nouvelle majeure.",
+    "placement": null
+   },
+   {
+    "label": "Black Forest Labs rachète Mimic Robotics pour robots manipulation IA",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Acquisition robotique-IA; transaction pré-commerciale deeptech, impact marché fintech/hardware secondaire.",
+    "placement": null
+   },
+   {
+    "label": "Rockfi fintech privée: 60 conseillers convaincus en 3 ans, assureurs partenaires",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Portrait startup fintech française; croissance organique secteur wealth, mais sans transaction ou événement bourse.",
+    "placement": null
+   },
+   {
+    "label": "Vay expansion robotaxis Las Vegas → Austin (voitures téléguidées)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Expansion startup mobilité; marché de niche USA, sans impact macro mobilité ou valuation majeure.",
+    "placement": null
+   },
+   {
+    "label": "Microsoft investigation outage 365 Teams SharePoint OneDrive (résolu)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suivi panne infrastructure Microsoft déjà rapportée; fausse alerte si résolu.",
+    "placement": null
+   },
+   {
+    "label": "IndiGo annule centaines vols panne Microsoft mondiale",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Conséquence cascade panne Microsoft; illustration impact mais détail secondaire.",
+    "placement": null
+   },
+   {
+    "label": "Divers (tribunes, conseils intemporels, people, loisirs, petits résultats)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Contenu éditorial intemporel, tribunes, conseils, divertissement, listes cadeaux, émissions TV: hors domaine finance/M&A/marchés.",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-14",
+ "_date": "2026-12-14",
+ "generatedAt": "2026-12-14T18:13:30.477Z",
+ "sourceCount": 54,
+ "costUSD": 0.0377
+}
