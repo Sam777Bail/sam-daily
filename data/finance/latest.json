@@ -1,5 +1,5 @@
 {
- "titre": "G20 Miami: Poutine contre-attaque, tech en chaos, Microsoft et Meta paralysées",
+ "titre": "G20 Miami : Trump isolé, Ukraine absente de la déclaration",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -9,69 +9,34 @@
   {
    "section": "politique",
    "emoji": "🌍",
-   "titre": "G20 Miami: Poutine défend l'offensive ukrainienne, dénonce les sanctions occidentales",
-   "teaser": "En visioconférence depuis la Russie, le président russe réfute le qualificatif d'invasion et accuse l'Occident de provoquer une désindustrialisation européenne.",
-   "contenu": "Vladimir Poutine s'est exprimé par visioconférence depuis sa résidence de Valdaï pour participer au G20 accueilli par Donald Trump en Floride. Il a légitimé son opération militaire de 2022 en Ukraine, refusant de la qualifier d'invasion. Poutine a fustigé les sanctions occidentales, les accusant de se traduire en Europe par une désindustrialisation. Le sommet rassemble les chefs d'État et de gouvernement pour deux jours, avec l'Ukraine et le commerce sino-américain au cœur des enjeux. Plusieurs rencontres bilatérales sont programmées.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/elles-se-traduisent-pour-l-europe-par-une-desindustrialisation-devant-le-g20-vladimir-poutine-fustige-les-sanctions-occidentales-contre-la-russie_AD-202612140670.html",
-   "publishedAt": "2026-12-14T17:08:02.000Z",
-   "sujet": "G20 Miami: Poutine défend offensive Ukraine, fustige sanctions occidentales",
+   "titre": "G20 Miami : la déclaration finale ignore l'Ukraine, le Brésil refuse de signer",
+   "teaser": "Le sommet du G20 organisé par Trump s'achève avec une déclaration sans mention de la guerre ukrainienne et sans signature brésilienne.",
+   "contenu": "La « Déclaration de Doral » du G20 de Miami a été signée par la quasi-totalité des pays membres, mais sans le Brésil et sans la moindre référence à l'Ukraine, pourtant revenue régulièrement dans les débats. Emmanuel Macron « regrette » cette absence, qui reflète les divisions du sommet. Donald Trump, hôte de la réunion dans son golf de Floride, s'est trouvé isolé face aux Européens et à la Chine, notamment sur son soutien à la Russie et sa politique de taxes douanières. Certains pays refusent également le terme de « superintelligence » choisi par Trump pour désigner l'intelligence artificielle.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-donnera-une-conference-de-presse-de-cloture-du-sommet-avant-de-diner-avec-xi-jinping-lors-d-une-nouvelle-rencontre_6821562_3210.html",
+   "publishedAt": "2026-12-15T20:09:45.000Z",
+   "sujet": "G20 Miami: déclaration finale sans mention Ukraine, Brésil refuse signature",
    "comprendre": {
     "sections": [
      {
       "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "Le G20 réunit les principaux dirigeants économiques mondiaux. Vladimir Poutine participe via visioconférence depuis la Russie, tandis que Donald Trump accueille le sommet en Floride."
+      "texte": "Le G20 réunit les 20 plus grandes économies mondiales pour coordonner les politiques économiques. Les tensions géopolitiques actuelles rendent ces sommets difficiles, notamment entre pays occidentaux et la Russie."
      },
      {
-      "emoji": "📢",
+      "emoji": "✍️",
       "titre": "Ce qui s'est passé",
-      "texte": "Poutine a défendu l'offensive militaire de 2022 en Ukraine en refusant de l'appeler une invasion. Il a aussi critiqué les sanctions occidentales, les accusant de causer une désindustrialisation en Europe."
+      "texte": "La Déclaration de Doral a été signée par presque tous les pays du G20, sauf le Brésil. Le texte ne mentionne pas l'Ukraine, malgré les débats sur le sujet. Trump s'est retrouvé isolé face aux Européens et à la Chine sur son soutien à la Russie et ses taxes douanières."
      },
      {
-      "emoji": "⚡",
+      "emoji": "📊",
       "titre": "Impact",
-      "texte": "Ces déclarations renforcent les tensions géopolitiques au G20. Elles compliquent les discussions sur l'Ukraine et le commerce mondial."
+      "texte": "Cette absence de consensus montre les profondes divisions au sein du G20. Emmanuel Macron exprime son regret face à cette impasse sur l'Ukraine."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les rencontres bilatérales prévues au sommet et les positions que prendront les autres pays face aux arguments russes sur les sanctions."
-     }
-    ]
-   }
-  },
-  {
-   "section": "business",
-   "emoji": "🏢",
-   "titre": "ASML prise entre Washington et La Haye au G20 sur les restrictions chinoises",
-   "teaser": "Le Premier ministre des Pays-Bas compte confronter Trump sur les contrôles d'exportation américains qui menaceraient les ventes de la géante des puces à la Chine.",
-   "contenu": "ASML, fournisseur crucial des puces IA de Nvidia, se retrouve au cœur d'une dispute commerciale au G20 de Miami. Le Premier ministre néerlandais Rob Jetten entend presser Donald Trump sur les restrictions d'exportation américaines proposées, qui impacteraient directement les ventes d'ASML vers la Chine. Cette tension illustre les enjeux géopolitiques croissants autour de la technologie des semi-conducteurs.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-   "publishedAt": "2026-12-14T14:32:45.000Z",
-   "sujet": "ASML export controls dispute: PM Pays-Bas pressera Trump au G20",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🤖",
-      "titre": "Contexte",
-      "texte": "ASML est un fournisseur clé de technologie pour les puces IA. Les semi-conducteurs sont devenus un enjeu majeur de concurrence entre les États-Unis et la Chine."
-     },
-     {
-      "emoji": "📢",
-      "titre": "Ce qui s'est passé",
-      "texte": "Le Premier ministre néerlandais Rob Jetten compte presser Trump au G20 sur les restrictions d'exportation américaines proposées, qui affecteraient directement les ventes d'ASML vers la Chine."
-     },
-     {
-      "emoji": "⚡",
-      "titre": "Impact",
-      "texte": "ASML se trouve prise entre les intérêts américains et néerlandais, risquant une réduction de ses marchés lucratifs. Les tensions commerciales s'intensifient autour de la technologie."
-     },
-     {
-      "emoji": "👁️",
-      "titre": "À surveiller",
-      "texte": "La position finale de Trump sur les restrictions d'exportation et les négociations entre les États-Unis et les Pays-Bas."
+      "texte": "Les désaccords sur la terminologie de l'IA et la position face à la Russie pourraient compliquer les négociations futures au G20."
      }
     ]
    }
@@ -79,34 +44,139 @@
   {
    "section": "tech",
    "emoji": "🤖",
-   "titre": "Google rénove Gemini pour affronter Muse et Dots dans les agents IA",
-   "teaser": "L'agent Gemini repensé peut désormais passer des appels, effectuer des achats et gérer proactivement agendas et messageries.",
-   "contenu": "Google a refondu son agent IA Gemini pour mieux rivaliser avec les nouveaux venus Muse et Dots. Le nouvel agent peut effectuer des achats, appeler des entreprises et gérer de façon proactive les agendas et boîtes mail des utilisateurs. Cette version redessinée est déployée aux États-Unis, Canada, Australie et Corée du Sud. L'initiative reflète l'intensification de la concurrence dans le marché des agents IA autonomes.",
-   "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "publishedAt": "2026-12-14T17:00:00.000Z",
-   "sujet": "Google redessine agent Gemini pour rivaliser avec Muse et Dots",
+   "titre": "Nvidia suspend toutes ses livraisons de puces IA en Chine",
+   "teaser": "Le géant américain des puces suspend les envois en Chine, y compris ceux non soumis aux restrictions imposées.",
+   "contenu": "Nvidia a décidé de suspendre ses livraisons de puces d'IA vers la Chine, sans distinction entre les produits soumis aux restrictions américaines et les autres. Cette mesure unilatérale élargit l'impact des sanctions technologiques américaines au-delà du cadre réglementaire habituel. Elle intervient dans un contexte de tensions géopolitiques croissantes entre Washington et Pékin sur les technologies critiques.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-le-tech-flash-nvidia-suspend-ses-livraisons-de-puces-d-ia-en-chine-par-lea-benaim-15-12_VN-202612150837.html",
+   "publishedAt": "2026-12-15T19:34:32.000Z",
+   "sujet": "Nvidia suspend livraisons puces IA en Chine",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🤖",
+      "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "Le marché des agents IA autonomes se développe rapidement avec plusieurs entreprises qui lancent de nouveaux produits. La concurrence s'intensifie entre les géants technologiques."
+      "texte": "Les États-Unis imposent des sanctions technologiques pour limiter l'accès de la Chine aux puces IA avancées. Ces restrictions font partie d'une stratégie plus large de contrôle des technologies critiques."
      },
      {
-      "emoji": "📢",
+      "emoji": "✍️",
       "titre": "Ce qui s'est passé",
-      "texte": "Google a refondu son agent IA Gemini pour mieux rivaliser avec Muse et Dots. Le nouvel agent peut effectuer des achats, appeler des entreprises et gérer les agendas et emails des utilisateurs."
+      "texte": "Nvidia a arrêté toutes ses livraisons de puces IA vers la Chine, sans différencier les produits soumis à restriction ou non. Cette décision va au-delà des sanctions officielles américaines."
      },
      {
-      "emoji": "⚡",
+      "emoji": "📊",
       "titre": "Impact",
-      "texte": "Google renforce sa position face à la concurrence émergente dans les agents IA. Les utilisateurs disposent désormais d'outils plus autonomes et capables de gérer des tâches complexes."
+      "texte": "Le blocage élargit considérablement l'impact des sanctions technologiques sur la Chine. Cela renforce les tensions géopolitiques entre Washington et Pékin."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "L'adoption de Gemini par les utilisateurs et les réactions de Muse et Dots face à cette amélioration."
+      "texte": "La réaction de la Chine à cette mesure et les possibles représailles commerciales."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "📊",
+   "titre": "Fed de New York : Williams signale de nouvelles hausses de taux malgré l'IA",
+   "teaser": "Le président de la Fed de New York affirme que l'inflation continuera à baisser mais que les taux doivent remonter.",
+   "contenu": "John Williams, président de la Réserve fédérale de New York, a exprimé sa confiance dans une baisse continue de l'inflation, tout en signalant que la banque centrale devra poursuivre ses hausses de taux directeurs. Cette position tient compte de l'impact de l'intelligence artificielle sur l'économie et les prix. Elle contraste avec les attentes de marché d'un cycle d'assouplissement monétaire, restant plutôt « hawkish ».",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "publishedAt": "2026-12-15T20:34:26.000Z",
+   "sujet": "Fed New York President Williams signale hausse taux, impacte IA",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "La Réserve fédérale américaine gère les taux d'intérêt pour contrôler l'inflation. L'IA commence à influencer les prévisions économiques et les décisions de politique monétaire."
+     },
+     {
+      "emoji": "✍️",
+      "titre": "Ce qui s'est passé",
+      "texte": "John Williams, président de la Fed de New York, a annoncé que la banque centrale poursuivrait les hausses de taux directeurs malgré l'IA. Il reste confiant dans une baisse continue de l'inflation."
+     },
+     {
+      "emoji": "📊",
+      "titre": "Impact",
+      "texte": "Cette position contrarie les attentes des marchés d'un assouplissement monétaire rapide. Elle maintient une pression sur les emprunts et l'économie."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les prochaines décisions de la Fed et l'impact réel de l'IA sur l'inflation."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🇪🇺",
+   "titre": "Mistral lève 229 millions pour renforcer le calcul souverain européen",
+   "teaser": "La startup française d'IA sécurise 229 millions d'euros de financement public pour construire des capacités de calcul indépendantes.",
+   "contenu": "Mistral annonce un financement de 229 millions d'euros soutenu par l'État français via Bpifrance Assurance Export, au titre de « garantie des projets stratégiques ». Ce financement vise à renforcer les capacités de calcul souveraines en Europe, réduisant la dépendance vis-à-vis des géants américains de l'IA. Il s'inscrit dans une stratégie d'autonomie technologique de l'Union européenne.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html",
+   "publishedAt": "2026-12-15T19:19:23.000Z",
+   "sujet": "Mistral lève 229M€ pour capacités calcul souverain Europe",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "L'Europe cherche à réduire sa dépendance vis-à-vis des géants américains de l'IA. Plusieurs initiatives nationales visent à créer une capacité technologique souveraine."
+     },
+     {
+      "emoji": "✍️",
+      "titre": "Ce qui s'est passé",
+      "texte": "Mistral a levé 229 millions d'euros via une garantie d'État français par Bpifrance Assurance Export. Ces fonds doivent renforcer les capacités de calcul souveraines en Europe."
+     },
+     {
+      "emoji": "📊",
+      "titre": "Impact",
+      "texte": "Ce financement renforce la position de Mistral en Europe et soutient l'autonomie technologique de l'UE face aux géants américains."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Le développement de Mistral et l'émergence d'autres champions européens de l'IA."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🚗",
+   "titre": "Tesla obtient l'approbation de l'UE pour sa conduite autonome dans toute l'Europe",
+   "teaser": "Le système de conduite assistée de Tesla reçoit le feu vert des 27 États membres pour une commercialisation pan-européenne.",
+   "contenu": "L'Union européenne a approuvé le système de conduite autonome avancée de Tesla pour l'ensemble de ses 27 États membres. Tesla considère cette autorisation comme une étape positive vers une sortie en Royaume-Uni. Des associations de consommateurs ont néanmoins exprimé des préoccupations sur la sécurité du système. Cette approbation constitue un élément clé des objectifs de rémunération d'Elon Musk, évalué à 1 000 milliards de dollars.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-europe-autorise-enfin-la-conduite-autonome-de-tesla-15-12_EN-202612150783.html",
+   "publishedAt": "2026-12-15T18:46:22.000Z",
+   "sujet": "Tesla obtient approbation EU pour système conduite autonome",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "L'Union européenne régule les technologies de conduite autonome pour assurer la sécurité des consommateurs. Les constructeurs automobiles cherchent à déployer ces systèmes à large échelle."
+     },
+     {
+      "emoji": "✍️",
+      "titre": "Ce qui s'est passé",
+      "texte": "L'UE a approuvé le système de conduite autonome avancée de Tesla pour tous ses 27 États membres. Tesla envisage d'étendre cette approbation au Royaume-Uni."
+     },
+     {
+      "emoji": "📊",
+      "titre": "Impact",
+      "texte": "Cette approbation est une victoire pour Tesla et Elon Musk, qui l'inclut dans ses objectifs de rémunération. Des associations de consommateurs expriment cependant des préoccupations sur la sécurité."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les premiers résultats de sécurité du système sur les routes européennes et les réactions des consommateurs."
      }
     ]
    }
@@ -114,333 +184,373 @@
  ],
  "enbref": [
   {
-   "texte": "Meta résout rapidement l'outage sur Instagram, Facebook et WhatsApp après dysfonctionnements d'envoi d'images et d'affichage de profils.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+   "texte": "Bootstrap Europe lève 183 millions d'euros pour financer la deeptech européenne avec le soutien de Bpifrance, du Fonds européen d'investissement et du groupe allemand KfW Capital.",
+   "source": "Frenchweb",
+   "lien": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
   },
   {
-   "texte": "Le gouvernement français impose la TVA à 20% sur Canal+ via l'article 49.3 malgré le rejet unanime de l'Assemblée et du Sénat, le groupe dénonce une pénalisation de l'exception culturelle.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
-  },
-  {
-   "texte": "Microsoft 365 et Teams connaissent une panne mondiale affectant principalement l'Europe, perturbant l'accès à SharePoint, OneDrive et autres services essentiels.",
-   "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
-  },
-  {
-   "texte": "Oracle publie ses résultats ce soir sous tension alors que les investisseurs s'inquiètent de la hausse des coûts en capital liée aux dépenses IA massives.",
+   "texte": "La SEC autorise WisdomTree à procéder à la tokenisation d'un ETF indice boursier américain majeur sans risque de poursuites réglementaires.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   "lien": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+  },
+  {
+   "texte": "Coinbase lance des contrats à terme perpétuels sur 55 actions américaines (JPMorgan, Nvidia, Apple, etc.) pour permettre des échanges 24h/24.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "G20 Miami: Poutine défend offensive Ukraine, fustige sanctions occidentales",
-    "kind": "conversation",
+    "label": "G20 Miami: déclaration finale sans mention Ukraine, Brésil refuse signature",
+    "kind": "domaine",
     "tier": "A",
     "nouveau": true,
-    "coverage": 3,
-    "raison": "Sommet majeur avec enjeux géopolitiques et commerciaux mondiaux (Ukraine, USA-Chine); Poutine défend en direct son offensive militaire devant les leaders mondiaux.",
+    "coverage": 2,
+    "raison": "Signal majeur de fracture géopolitique au G20: absence Ukraine dans communiqué final, désaccord Brésil et critiques Macron/Meloni. Impact direct sur stabilité géopolitique et marchés.",
     "placement": "principal"
    },
    {
-    "label": "BP sort de la mer du Nord après 60 ans pour 3,6 milliards de dollars",
+    "label": "Nvidia suspend livraisons puces IA en Chine",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision stratégique majeure d'un leader technologique face à tensions géopolitiques USA-Chine; affecte supply chain IA globale et valorisation Nvidia.",
+    "placement": "principal"
+   },
+   {
+    "label": "Fed New York President Williams signale hausse taux, impacte IA",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal majeur de banque centrale: Fed prête à continuer hausse taux malgré inflation en baisse; impacte coûts de financement IA et tech (capex massif).",
+    "placement": "principal"
+   },
+   {
+    "label": "Mistral lève 229M€ pour capacités calcul souverain Europe",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Financement stratégique État français via Bpifrance pour challenger domination Nvidia en Europe; signal politique et économique fort sur souveraineté tech.",
+    "placement": "principal"
+   },
+   {
+    "label": "Bootstrap Europe lève 183M€ pour financer deeptech européenne",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fonds de financement debt pour deeptech avec soutien Bpifrance, FEI, KfW; complète stratégie souveraineté tech mais ampleur inférieure à Mistral.",
+    "placement": "bref"
+   },
+   {
+    "label": "Tesla obtient approbation EU pour système conduite autonome",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Approbation réglementaire majeure EU pour Tesla autopilot; jalons contrats Musk ($1T pay package) et impact compétitif industrie auto européenne.",
+    "placement": "principal"
+   },
+   {
+    "label": "SEC approuve tokenisation ETF indice boursier US par WisdomTree",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal régulateur: SEC valide tokenisation actifs boursiers; ouvre marché cryptoassets institutionnels mais enjeu secondaire vs souveraineté tech/géopolitique.",
+    "placement": "bref"
+   },
+   {
+    "label": "Coinbase lance perpetual futures sur 55 actions US pour 24h/24",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Crypto-exchange élargit offres boursières; innovation marché mais secondaire comparé aux mouvements géopolitiques et financiers majeurs.",
+    "placement": "bref"
+   },
+   {
+    "label": "Pfizer prévoit baisse 5Md$ revenus 2027 (expirations brevets)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Guidance 2027 faible pour géant pharma; impact secteur pharma mais événement prévisible et secondaire vs décisions Fed/géopolitique.",
+    "placement": null
+   },
+   {
+    "label": "UnitedHealth émet guidance 2027 mixte, restructuration en cours",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Guidance secteur santé USA; relevant pour analyse secteur mais secondaire vs signaux macro et géopolitique.",
+    "placement": null
+   },
+   {
+    "label": "GM promeut Sterling Anderson (autonome/IA) à président, successions stratégiques",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Leadership change auto: orientation IA/autonome. Signal stratégique industrie mais secondaire vs approbations Tesla et tensions géopolitiques tech.",
+    "placement": null
+   },
+   {
+    "label": "Nvidia lance first open-weight decision model, défie Jev",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Nvidia poursuit innovation modèles IA malgré tensions CEO; compétition tech mais secondaire vs suspension exports Chine et signaux Fed.",
+    "placement": null
+   },
+   {
+    "label": "Irregular (AI testing startup) lève 200M$, liens OpenAI/Anthropic",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Financement AI safety/testing; marché émergent mais secondaire. Central surtout pour débat sécurité IA vs impacts macro.",
+    "placement": null
+   },
+   {
+    "label": "Sequoia lève fonds géant dédié Stripe (159Md$ valuation, pas IPO)",
     "kind": "deal",
     "tier": "B",
     "nouveau": true,
-    "coverage": 2,
-    "raison": "Transaction majeure dans l'énergie; impact sur stratégie énergétique britannique et allocation du capital de BP, mais limité géographiquement.",
+    "coverage": 1,
+    "raison": "Financement privé massif réaffirme valuation unicorn privé; signale confiance marché fintech mais pas d'événement transactionnel ou exit majeur.",
     "placement": null
    },
    {
-    "label": "Google redessine agent Gemini pour rivaliser avec Muse et Dots",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Avancée tech IA notable (achats, appels, gestion calendrier) mais produit concurrent régional; impact marché secondaire vs Nvidia/OpenAI.",
-    "placement": "principal"
-   },
-   {
-    "label": "Panne majeure Meta (Instagram, Facebook, WhatsApp) résolue rapidement",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Outage massive d'une des plus grandes infrastructures numériques mondiales; risque opérationnel et perception de résilience, mais résolu.",
-    "placement": "bref"
-   },
-   {
-    "label": "France: TVA Canal+ maintenue à 20% via 49.3 malgré rejets parlementaires",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Décision fiscale impactant groupe majeur français et secteur audiovisuel; illustre fragmentation gouvernance budgétaire française, mais portée sectorielle.",
-    "placement": "bref"
-   },
-   {
-    "label": "Microsoft 365 et Teams en panne mondiale (surtout Europe)",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Outage infrastructure critique mondiale affectant entreprises et opérations; mais résolution en cours, sans impact durable signalé.",
-    "placement": "bref"
-   },
-   {
-    "label": "Banque du Japon relèvement des taux attendu vendredi",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Décision banque centrale majeure sur politique monétaire, mais annoncée/attendue, pas de nouvel élément aujourd'hui.",
-    "placement": null
-   },
-   {
-    "label": "BCE dévoile design nouveaux billets euros (fleuves et oiseaux)",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce officielle BCE, mais enjeu cosmétique sans impact économique ou marché; détail communication institutionnelle.",
-    "placement": null
-   },
-   {
-    "label": "Oracle résultats ce soir, inquiétudes sur coûts capitaux IA",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce résultats géant tech majeur tonight; signal sur CapEx IA et rentabilité, contexte d'inquiétudes sur durabilité investissements tech.",
-    "placement": "bref"
-   },
-   {
-    "label": "Nexity supprime 475 postes (27% effectifs promotion) en crise immobilière",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Plan social majeur numéro 1 promoteur français; signal détresse secteur immobilier résidentiel français, mais limité géographiquement.",
-    "placement": null
-   },
-   {
-    "label": "Cyberattaque: milliers de sites gouvernementaux USA exposés (Microsoft flaw)",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Faille sécurité majeure affectant centaines d'infrastructures gouvernementales USA; risque systémique cyber généralisé, mais déjà connu dimanche.",
-    "placement": null
-   },
-   {
-    "label": "JPMorgan: dépenses infra IA atteindront plafond 2027, puis plateau",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal majeur M&A head JPMorgan sur ralentissement investissements IA; impacte valorisations tech et attentes marché pour 2027-2028.",
-    "placement": null
-   },
-   {
-    "label": "Hedge fund Altana Wealth parie contre assureurs-vie sur risque crédit privé",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Alerte secteur financier majeur: risque de fire sale assureurs 2027; reprend thème déjà porté mais positionne court structuré.",
-    "placement": null
-   },
-   {
-    "label": "Stellantis réduit production Amérique du Nord (inventaires excédentaires)",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce production géant auto; ajustement baissier capacité marché NA, signal faiblesse demande automobile USA.",
-    "placement": null
-   },
-   {
-    "label": "Panne Principal Financial Group: 401(k) disruption Darden, Stanley Black & Decker",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Outage prestations retraite USA, mais limité prestataire spécifique; impact corporatif secondaire, résolution attendue.",
-    "placement": null
-   },
-   {
-    "label": "ASML export controls dispute: PM Pays-Bas pressera Trump au G20",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Croisement géopolitique-tech-marché majeur: restrictions USA sur ASML-Chine discutées au G20; impact chips IA et supply-chain Nvidia/industrie.",
-    "placement": "principal"
-   },
-   {
-    "label": "Kara lève 8,2M$ pour refroidir puces IA avec diamants synthétiques",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Financement seed-stage deeptech IA; innovation intéressante mais pré-commerciale, impact mineur marché court terme.",
-    "placement": null
-   },
-   {
-    "label": "Cyberattaques: AJ Bell (UK) victime incident sécurité, 575k passagers affectés",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Incident cyber confirmé mais suite de tendance déjà rapportée hier (Ryanair/Jet2); nouvelle victime confirme vague mais pas événement distinct.",
-    "placement": null
-   },
-   {
-    "label": "France budget 2027: motions censure rejetées, première partie PLF adoptée",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Vote officiel budgétaire France; stabilité gouvernementale court terme confirmée, impact fiscal/économie française, mais déjà espéré.",
-    "placement": null
-   },
-   {
-    "label": "CNews: Arcom prononce amendes record 650k€ (groupe Bolloré)",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Sanction régulation audiovisuelle majeure; impact groupe Bolloré secondaire, enjeu régalien français local.",
-    "placement": null
-   },
-   {
-    "label": "Vinci Concessions menace hausse tarifs péages jusqu'à 61,8% (encadrement strict)",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce tarifaire secteur infrastructure France; impact utilisateurs mais hausse finalement encadrée légalement.",
-    "placement": null
-   },
-   {
-    "label": "Trump menace offensive militaire USA contre Iran, impacte débat défense",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Escalade géopolitique majeure (Iran) affectant budget défense USA; impacte pétrole/énergie/marché à terme, mais énoncé rhétorique.",
-    "placement": null
-   },
-   {
-    "label": "Israël: Yaïr Golan (gauche) nouveau ministre sécurité, dépolitise institution",
-    "kind": "conversation",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Suivi politique interne Israël post-Eisenkot; angle RH ministériel, sans impact marché ou transactions majeure identifié.",
-    "placement": null
-   },
-   {
-    "label": "France politique: Gabriel Attal maintient candidature présidentielle 2027",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Polémique politique interne française (primaire droite-centre annulée); sans impact économique ou marché.",
-    "placement": null
-   },
-   {
-    "label": "Belgique gouvernement chute, ex-coalition redoute élections anticipées",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Politique intérieure Belgique; sans impact macro économique immédiat si reconstruction gouvernementale probante.",
-    "placement": null
-   },
-   {
-    "label": "DOJ n'engage pas action contre Lisa Cook avant audition",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Procédure politique USA (nomination Fed); détail juridique sans impact marché.",
-    "placement": null
-   },
-   {
-    "label": "ECB nominations President et Executive Board members",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Processus succession BCE, mais avis technique déjà connu/processus établi; pas décision nouvelle majeure.",
-    "placement": null
-   },
-   {
-    "label": "Black Forest Labs rachète Mimic Robotics pour robots manipulation IA",
+    "label": "360Learning rachète SIMBEL (HRtech)",
     "kind": "deal",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Acquisition robotique-IA; transaction pré-commerciale deeptech, impact marché fintech/hardware secondaire.",
+    "raison": "M&A HRtech française; deal secondaire sans détails montant/impact majeur.",
     "placement": null
    },
    {
-    "label": "Rockfi fintech privée: 60 conseillers convaincus en 3 ans, assureurs partenaires",
-    "kind": "domaine",
+    "label": "RESOIL acquiert SYSFARM (550k hectares données agricoles)",
+    "kind": "deal",
     "tier": "C",
-    "nouveau": false,
+    "nouveau": true,
     "coverage": 1,
-    "raison": "Portrait startup fintech française; croissance organique secteur wealth, mais sans transaction ou événement bourse.",
+    "raison": "M&A agtech française; deal niche sans impact macro.",
     "placement": null
    },
    {
-    "label": "Vay expansion robotaxis Las Vegas → Austin (voitures téléguidées)",
+    "label": "Rodolphe Saadé (CMA CGM) entre capital Doctolib",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Entrée capital startup santé; deal secondaire sans détails montant ou impact structurel.",
+    "placement": null
+   },
+   {
+    "label": "Ferrovie dello Stato (Italie) annonce 200Md€ investissements 10 ans",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Infrastructure investissements ferroviaire EU; signal positif capex mais secondaire vs décisions macro/géopolitique.",
+    "placement": null
+   },
+   {
+    "label": "Prix essence USA baissent sous 3$ depuis mars, tensions Moyen-Orient persistent",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Énergie: essence baisse mais fragilité Hormuz (mines Iran). Relevent marché mais secondaire vs suspensions Nvidia/géopolitique G20.",
+    "placement": null
+   },
+   {
+    "label": "Accord-cadre EU: interdiction licenciements IA, droit déconnexion",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Régulation EU management algorithmique; signal politique fort mais enjeu RH secondaire vs suspension exports/financements stratégiques.",
+    "placement": null
+   },
+   {
+    "label": "Fed NY Williams: confiance inflation baisse, mais hausse taux justifiée",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal clé banque centrale USA post-inflation: taux vont monter malgré baisse prix; affecte coûts capex tech/IA, valorisations.",
+    "placement": null
+   },
+   {
+    "label": "OpenAI Skydive: piloter Mac à la voix depuis ChatGPT",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Expansion startup mobilité; marché de niche USA, sans impact macro mobilité ou valuation majeure.",
+    "raison": "Feature produit OpenAI; innovation incrémantale, non-essentiel.",
     "placement": null
    },
    {
-    "label": "Microsoft investigation outage 365 Teams SharePoint OneDrive (résolu)",
+    "label": "Spotify élargit audiobooks: 30h add-on, forfaits famille/étudiant",
     "kind": "domaine",
     "tier": "C",
-    "nouveau": false,
+    "nouveau": true,
     "coverage": 1,
-    "raison": "Suivi panne infrastructure Microsoft déjà rapportée; fausse alerte si résolu.",
+    "raison": "Diversification produit média; secondaire vs signaux macro/géopolitique.",
     "placement": null
    },
    {
-    "label": "IndiGo annule centaines vols panne Microsoft mondiale",
+    "label": "Sainsbury's fuite données (site Food to Order): noms, tél, emails",
     "kind": "domaine",
     "tier": "C",
-    "nouveau": false,
+    "nouveau": true,
     "coverage": 1,
-    "raison": "Conséquence cascade panne Microsoft; illustration impact mais détail secondaire.",
+    "raison": "Cyber-incident retail UK; secondaire vs risques systémiques/stratégiques.",
     "placement": null
    },
    {
-    "label": "Divers (tribunes, conseils intemporels, people, loisirs, petits résultats)",
+    "label": "Cyberattaque nouvelle génération: ciblage AI agents via fichiers config",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Risque sécurité AI agents; relevant débat sécurité IA mais secondaire vs signaux macro Fed/suspensions Nvidia.",
+    "placement": null
+   },
+   {
+    "label": "AI agents: problème 'busywork', difficulté mesurer productivité réelle",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Analyse/opinion sur efficacité agents IA; secondaire vs faits transactionnels/réglementaires.",
+    "placement": null
+   },
+   {
+    "label": "Enquête inflation UK: salaires ne devancent plus prix (3.4% nominal)",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Macro UK: premier arrêt progression salaire réelle en 3+ ans; signal marché travail UK affaiblit mais secondaire vs Fed USA/géopolitique.",
+    "placement": null
+   },
+   {
+    "label": "H&R Block paie 5M$ amendes (free tax filing settlement multi-états)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Amende régulateur USA; secondaire vs signaux macro/stratégie.",
+    "placement": null
+   },
+   {
+    "label": "Kalshi conteste ruling CFTC sports contracts: recours Supreme Court",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Dossier réglementaire crypto-dérivés; secondaire vs décisions macro/financements.",
+    "placement": null
+   },
+   {
+    "label": "Divers (politique intérieure France, UK, faits divers, opinions)",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
+    "coverage": 2,
+    "raison": "Politique intérieure (Lisnard, Le Pen, FFF/FIFA, sous-préfectures), opinions/analyses, polémiques locales, enquête Xenia Fedorova: hors finance/économie globale ou sans impact marché.",
+    "placement": null
+   },
+   {
+    "label": "Ukraine: plus large échange prisonniers 3000 Russes/Ukrainiens",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
     "coverage": 1,
-    "raison": "Contenu éditorial intemporel, tribunes, conseils, divertissement, listes cadeaux, émissions TV: hors domaine finance/M&A/marchés.",
+    "raison": "Événement majeur conflit Ukraine (3000+ prisonniers échangés); hors domaine finance directe mais géopolitique pèse sur marchés/stabilité.",
+    "placement": null
+   },
+   {
+    "label": "Royaume-Uni: chef armées britanniques demande reconstruction forces 'exsangues'",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal géopolitique: UK réarmement face menace russe; conversation majeure mais secondaire vs G20/Nvidia/Fed pour finance.",
+    "placement": null
+   },
+   {
+    "label": "Nvidia CEO scandal: rivaux captent parts marché chip?",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Spéculation analyse; sujet déjà traité, pas fait nouveau marquant aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "AI adoption: tous les démographiques accroissent usage IA (sondage CNBC)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Sondage/opinion; secondaire vs événements transactionnels/réglementaires.",
+    "placement": null
+   },
+   {
+    "label": "Options Apple volatilité élevée: stratégie janvier iron condor",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Conseil trading/analyse options; timing intemporel, non-essentiel.",
+    "placement": null
+   },
+   {
+    "label": "Démographie France 2026: baisse natalité ralentit (possible point bascule)",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Statistique démographique INED; macro long-terme mais non-urgent vs décisions immédiates banques centrales.",
+    "placement": null
+   },
+   {
+    "label": "Banques européennes: mesure à USA mieux que réputation suggère",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Analyse comparée secteur; opinion/contexte secondaire.",
+    "placement": null
+   },
+   {
+    "label": "19M conducteurs UK risque retards: schéma compensation auto-finance axé",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Affaire réglementaire secteur auto UK; impact consommateurs mais secondaire vs macro.",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-14",
- "_date": "2026-12-14",
- "generatedAt": "2026-12-14T18:13:30.477Z",
- "sourceCount": 54,
- "costUSD": 0.0377
+ "date": "2026-12-15",
+ "_date": "2026-12-15",
+ "generatedAt": "2026-12-15T22:25:25.306Z",
+ "sourceCount": 57,
+ "costUSD": 0.0466
 }
