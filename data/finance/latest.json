@@ -1,5 +1,5 @@
 {
- "titre": "G20 Miami : Trump isolé, Ukraine absente de la déclaration",
+ "titre": "Macron annonce Freyja, Pfizer faiblit, Wall Street efface ses gains",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -8,175 +8,175 @@
  "articles": [
   {
    "section": "politique",
-   "emoji": "🌍",
-   "titre": "G20 Miami : la déclaration finale ignore l'Ukraine, le Brésil refuse de signer",
-   "teaser": "Le sommet du G20 organisé par Trump s'achève avec une déclaration sans mention de la guerre ukrainienne et sans signature brésilienne.",
-   "contenu": "La « Déclaration de Doral » du G20 de Miami a été signée par la quasi-totalité des pays membres, mais sans le Brésil et sans la moindre référence à l'Ukraine, pourtant revenue régulièrement dans les débats. Emmanuel Macron « regrette » cette absence, qui reflète les divisions du sommet. Donald Trump, hôte de la réunion dans son golf de Floride, s'est trouvé isolé face aux Européens et à la Chine, notamment sur son soutien à la Russie et sa politique de taxes douanières. Certains pays refusent également le terme de « superintelligence » choisi par Trump pour désigner l'intelligence artificielle.",
-   "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-donnera-une-conference-de-presse-de-cloture-du-sommet-avant-de-diner-avec-xi-jinping-lors-d-une-nouvelle-rencontre_6821562_3210.html",
-   "publishedAt": "2026-12-15T20:09:45.000Z",
-   "sujet": "G20 Miami: déclaration finale sans mention Ukraine, Brésil refuse signature",
+   "emoji": "🛡️",
+   "titre": "Freyja : le premier intercepteur antibalistique européen testé début 2027",
+   "teaser": "Macron annonce le premier tir du système de défense aérien ukraino-européen Freyja pour le début 2027, alternative aux Patriot américains.",
+   "contenu": "Emmanuel Macron a reçu Volodymyr Zelensky à Paris pour faire le point sur le projet Freyja, un intercepteur de missiles balistiques développé conjointement par l'Europe et l'Ukraine. Un premier tir de test aura lieu début 2027. Ce système vise à créer une alternative européenne aux défenses aériennes américaines face à l'intensification des frappes russes. Le projet s'inscrit dans le cadre d'une « coalition antibalistique » entre la France et l'Ukraine.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/une-alternative-aux-patriot-americains-macron-annonce-que-le-systeme-de-defense-antibalistique-que-les-europeens-developpent-avec-l-ukraine-effectuera-son-premier-tir-debut-2027_AN-202612160479.html",
+   "publishedAt": "2026-12-16T13:25:03.000Z",
+   "sujet": "Macron annonce premier tir intercepteur antibalistique Freyja début 2027",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🌍",
+      "emoji": "🛡️",
       "titre": "Contexte",
-      "texte": "Le G20 réunit les 20 plus grandes économies mondiales pour coordonner les politiques économiques. Les tensions géopolitiques actuelles rendent ces sommets difficiles, notamment entre pays occidentaux et la Russie."
+      "texte": "L'Europe cherche à réduire sa dépendance aux systèmes de défense aérienne américains. Les attaques russes se sont intensifiées, créant un besoin urgent de protection contre les missiles balistiques."
      },
      {
-      "emoji": "✍️",
+      "emoji": "🚀",
       "titre": "Ce qui s'est passé",
-      "texte": "La Déclaration de Doral a été signée par presque tous les pays du G20, sauf le Brésil. Le texte ne mentionne pas l'Ukraine, malgré les débats sur le sujet. Trump s'est retrouvé isolé face aux Européens et à la Chine sur son soutien à la Russie et ses taxes douanières."
+      "texte": "Emmanuel Macron a rencontré Volodymyr Zelensky pour discuter du projet Freyja, un intercepteur antibalistique développé conjointement par l'Europe et l'Ukraine. Un premier test aura lieu début 2027 dans le cadre d'une « coalition antibalistique »."
      },
      {
-      "emoji": "📊",
+      "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Cette absence de consensus montre les profondes divisions au sein du G20. Emmanuel Macron exprime son regret face à cette impasse sur l'Ukraine."
+      "texte": "Ce projet pourrait offrir à l'Europe une alternative aux systèmes américains pour sa défense aérienne. Il renforce aussi le partenariat entre la France et l'Ukraine dans le domaine militaire."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les désaccords sur la terminologie de l'IA et la position face à la Russie pourraient compliquer les négociations futures au G20."
+      "texte": "Le résultat du premier tir de test début 2027 sera décisif pour l'avenir du programme. À suivre aussi : les autres pays européens qui pourraient rejoindre cette coalition antibalistique."
      }
     ]
    }
   },
   {
-   "section": "tech",
-   "emoji": "🤖",
-   "titre": "Nvidia suspend toutes ses livraisons de puces IA en Chine",
-   "teaser": "Le géant américain des puces suspend les envois en Chine, y compris ceux non soumis aux restrictions imposées.",
-   "contenu": "Nvidia a décidé de suspendre ses livraisons de puces d'IA vers la Chine, sans distinction entre les produits soumis aux restrictions américaines et les autres. Cette mesure unilatérale élargit l'impact des sanctions technologiques américaines au-delà du cadre réglementaire habituel. Elle intervient dans un contexte de tensions géopolitiques croissantes entre Washington et Pékin sur les technologies critiques.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-le-tech-flash-nvidia-suspend-ses-livraisons-de-puces-d-ia-en-chine-par-lea-benaim-15-12_VN-202612150837.html",
-   "publishedAt": "2026-12-15T19:34:32.000Z",
-   "sujet": "Nvidia suspend livraisons puces IA en Chine",
+   "section": "business",
+   "emoji": "💊",
+   "titre": "Pfizer prévoit une année 2027 molle, frappée par 5 milliards d'expirations brevets",
+   "teaser": "Pfizer anticipe un impact de 5 milliards de dollars l'année prochaine du fait des pertes d'exclusivité de certains produits anciens.",
+   "contenu": "Pfizer a publié une prévision prudente pour 2027, évoquant un impact négatif de 5 milliards de dollars année sur année. Cet impact provient de la perte d'exclusivité commerciale de plusieurs produits plus anciens du portefeuille du laboratoire. Cette prévision reflète les défis structurels auxquels fait face l'industrie pharmaceutique face aux expirations de brevets.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "publishedAt": "2026-12-15T15:45:20.000Z",
+   "sujet": "Pfizer prevision 2027 molle, 5 Md$ impact expirations brevets",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🌍",
+      "emoji": "💊",
       "titre": "Contexte",
-      "texte": "Les États-Unis imposent des sanctions technologiques pour limiter l'accès de la Chine aux puces IA avancées. Ces restrictions font partie d'une stratégie plus large de contrôle des technologies critiques."
+      "texte": "Les laboratoires pharmaceutiques font face à un défi majeur : les brevets de leurs anciens médicaments expirent régulièrement, supprimant leur monopole commercial."
      },
      {
-      "emoji": "✍️",
+      "emoji": "📉",
       "titre": "Ce qui s'est passé",
-      "texte": "Nvidia a arrêté toutes ses livraisons de puces IA vers la Chine, sans différencier les produits soumis à restriction ou non. Cette décision va au-delà des sanctions officielles américaines."
+      "texte": "Pfizer prévoit une année 2027 difficile avec un impact négatif de 5 milliards de dollars. Cette baisse provient de l'expiration de brevets sur plusieurs produits anciens de son portefeuille."
      },
      {
-      "emoji": "📊",
+      "emoji": "💰",
       "titre": "Impact",
-      "texte": "Le blocage élargit considérablement l'impact des sanctions technologiques sur la Chine. Cela renforce les tensions géopolitiques entre Washington et Pékin."
+      "texte": "Cette prévision reflète les défis structurels du secteur pharmaceutique face aux expirations de brevets. Les revenus de Pfizer devraient diminuer significativement l'année prochaine."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "La réaction de la Chine à cette mesure et les possibles représailles commerciales."
+      "texte": "Le lancement de nouveaux produits innovants par Pfizer pour compenser ces pertes. Les performances réelles de 2027 par rapport à ces prévisions prudentes."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "📊",
-   "titre": "Fed de New York : Williams signale de nouvelles hausses de taux malgré l'IA",
-   "teaser": "Le président de la Fed de New York affirme que l'inflation continuera à baisser mais que les taux doivent remonter.",
-   "contenu": "John Williams, président de la Réserve fédérale de New York, a exprimé sa confiance dans une baisse continue de l'inflation, tout en signalant que la banque centrale devra poursuivre ses hausses de taux directeurs. Cette position tient compte de l'impact de l'intelligence artificielle sur l'économie et les prix. Elle contraste avec les attentes de marché d'un cycle d'assouplissement monétaire, restant plutôt « hawkish ».",
+   "emoji": "📉",
+   "titre": "Wall Street efface ses gains 2026 : le Dow et le Nasdaq rouges sur l'année",
+   "teaser": "Le Dow Jones et le Nasdaq ont effacé leurs gains cumulés de 2026, pénalisés par les craintes d'inflation, de taux et d'IA.",
+   "contenu": "Le Dow Jones et le Nasdaq ont complètement annulé leurs performances positives de l'année 2026, terminant dans le rouge. D'autres marchés affichent une meilleure résistance. Wall Street traverse les dernières semaines de 2026 affaiblie par un environnement macroéconomique incertain : craintes persistantes sur l'inflation, les taux d'intérêt et les inquiétudes sur la valorisation du secteur IA.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "publishedAt": "2026-12-15T20:34:26.000Z",
-   "sujet": "Fed New York President Williams signale hausse taux, impacte IA",
+   "lien": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "publishedAt": "2026-12-16T10:12:03.000Z",
+   "sujet": "Dow et Nasdaq ont effacé gains 2026, autres marchés résistent",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🌍",
+      "emoji": "📈",
       "titre": "Contexte",
-      "texte": "La Réserve fédérale américaine gère les taux d'intérêt pour contrôler l'inflation. L'IA commence à influencer les prévisions économiques et les décisions de politique monétaire."
+      "texte": "Wall Street traverse une période d'incertitude économique avec des inquiétudes sur l'inflation, les taux d'intérêt et les valorisations du secteur IA."
      },
      {
-      "emoji": "✍️",
+      "emoji": "📉",
       "titre": "Ce qui s'est passé",
-      "texte": "John Williams, président de la Fed de New York, a annoncé que la banque centrale poursuivrait les hausses de taux directeurs malgré l'IA. Il reste confiant dans une baisse continue de l'inflation."
+      "texte": "Le Dow Jones et le Nasdaq ont complètement annulé leurs gains de 2026 et terminent l'année dans le rouge. D'autres marchés montrent une meilleure résistance."
      },
      {
-      "emoji": "📊",
+      "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Cette position contrarie les attentes des marchés d'un assouplissement monétaire rapide. Elle maintient une pression sur les emprunts et l'économie."
+      "texte": "Les investisseurs qui comptaient sur une année positive sont déçus. Cet affaiblissement reflète une incertitude macroéconomique plus large aux États-Unis."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les prochaines décisions de la Fed et l'impact réel de l'IA sur l'inflation."
+      "texte": "L'évolution de l'inflation et des taux d'intérêt en 2027. Le comportement du secteur IA, qui a dominé le marché mais suscite des doutes sur sa valorisation."
      }
     ]
    }
   },
   {
-   "section": "tech",
-   "emoji": "🇪🇺",
-   "titre": "Mistral lève 229 millions pour renforcer le calcul souverain européen",
-   "teaser": "La startup française d'IA sécurise 229 millions d'euros de financement public pour construire des capacités de calcul indépendantes.",
-   "contenu": "Mistral annonce un financement de 229 millions d'euros soutenu par l'État français via Bpifrance Assurance Export, au titre de « garantie des projets stratégiques ». Ce financement vise à renforcer les capacités de calcul souveraines en Europe, réduisant la dépendance vis-à-vis des géants américains de l'IA. Il s'inscrit dans une stratégie d'autonomie technologique de l'Union européenne.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html",
-   "publishedAt": "2026-12-15T19:19:23.000Z",
-   "sujet": "Mistral lève 229M€ pour capacités calcul souverain Europe",
+   "section": "politique",
+   "emoji": "🌍",
+   "titre": "G20 de Doral : la terminologie IA de Trump adoptée, Ukraine et climat absents",
+   "teaser": "La déclaration du G20 de Doral reprend la terminologie IA de Trump tout en occultant la guerre en Ukraine et le changement climatique.",
+   "contenu": "La Déclaration de Doral du G20 privilégie la croissance économique et la sécurité énergétique. Elle intègre les termes officiels défendus par Trump concernant l'intelligence artificielle. En revanche, la déclaration omet toute mention de la guerre en Ukraine et de la crise climatique. Ce choix reflète un recentrage des priorités du G20 vers des enjeux économiques et énergétiques.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "publishedAt": "2026-12-16T10:21:11.000Z",
+   "sujet": "G20 Doral: mention terminologie IA Trump, omission Ukraine et changement climat",
    "comprendre": {
     "sections": [
      {
       "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "L'Europe cherche à réduire sa dépendance vis-à-vis des géants américains de l'IA. Plusieurs initiatives nationales visent à créer une capacité technologique souveraine."
+      "texte": "Le G20 réunit les plus grandes économies mondiales pour coordonner les politiques économiques. Les priorités des déclarations reflètent les enjeux du moment."
      },
      {
-      "emoji": "✍️",
+      "emoji": "📋",
       "titre": "Ce qui s'est passé",
-      "texte": "Mistral a levé 229 millions d'euros via une garantie d'État français par Bpifrance Assurance Export. Ces fonds doivent renforcer les capacités de calcul souveraines en Europe."
+      "texte": "La Déclaration de Doral du G20 met l'accent sur la croissance économique et la sécurité énergétique. Elle adopte la terminologie officielle de Trump sur l'intelligence artificielle, mais omet toute mention de l'Ukraine et du climat."
      },
      {
-      "emoji": "📊",
+      "emoji": "🔄",
       "titre": "Impact",
-      "texte": "Ce financement renforce la position de Mistral en Europe et soutient l'autonomie technologique de l'UE face aux géants américains."
+      "texte": "Le G20 se réoriente vers les enjeux économiques et énergétiques au détriment des questions géopolitiques et environnementales. Les conflits régionaux comme la guerre en Ukraine ne figurent pas dans les priorités officielles."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Le développement de Mistral et l'émergence d'autres champions européens de l'IA."
+      "texte": "Les réactions des pays affectés par l'absence de mention de l'Ukraine et du climat. Les suites concrètes de la terminologie IA adoptée par le G20."
      }
     ]
    }
   },
   {
-   "section": "tech",
-   "emoji": "🚗",
-   "titre": "Tesla obtient l'approbation de l'UE pour sa conduite autonome dans toute l'Europe",
-   "teaser": "Le système de conduite assistée de Tesla reçoit le feu vert des 27 États membres pour une commercialisation pan-européenne.",
-   "contenu": "L'Union européenne a approuvé le système de conduite autonome avancée de Tesla pour l'ensemble de ses 27 États membres. Tesla considère cette autorisation comme une étape positive vers une sortie en Royaume-Uni. Des associations de consommateurs ont néanmoins exprimé des préoccupations sur la sécurité du système. Cette approbation constitue un élément clé des objectifs de rémunération d'Elon Musk, évalué à 1 000 milliards de dollars.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-europe-autorise-enfin-la-conduite-autonome-de-tesla-15-12_EN-202612150783.html",
-   "publishedAt": "2026-12-15T18:46:22.000Z",
-   "sujet": "Tesla obtient approbation EU pour système conduite autonome",
+   "section": "business",
+   "emoji": "⚠️",
+   "titre": "Jensen Huang (Nvidia) : nouvelles révélations sur des liaisons internationales",
+   "teaser": "Le PDG de Nvidia a reconnu des relations sexuelles avec au moins deux autres femmes étrangères, originaires de Slovénie et de Taïwan.",
+   "contenu": "Jensen Huang, PDG de Nvidia, a admis avoir entretenu des relations sexuelles avec au moins deux femmes supplémentaires ressortissantes d'autres pays. Ces révélations ajoutent de nouveaux éléments aux turbulences personnelles qui touchent la plus emblématique figure du secteur IA. Elles interviennent dans un contexte déjà sensitif pour le groupe en matière de gouvernance et de conformité.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "publishedAt": "2026-12-16T12:55:28.000Z",
+   "sujet": "Nvidia CEO Jensen Huang relations supplémentaires avec femmes étrangères",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🌍",
+      "emoji": "💼",
       "titre": "Contexte",
-      "texte": "L'Union européenne régule les technologies de conduite autonome pour assurer la sécurité des consommateurs. Les constructeurs automobiles cherchent à déployer ces systèmes à large échelle."
+      "texte": "Jensen Huang est le PDG de Nvidia, l'entreprise symbole du boom de l'IA. Les figures emblématiques du secteur tech sont sous scrutin pour leur gouvernance et leur comportement."
      },
      {
-      "emoji": "✍️",
+      "emoji": "📰",
       "titre": "Ce qui s'est passé",
-      "texte": "L'UE a approuvé le système de conduite autonome avancée de Tesla pour tous ses 27 États membres. Tesla envisage d'étendre cette approbation au Royaume-Uni."
+      "texte": "Jensen Huang a admis avoir entretenu des relations sexuelles avec au moins deux femmes supplémentaires de nationalités différentes. Ces révélations s'ajoutent à des turbulences personnelles précédentes."
      },
      {
-      "emoji": "📊",
+      "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Cette approbation est une victoire pour Tesla et Elon Musk, qui l'inclut dans ses objectifs de rémunération. Des associations de consommateurs expriment cependant des préoccupations sur la sécurité."
+      "texte": "Ces révélations alimentent les préoccupations concernant la gouvernance et la conformité chez Nvidia. Elles pourraient affecter la réputation du PDG et du groupe dans un contexte sensitif."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les premiers résultats de sécurité du système sur les routes européennes et les réactions des consommateurs."
+      "texte": "Les réactions de Nvidia, de ses actionnaires et de ses partenaires commerciaux. Les possibles conséquences organisationnelles ou légales pour le PDG."
      }
     ]
    }
@@ -184,373 +184,270 @@
  ],
  "enbref": [
   {
-   "texte": "Bootstrap Europe lève 183 millions d'euros pour financer la deeptech européenne avec le soutien de Bpifrance, du Fonds européen d'investissement et du groupe allemand KfW Capital.",
-   "source": "Frenchweb",
-   "lien": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+   "texte": "Les catastrophes naturelles ont généré 210 milliards de dollars de pertes économiques en 2026, contre 228 milliards en 2025, portée par une saison des ouragans exceptionnellement faible en Atlantique Nord.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/assurance-banque/une-succession-de-phenomenes-extremes-en-europe-mais-une-saison-des-ouragans-exceptionnellement-faible-dans-l-atlantique-nord-les-pertes-economiques-liees-aux-catastrophes-naturelles-baissent-encore-en-2026_AD-202612160377.html"
   },
   {
-   "texte": "La SEC autorise WisdomTree à procéder à la tokenisation d'un ETF indice boursier américain majeur sans risque de poursuites réglementaires.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+   "texte": "La Grèce inaugure sa première usine de production massive de drones, dans le cadre d'un programme de restructuration de défense doté de plus de 25 milliards d'euros d'ici 2030.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/un-veritable-bond-en-avant-pour-le-pays-la-grece-inaugure-sa-premiere-usine-de-production-de-drones_AD-202612160488.html"
   },
   {
-   "texte": "Coinbase lance des contrats à terme perpétuels sur 55 actions américaines (JPMorgan, Nvidia, Apple, etc.) pour permettre des échanges 24h/24.",
+   "texte": "Anthropic, OpenAI, Meta, SpaceX et Alphabet sont poursuivis en justice par quatre États américains pour des enjeux de sécurité de l'IA et protection des lanceurs d'alerte.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
+   "lien": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+  },
+  {
+   "texte": "Vanta licencie 16% de ses effectifs car le doublement de sa masse salariale n'a pas généré la croissance revenue attendue, traduisant une perte d'agilité.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "G20 Miami: déclaration finale sans mention Ukraine, Brésil refuse signature",
+    "label": "Macron annonce premier tir intercepteur antibalistique Freyja début 2027",
     "kind": "domaine",
     "tier": "A",
+    "nouveau": true,
+    "coverage": 3,
+    "raison": "Annonce officielle d'une capacité de défense européenne majeure avec l'Ukraine en pleine guerre; impact géopolitique et industriel de défense significatif pour l'Europe.",
+    "placement": "principal"
+   },
+   {
+    "label": "Pertes économiques catastrophes naturelles 2026: 210 Md$ contre 228 Md$ en 2025",
+    "kind": "domaine",
+    "tier": "B",
     "nouveau": true,
     "coverage": 2,
-    "raison": "Signal majeur de fracture géopolitique au G20: absence Ukraine dans communiqué final, désaccord Brésil et critiques Macron/Meloni. Impact direct sur stabilité géopolitique et marchés.",
-    "placement": "principal"
-   },
-   {
-    "label": "Nvidia suspend livraisons puces IA en Chine",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision stratégique majeure d'un leader technologique face à tensions géopolitiques USA-Chine; affecte supply chain IA globale et valorisation Nvidia.",
-    "placement": "principal"
-   },
-   {
-    "label": "Fed New York President Williams signale hausse taux, impacte IA",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal majeur de banque centrale: Fed prête à continuer hausse taux malgré inflation en baisse; impacte coûts de financement IA et tech (capex massif).",
-    "placement": "principal"
-   },
-   {
-    "label": "Mistral lève 229M€ pour capacités calcul souverain Europe",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Financement stratégique État français via Bpifrance pour challenger domination Nvidia en Europe; signal politique et économique fort sur souveraineté tech.",
-    "placement": "principal"
-   },
-   {
-    "label": "Bootstrap Europe lève 183M€ pour financer deeptech européenne",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Fonds de financement debt pour deeptech avec soutien Bpifrance, FEI, KfW; complète stratégie souveraineté tech mais ampleur inférieure à Mistral.",
+    "raison": "Données macro utiles pour assureurs et réassureurs; baisse des pertes mais toujours très élevée; pertinent pour le domaine des marchés de l'assurance et risques économiques.",
     "placement": "bref"
    },
    {
-    "label": "Tesla obtient approbation EU pour système conduite autonome",
+    "label": "Grèce inaugure première usine production drones, 25 Md€ restructuration défense",
     "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Investissement de défense majeur en Europe (25 Md€ à horizon 2030); industrie stratégique et impact économique régional; signale regain d'investissement défense en Europe.",
+    "placement": "bref"
+   },
+   {
+    "label": "Anthropic, OpenAI, Meta, SpaceX, Alphabet poursuivis par quatre États américains",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Action légale majeure contre les géants de l'IA et tech; exigences de contrôle indépendant de sécurité; impact potentiel sur régulation et coûts; concerne plusieurs domaines (tech, régulation, risques",
+    "placement": "bref"
+   },
+   {
+    "label": "Inflation UK stable, baisse essence/diesel compense hausse alimentation",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Données macro ordinaires; suite de tracking inflation habituel; pas de chiffre ou signal nouveau marquant.",
+    "placement": null
+   },
+   {
+    "label": "Vanta licencie 16% effectif, ralentissement croissance malgré doublement headcount",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal d'ajustement dans secteur SaaS/cybersécurité; compression de valorisation possible; illustre tensions sur croissance tech.",
+    "placement": "bref"
+   },
+   {
+    "label": "Deutsche Bank soupçons détournement fonds via Caroline Lang-Epstein",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Investigation bancaire historique sur fraude; relevant pour compliance et risques de réputation bancaires; détails importants pour histoire Deutsche Bank.",
+    "placement": null
+   },
+   {
+    "label": "Trump fortune crypto volatilisée, World Liberty Financial affaibli token bas",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Volatilité crypto majeure affectant champion du secteur; richesse familiale Trump impactée; signal risques crypto et championnage politique.",
+    "placement": null
+   },
+   {
+    "label": "Inflation UK légère en septembre, puis stabilité récente",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Données macro ancienne (septembre); article de tracking intemporel sans nouveau signal.",
+    "placement": null
+   },
+   {
+    "label": "Meta lance Muse en Inde sur iOS après suppression Instinct WhatsApp",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Stratégie produit Meta en Inde; enjeu concurrence applis; marché indien clé; mais impact financier secondaire.",
+    "placement": null
+   },
+   {
+    "label": "Nvidia CEO Jensen Huang relations supplémentaires avec femmes étrangères",
+    "kind": "conversation",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Approbation réglementaire majeure EU pour Tesla autopilot; jalons contrats Musk ($1T pay package) et impact compétitif industrie auto européenne.",
+    "raison": "Scandale personnel affectant CEO majeur du secteur; tout le monde en parle; risques governanace/réputationnels pour Nvidia; contexte enquêtes fédérales.",
     "placement": "principal"
    },
    {
-    "label": "SEC approuve tokenisation ETF indice boursier US par WisdomTree",
+    "label": "Grève datacenter OVHcloud Roubaix Strasbourg depuis jeudi",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Signal régulateur: SEC valide tokenisation actifs boursiers; ouvre marché cryptoassets institutionnels mais enjeu secondaire vs souveraineté tech/géopolitique.",
-    "placement": "bref"
-   },
-   {
-    "label": "Coinbase lance perpetual futures sur 55 actions US pour 24h/24",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Crypto-exchange élargit offres boursières; innovation marché mais secondaire comparé aux mouvements géopolitiques et financiers majeurs.",
-    "placement": "bref"
-   },
-   {
-    "label": "Pfizer prévoit baisse 5Md$ revenus 2027 (expirations brevets)",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Guidance 2027 faible pour géant pharma; impact secteur pharma mais événement prévisible et secondaire vs décisions Fed/géopolitique.",
+    "raison": "Risque opérationnel pour champion français cloud; impacte services numériques; pertinent mais ampleur locale.",
     "placement": null
    },
    {
-    "label": "UnitedHealth émet guidance 2027 mixte, restructuration en cours",
+    "label": "Range, Wilko, Homebase: accès données clients via breach cyberattaque",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Guidance secteur santé USA; relevant pour analyse secteur mais secondaire vs signaux macro et géopolitique.",
+    "raison": "Cyberattaque retail majeure; risques de conformité RGPD; affects chaînes de distribution UK; signal sécurité données.",
     "placement": null
    },
    {
-    "label": "GM promeut Sterling Anderson (autonome/IA) à président, successions stratégiques",
+    "label": "Marché hypothèques USA 'gelé', demande stagne malgré baisse taux",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Leadership change auto: orientation IA/autonome. Signal stratégique industrie mais secondaire vs approbations Tesla et tensions géopolitiques tech.",
+    "raison": "Signal macro sur immobilier USA; implications pour Fed policy et économie; impact sur crédit et consommation.",
     "placement": null
    },
    {
-    "label": "Nvidia lance first open-weight decision model, défie Jev",
+    "label": "Halter agtech colliers connectés valorisé 5,3 Md$",
     "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Nvidia poursuit innovation modèles IA malgré tensions CEO; compétition tech mais secondaire vs suspension exports Chine et signaux Fed.",
-    "placement": null
-   },
-   {
-    "label": "Irregular (AI testing startup) lève 200M$, liens OpenAI/Anthropic",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Financement AI safety/testing; marché émergent mais secondaire. Central surtout pour débat sécurité IA vs impacts macro.",
-    "placement": null
-   },
-   {
-    "label": "Sequoia lève fonds géant dédié Stripe (159Md$ valuation, pas IPO)",
-    "kind": "deal",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Financement privé massif réaffirme valuation unicorn privé; signale confiance marché fintech mais pas d'événement transactionnel ou exit majeur.",
-    "placement": null
-   },
-   {
-    "label": "360Learning rachète SIMBEL (HRtech)",
-    "kind": "deal",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "M&A HRtech française; deal secondaire sans détails montant/impact majeur.",
+    "raison": "Levée agtech de niche; malgré valorisation élevée, secteur très spécialisé; impact secondaire sur marchés généraux.",
     "placement": null
    },
    {
-    "label": "RESOIL acquiert SYSFARM (550k hectares données agricoles)",
-    "kind": "deal",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "M&A agtech française; deal niche sans impact macro.",
-    "placement": null
-   },
-   {
-    "label": "Rodolphe Saadé (CMA CGM) entre capital Doctolib",
-    "kind": "deal",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Entrée capital startup santé; deal secondaire sans détails montant ou impact structurel.",
-    "placement": null
-   },
-   {
-    "label": "Ferrovie dello Stato (Italie) annonce 200Md€ investissements 10 ans",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Infrastructure investissements ferroviaire EU; signal positif capex mais secondaire vs décisions macro/géopolitique.",
-    "placement": null
-   },
-   {
-    "label": "Prix essence USA baissent sous 3$ depuis mars, tensions Moyen-Orient persistent",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Énergie: essence baisse mais fragilité Hormuz (mines Iran). Relevent marché mais secondaire vs suspensions Nvidia/géopolitique G20.",
-    "placement": null
-   },
-   {
-    "label": "Accord-cadre EU: interdiction licenciements IA, droit déconnexion",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Régulation EU management algorithmique; signal politique fort mais enjeu RH secondaire vs suspension exports/financements stratégiques.",
-    "placement": null
-   },
-   {
-    "label": "Fed NY Williams: confiance inflation baisse, mais hausse taux justifiée",
+    "label": "Pfizer prevision 2027 molle, 5 Md$ impact expirations brevets",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Signal clé banque centrale USA post-inflation: taux vont monter malgré baisse prix; affecte coûts capex tech/IA, valorisations.",
-    "placement": null
+    "raison": "Prévisions revues à la baisse pour géant pharma; 5 Md$ impact direct; signal secteur pharma; pertinent évaluations big pharma.",
+    "placement": "principal"
    },
    {
-    "label": "OpenAI Skydive: piloter Mac à la voix depuis ChatGPT",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Feature produit OpenAI; innovation incrémantale, non-essentiel.",
-    "placement": null
-   },
-   {
-    "label": "Spotify élargit audiobooks: 30h add-on, forfaits famille/étudiant",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Diversification produit média; secondaire vs signaux macro/géopolitique.",
-    "placement": null
-   },
-   {
-    "label": "Sainsbury's fuite données (site Food to Order): noms, tél, emails",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Cyber-incident retail UK; secondaire vs risques systémiques/stratégiques.",
-    "placement": null
-   },
-   {
-    "label": "Cyberattaque nouvelle génération: ciblage AI agents via fichiers config",
+    "label": "Apple bride accès IA Siri avancée à iCloud+ payant",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Risque sécurité AI agents; relevant débat sécurité IA mais secondaire vs signaux macro Fed/suspensions Nvidia.",
+    "raison": "Stratégie monétisation IA Apple; création friction utilisateurs; signal modèle revenus tech IA; impact secondaire sur écosystème.",
     "placement": null
    },
    {
-    "label": "AI agents: problème 'busywork', difficulté mesurer productivité réelle",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Analyse/opinion sur efficacité agents IA; secondaire vs faits transactionnels/réglementaires.",
-    "placement": null
-   },
-   {
-    "label": "Enquête inflation UK: salaires ne devancent plus prix (3.4% nominal)",
+    "label": "Affaire Cumcum: victoire administration fiscale vs Société générale 200 Md€",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Macro UK: premier arrêt progression salaire réelle en 3+ ans; signal marché travail UK affaiblit mais secondaire vs Fed USA/géopolitique.",
+    "raison": "Fraude fiscale dividendes: défaite bancaire majeure; relevé compliance et risques Tax; important pour secteur bancaire.",
     "placement": null
    },
    {
-    "label": "H&R Block paie 5M$ amendes (free tax filing settlement multi-états)",
+    "label": "Retraite Palantir Alex Karp à Liechtenstein, régime fiscal avantagé",
     "kind": "domaine",
-    "tier": "C",
+    "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Amende régulateur USA; secondaire vs signaux macro/stratégie.",
+    "raison": "Signal optimisation fiscale géants tech; pertinent débat taxation tech en Europe; mais enjeu localisé à Liechtenstein.",
     "placement": null
    },
    {
-    "label": "Kalshi conteste ruling CFTC sports contracts: recours Supreme Court",
+    "label": "Goodfire levée 200M$ 2,1 Md$ valorisation, auditeur sécurité OpenAI",
     "kind": "domaine",
-    "tier": "C",
+    "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Dossier réglementaire crypto-dérivés; secondaire vs décisions macro/financements.",
+    "raison": "Levée significative startup IA sécurité; validation marché risques IA; mais secteur très spécialisé.",
     "placement": null
    },
    {
-    "label": "Divers (politique intérieure France, UK, faits divers, opinions)",
+    "label": "Dow et Nasdaq ont effacé gains 2026, autres marchés résistent",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal majeur: principaux indices USA à zéro année; pression inflation/taux/IA; contexte fin d'année critique pour investisseurs.",
+    "placement": "principal"
+   },
+   {
+    "label": "G20 Doral: mention terminologie IA Trump, omission Ukraine et changement climat",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Déclaration G20 officielle; impact géopolitique majeur: silence Ukraine malgré contexte; priorité croissance énergie; signal alignement Trump.",
+    "placement": "principal"
+   },
+   {
+    "label": "AstraZeneca pari 11 Md$ obésité rare vs GLP-1 boom",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Acquisition pharma majeure 11 Md$; stratégie niche vs marché grand public; pertinent secteur santé mais pari spécialisé.",
+    "placement": null
+   },
+   {
+    "label": "Démocrates facturent SpaceX: gel financement fédéral pendant enquête Starlink Ukraine",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Risque financement SpaceX; enjeu géopolitique Starlink Ukraine; impact potentiel contrats gouvernement; relevant contrats défense/espace.",
+    "placement": null
+   },
+   {
+    "label": "Budget Sécu France adopté après rejets motions censure",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Vote fiscal français majeur; impact public spending et déficits; pertinent mais processus politique intérieur France.",
+    "placement": null
+   },
+   {
+    "label": "Divers: Ginette Kolinka hommage RN débat, narcotrafiquant erreur procédure, BBC 150£ licence, impressions entreprise, né",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 2,
-    "raison": "Politique intérieure (Lisnard, Le Pen, FFF/FIFA, sous-préfectures), opinions/analyses, polémiques locales, enquête Xenia Fedorova: hors finance/économie globale ou sans impact marché.",
-    "placement": null
-   },
-   {
-    "label": "Ukraine: plus large échange prisonniers 3000 Russes/Ukrainiens",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Événement majeur conflit Ukraine (3000+ prisonniers échangés); hors domaine finance directe mais géopolitique pèse sur marchés/stabilité.",
-    "placement": null
-   },
-   {
-    "label": "Royaume-Uni: chef armées britanniques demande reconstruction forces 'exsangues'",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal géopolitique: UK réarmement face menace russe; conversation majeure mais secondaire vs G20/Nvidia/Fed pour finance.",
-    "placement": null
-   },
-   {
-    "label": "Nvidia CEO scandal: rivaux captent parts marché chip?",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Spéculation analyse; sujet déjà traité, pas fait nouveau marquant aujourd'hui.",
-    "placement": null
-   },
-   {
-    "label": "AI adoption: tous les démographiques accroissent usage IA (sondage CNBC)",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Sondage/opinion; secondaire vs événements transactionnels/réglementaires.",
-    "placement": null
-   },
-   {
-    "label": "Options Apple volatilité élevée: stratégie janvier iron condor",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Conseil trading/analyse options; timing intemporel, non-essentiel.",
-    "placement": null
-   },
-   {
-    "label": "Démographie France 2026: baisse natalité ralentit (possible point bascule)",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Statistique démographique INED; macro long-terme mais non-urgent vs décisions immédiates banques centrales.",
-    "placement": null
-   },
-   {
-    "label": "Banques européennes: mesure à USA mieux que réputation suggère",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Analyse comparée secteur; opinion/contexte secondaire.",
-    "placement": null
-   },
-   {
-    "label": "19M conducteurs UK risque retards: schéma compensation auto-finance axé",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Affaire réglementaire secteur auto UK; impact consommateurs mais secondaire vs macro.",
+    "raison": "Polémiques politiques intérieures France, faits divers, tribunes, conseils techniques, initiatives locales, opinions sans fait nouveau majeur.",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-15",
- "_date": "2026-12-15",
- "generatedAt": "2026-12-15T22:25:25.306Z",
- "sourceCount": 57,
- "costUSD": 0.0466
+ "date": "2026-12-16",
+ "_date": "2026-12-16",
+ "generatedAt": "2026-12-16T13:51:03.831Z",
+ "sourceCount": 53,
+ "costUSD": 0.041
 }
