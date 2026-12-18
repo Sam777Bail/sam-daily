@@ -1,0 +1,382 @@
+{
+ "titre": "France : croissance 0,5% en 2027, dette à 119,6% du PIB",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "economie",
+   "emoji": "📊",
+   "titre": "Banque de France révise croissance 2027 à 0,5%, déficit à 5,4%",
+   "teaser": "L'institution s'attend à un coup d'arrêt en 2026 (0,2%) et table sur une croissance modeste l'année prochaine.",
+   "contenu": "La Banque de France révise à la baisse ses prévisions pour l'économie française. Elle anticipe un coup d'arrêt en 2026 avec une croissance de 0,2%, suivie d'une reprise modeste à 0,5% en 2027. Le solde budgétaire restera élevé à 5,4% en 2027, bien au-delà du seuil de 5% retenu par le gouvernement. L'institution met en avant la hausse de la charge d'intérêts et la dégradation de la conjoncture pour justifier ces révisions. Ces prévisions confirment la poursuite de la morosité économique dans les mois à venir.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-la-banque-de-france-ne-croit-pas-aux-5-de-deficit_VN-202612180205.html",
+   "publishedAt": "2026-12-18T07:07:36.000Z",
+   "sujet": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "📊",
+      "titre": "Contexte",
+      "texte": "La Banque de France publie régulièrement des prévisions économiques pour anticiper l'évolution de l'économie française. Ces projections influencent les décisions du gouvernement en matière budgétaire et de politique économique."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Ce qui s'est passé",
+      "texte": "La Banque de France revise ses prévisions à la baisse : croissance de 0,2% en 2026 et 0,5% en 2027. Le déficit budgétaire restera à 5,4% en 2027, dépassant l'objectif gouvernemental de 5%. L'institution cite la hausse des charges d'intérêt et la dégradation économique comme causes."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "Une croissance aussi faible laisse peu de marge au gouvernement pour réduire son déficit. Le dépassement du seuil de 5% remet en question les objectifs budgétaires affichés par l'exécutif."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les mesures que le gouvernement adoptera pour relancer la croissance et réduire les dépenses publiques. L'évolution réelle de l'économie entre fin 2026 et 2027 par rapport à ces prévisions pessimistes."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "💰",
+   "titre": "Dette française atteint 119,6% du PIB, record depuis 1946",
+   "teaser": "La dette publique s'établit à 3631 milliards d'euros en fin de troisième trimestre 2026, un niveau inédit depuis la Libération.",
+   "contenu": "La dette publique française a atteint un nouveau record historique à 119,6% du produit intérieur brut, soit 3631 milliards d'euros fin septembre 2026, du jamais-vu depuis 1946. Cette explosion de l'endettement intervient alors que le gouvernement peine à réduire le déficit budgétaire. Cependant, avec la baisse des taux auxquels l'État emprunte et l'adoption d'un budget, la menace immédiate d'une crise de la dette s'éloigne. La France doit néanmoins de toute urgence reprendre en main ses finances publiques pour éviter une dégradation supplémentaire de sa situation.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+   "publishedAt": "2026-12-18T07:57:23.000Z",
+   "sujet": "Dette française atteint 119,6% du PIB, record depuis 1946",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "💳",
+      "titre": "Contexte",
+      "texte": "La dette publique française est scrutée de près par les marchés et les institutions européennes. Un ratio dette/PIB élevé limite la flexibilité budgétaire d'un État et augmente ses risques financiers."
+     },
+     {
+      "emoji": "📈",
+      "titre": "Ce qui s'est passé",
+      "texte": "La dette publique française a atteint 119,6% du PIB fin septembre 2026, soit 3631 milliards d'euros. C'est un record depuis 1946. Cette augmentation s'explique par la difficulté à réduire le déficit budgétaire."
+     },
+     {
+      "emoji": "💰",
+      "titre": "Impact",
+      "texte": "Malgré ce record historique, la baisse des taux d'intérêt réduit le coût de l'endettement pour l'État. Cependant, cette situation limite gravement les marges de manœuvre budgétaire future."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "À surveiller",
+      "texte": "Les efforts de la France pour maîtriser ses finances publiques et réduire progressivement ce ratio. L'évolution des taux d'intérêt sur les marchés, qui pourrait augmenter le coût de la dette."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "🏦",
+   "titre": "BCE : décision de politique monétaire de Christine Lagarde",
+   "teaser": "La présidente de la Banque centrale européenne a présenté les décisions monétaires de l'institution.",
+   "contenu": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE, avec un énoncé accompagné de questions-réponses. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles.",
+   "source": "BCE",
+   "lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "publishedAt": "2026-12-17T14:00:00.000Z",
+   "sujet": "BCE : décision politique monétaire et énoncé de Lagarde",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏦",
+      "titre": "Contexte",
+      "texte": "La Banque centrale européenne décide régulièrement de sa politique monétaire pour orienter l'économie de la zone euro. Christine Lagarde préside la BCE depuis 2019."
+     },
+     {
+      "emoji": "❓",
+      "titre": "Ce qui s'est passé",
+      "texte": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles."
+     },
+     {
+      "emoji": "⚡",
+      "titre": "Impact",
+      "texte": "Impossible à évaluer faute d'informations détaillées sur les décisions annoncées."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Les annonces complètes de la BCE concernant les taux directeurs et les mesures de politique monétaire. L'impact de ces décisions sur l'économie française et la zone euro."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "Nvidia : Lutnick défend Huang face aux sénateurs, affaire de contrebande vers la Chine",
+   "teaser": "Le secrétaire au commerce américain a témoigné devant le Sénat pour défendre le PDG d'Nvidia dans un scandale d'exportation de puces.",
+   "contenu": "Howard Lutnick, secrétaire au commerce et proche de Donald Trump, a témoigné devant la commission bancaire du Sénat pour défendre Jensen Huang, PDG de Nvidia, dans le cadre d'une enquête parlementaire. L'administration Trump est pointée du doigt pour avoir tardé à placer Megaspeed sur la liste rouge des entreprises étrangères. Cette entreprise est soupçonnée d'avoir orchestré une vaste contrebande de puces dernier cri vers la Chine, impliquant selon les médias la maîtresse du PDG de Nvidia. Lutnick a affirmé ne connaître aucune façon dont Huang aurait compromis la sécurité nationale, qualifiant la situation de \"folle\" par certains sénateurs.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+   "publishedAt": "2026-12-18T05:00:10.000Z",
+   "sujet": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏭",
+      "titre": "Contexte",
+      "texte": "Nvidia fabrique des puces informatiques très avancées convoitées mondialement. Les États-Unis contrôlent étroitement l'exportation de technologies sensibles vers la Chine pour des raisons de sécurité nationale."
+     },
+     {
+      "emoji": "🔴",
+      "titre": "Ce qui s'est passé",
+      "texte": "Howard Lutnick, secrétaire au commerce, a défendu Jensen Huang face à des sénateurs enquêtant sur une presqu'hypothétique contrebande de puces Nvidia vers la Chine. L'entreprise Megaspeed est soupçonnée d'avoir orchestré ce trafic et aurait tardé à être mise sur liste rouge."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "Impact",
+      "texte": "Une possible fuite de technologies critiques américaines vers la Chine affaiblirait l'avantage technologique des États-Unis. Cela pourrait justifier un renforcement des contrôles d'exportation plus strict."
+     },
+     {
+      "emoji": "⚖️",
+      "titre": "À surveiller",
+      "texte": "L'issue de l'enquête parlementaire et les preuves qui pourraient être découvertes. Les mesures que le gouvernement Trump adoptera pour renforcer le contrôle des exportations sensibles."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Volkswagen : sa filiale Scout Motors fabriquera un nouveau véhicule électrique Audi aux États-Unis, marquant un pivot vers le rôle de sous-traitant manufacturier.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+  },
+  {
+   "texte": "Les rendements obligataires grimpent suite aux réunions des banquiers centraux, reflet des tensions sur les marchés de taux.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/video-morning-meeting-les-rendements-obligataires-grimpent-apres-les-reunions-des-banquiers-centraux-18-12_VN-202612180324.html"
+  },
+  {
+   "texte": "Le Japon relève ses taux à un plus haut de 31 ans tandis que l'inflation core-core s'établit à 2,2%, confirmant la persistance des pressions inflationnistes.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+  },
+  {
+   "texte": "Stellantis dément catégoriquement les rumeurs d'augmentation de capital et affirme qu'aucune levée de fonds n'est envisagée.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Prévisions officielles majeures pour l'économie française 2027, révision à la baisse avec implications budgétaires et de politique économique directes.",
+    "placement": "principal"
+   },
+   {
+    "label": "Dette française atteint 119,6% du PIB, record depuis 1946",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Donnée macro-économique fondamentale (3 631 Md€), record historique, impact critique sur soutenabilité des finances publiques et taux d'emprunt.",
+    "placement": "principal"
+   },
+   {
+    "label": "BCE : décision politique monétaire et énoncé de Lagarde",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Réunion politique monétaire de la Banque centrale européenne, signal majeur attendu sur les taux d'intérêt et la politique de la zone euro.",
+    "placement": "principal"
+   },
+   {
+    "label": "Rendements obligataires grimpent après réunions banquiers centraux",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal de marché en réaction aux décisions des banques centrales (BCE, Fed, BoE), impact sur financement de la dette et investissements.",
+    "placement": "bref"
+   },
+   {
+    "label": "Japan hausse taux à 31 ans, inflation core-core 2,2%",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Décision de politique monétaire majeure d'une banque centrale du G7, inflation toujours élevée, impact sur taux globaux et sentiments de marché.",
+    "placement": "bref"
+   },
+   {
+    "label": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Suite du scandale Nvidia-Megaspeed avec enjeu de sécurité nationale US et commerce Chine ; Commerce Secretary en première ligne ; contrôles d'export de chips décidés.",
+    "placement": "principal"
+   },
+   {
+    "label": "Nvidia annule renvoi rachat RUN:AI à Bruxelles",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accord réglementaire pour acquisition tech IA en Europe, montre appétit Nvidia pour consolidation IA et capacités souveraines.",
+    "placement": null
+   },
+   {
+    "label": "Volkswagen : Scout Motors fabrique nouvel Audi EV aux USA",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Annonce capacité manufacturière pour le groupe VW aux USA, stratégie de croissance en Amérique du Nord, réorganisation VW.",
+    "placement": "bref"
+   },
+   {
+    "label": "Stellantis dément rumeurs d'augmentation de capital",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Dénégation officielle d'une hausse de capital rumeur, stabilise action après des doutes sur la solidité financière du groupe automobile.",
+    "placement": "bref"
+   },
+   {
+    "label": "STMicroelectronics accord AWS, production lasers à Tours",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Partenariat tech majeur avec hyperscaler, investissement chips en France, autonomie technologique européenne en semi-conducteurs.",
+    "placement": null
+   },
+   {
+    "label": "MDA Space acquiert 70% de CLS (Toulouse), CNES garde 30%",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Transaction espace/satellite français, restructuration capitalistique, intérêt canadien pour capacités françaises d'observation terrestre.",
+    "placement": null
+   },
+   {
+    "label": "JPMorgan déploie 25+ agents IA par advisor wealth pour 11 000 conseillers",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Déploiement massif d'IA en banking privé, transformation digitale des métiers de conseil, productivité et avantage concurrentiel.",
+    "placement": null
+   },
+   {
+    "label": "EQT ouvre co-investissement Scaleup Europe Fund aux particuliers",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Accès retail PE/VC en Europe, secondaire mais reflète tendance démocratisation private equity.",
+    "placement": null
+   },
+   {
+    "label": "FDA approuve Novo Glemway, injection obésité next-gen",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Approbation réglementaire pharma majeure pour leader GLP-1, marché de l'obésité en croissance, impacts revenus secteur santé.",
+    "placement": null
+   },
+   {
+    "label": "Creations entreprises baissent novembre, +13% sur 12 mois",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Indicateur entrepreneuriat France, dynamique positive annuelle mais faiblesse conjoncturelle mois-sur-mois.",
+    "placement": null
+   },
+   {
+    "label": "Vols crypto dépassent 9 Md$, record avec vol Binance 6,3 Md$",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Données sécurité crypto sans précédent, impact confiance marché, risques de réglementation accrue suite Binance.",
+    "placement": null
+   },
+   {
+    "label": "Thinking Machines lance modèle IA temps réel en limited preview",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Avancée technique Murati post-OpenAI mais déploiement limité, secondaire dans contexte paysage IA ultra-concurrentiel.",
+    "placement": null
+   },
+   {
+    "label": "South Korea central bank menace grève, première depuis 1951",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement RH/politique interne coréenne majeur symboliquement mais sans impact direct macroéconomique immédiat.",
+    "placement": null
+   },
+   {
+    "label": "Marché immobilier USA s'effondre, ventes -15% an-sur-an",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Données immo-marché US critiques, taux mortgages >7%, impact sur consommation et cycle économique américain.",
+    "placement": null
+   },
+   {
+    "label": "Congress rejette véto Trump sur fichiers Epstein",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Politique intérieure/affaires juridiques américaines sans impact économique ou marché direct.",
+    "placement": null
+   },
+   {
+    "label": "Disney vs Warner Bros Noël box office (Avengers / Dune 3)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Événement divertissement, sans impact majeur sur marchés ou stratégies de groupe au-delà de trends de box office.",
+    "placement": null
+   },
+   {
+    "label": "Divers (faits divers, people, politique locale, opinions)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Articles hors domaine : décès William Sheller, politique française, Ukraine, Londres, émissions radio-TV, faits divers, tribunes, divertissement, conseils.",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-18",
+ "_date": "2026-12-18",
+ "generatedAt": "2026-12-18T08:59:40.497Z",
+ "sourceCount": 61,
+ "costUSD": 0.0374
+}

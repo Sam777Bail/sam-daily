@@ -1,5 +1,5 @@
 {
- "titre": "France: croissance anémique en 2027, taux britanniques en suspens",
+ "titre": "France : croissance 0,5% en 2027, dette à 119,6% du PIB",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -9,34 +9,69 @@
   {
    "section": "economie",
    "emoji": "📊",
-   "titre": "France: croissance de 0,1% attendue aux deux premiers trimestres 2027",
-   "teaser": "L'économie française traverse une période difficile avec une croissance quasi-nulle prévue au premier semestre 2027.",
-   "contenu": "Selon l'INSEE, la France connaîtra une croissance de seulement 0,1% au premier et au deuxième trimestre 2027. Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE, confirme que « la France est en difficulté et ça s'est aggravé en 2026 ». Cette quasi-stagnation reflète les défis économiques accumulés. Les perspectives restent fragiles pour le début de l'année.",
+   "titre": "Banque de France révise croissance 2027 à 0,5%, déficit à 5,4%",
+   "teaser": "L'institution s'attend à un coup d'arrêt en 2026 (0,2%) et table sur une croissance modeste l'année prochaine.",
+   "contenu": "La Banque de France révise à la baisse ses prévisions pour l'économie française. Elle anticipe un coup d'arrêt en 2026 avec une croissance de 0,2%, suivie d'une reprise modeste à 0,5% en 2027. Le solde budgétaire restera élevé à 5,4% en 2027, bien au-delà du seuil de 5% retenu par le gouvernement. L'institution met en avant la hausse de la charge d'intérêts et la dégradation de la conjoncture pour justifier ces révisions. Ces prévisions confirment la poursuite de la morosité économique dans les mois à venir.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/video-economie-la-france-est-en-difficulte-et-ca-s-est-aggrave-en-2026-note-mathieu-plane-directeur-adjoint-du-departement-analyse-et-prevision-de-l-ofce_VN-202612170326.html",
-   "publishedAt": "2026-12-17T08:57:15.000Z",
-   "sujet": "France croissance 0,1% prévue T1-T2 2027, économie en difficulté",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-la-banque-de-france-ne-croit-pas-aux-5-de-deficit_VN-202612180205.html",
+   "publishedAt": "2026-12-18T07:07:36.000Z",
+   "sujet": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🇫🇷",
+      "emoji": "📊",
       "titre": "Contexte",
-      "texte": "La France traverse une période de difficultés économiques qui se sont aggravées au cours de 2026. Les prévisions de croissance pour le début 2027 reflètent cette situation fragile."
+      "texte": "La Banque de France publie régulièrement des prévisions économiques pour anticiper l'évolution de l'économie française. Ces projections influencent les décisions du gouvernement en matière budgétaire et de politique économique."
      },
      {
-      "emoji": "📊",
+      "emoji": "📉",
       "titre": "Ce qui s'est passé",
-      "texte": "L'INSEE prévoit une croissance de seulement 0,1% pour le premier et le deuxième trimestre 2027. Mathieu Plane de l'OFCE confirme que la France est « en difficulté et ça s'est aggravé en 2026 »."
+      "texte": "La Banque de France revise ses prévisions à la baisse : croissance de 0,2% en 2026 et 0,5% en 2027. Le déficit budgétaire restera à 5,4% en 2027, dépassant l'objectif gouvernemental de 5%. L'institution cite la hausse des charges d'intérêt et la dégradation économique comme causes."
      },
      {
       "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Cette quasi-stagnation signifie que l'économie française peine à redémarrer en début 2027. Les perspectives restent fragiles pour les mois à venir."
+      "texte": "Une croissance aussi faible laisse peu de marge au gouvernement pour réduire son déficit. Le dépassement du seuil de 5% remet en question les objectifs budgétaires affichés par l'exécutif."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Il faudra observer si la croissance s'accélère après le deuxième trimestre 2027. Les mesures de relance éventuelles et les indicateurs économiques successifs seront déterminants."
+      "texte": "Les mesures que le gouvernement adoptera pour relancer la croissance et réduire les dépenses publiques. L'évolution réelle de l'économie entre fin 2026 et 2027 par rapport à ces prévisions pessimistes."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "💰",
+   "titre": "Dette française atteint 119,6% du PIB, record depuis 1946",
+   "teaser": "La dette publique s'établit à 3631 milliards d'euros en fin de troisième trimestre 2026, un niveau inédit depuis la Libération.",
+   "contenu": "La dette publique française a atteint un nouveau record historique à 119,6% du produit intérieur brut, soit 3631 milliards d'euros fin septembre 2026, du jamais-vu depuis 1946. Cette explosion de l'endettement intervient alors que le gouvernement peine à réduire le déficit budgétaire. Cependant, avec la baisse des taux auxquels l'État emprunte et l'adoption d'un budget, la menace immédiate d'une crise de la dette s'éloigne. La France doit néanmoins de toute urgence reprendre en main ses finances publiques pour éviter une dégradation supplémentaire de sa situation.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+   "publishedAt": "2026-12-18T07:57:23.000Z",
+   "sujet": "Dette française atteint 119,6% du PIB, record depuis 1946",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "💳",
+      "titre": "Contexte",
+      "texte": "La dette publique française est scrutée de près par les marchés et les institutions européennes. Un ratio dette/PIB élevé limite la flexibilité budgétaire d'un État et augmente ses risques financiers."
+     },
+     {
+      "emoji": "📈",
+      "titre": "Ce qui s'est passé",
+      "texte": "La dette publique française a atteint 119,6% du PIB fin septembre 2026, soit 3631 milliards d'euros. C'est un record depuis 1946. Cette augmentation s'explique par la difficulté à réduire le déficit budgétaire."
+     },
+     {
+      "emoji": "💰",
+      "titre": "Impact",
+      "texte": "Malgré ce record historique, la baisse des taux d'intérêt réduit le coût de l'endettement pour l'État. Cependant, cette situation limite gravement les marges de manœuvre budgétaire future."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "À surveiller",
+      "texte": "Les efforts de la France pour maîtriser ses finances publiques et réduire progressivement ce ratio. L'évolution des taux d'intérêt sur les marchés, qui pourrait augmenter le coût de la dette."
      }
     ]
    }
@@ -44,34 +79,34 @@
   {
    "section": "economie",
    "emoji": "🏦",
-   "titre": "Royaume-Uni: décision sur les taux jeudi, hausse probable mais non garantie",
-   "teaser": "La Banque d'Angleterre se prononcera jeudi sur une possible hausse des taux de 4% à 4,25%.",
-   "contenu": "Une décision est attendue jeudi sur les taux directeurs britanniques. La plupart des analystes s'attendent à une hausse de 4% à 4,25%, mais le vote demeure serré et rien n'est encore joué. L'incertitude persiste sur la direction exacte de la politique monétaire.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-17T00:07:29.000Z",
-   "sujet": "Interest rate vote UK knife-edge 4% to 4.25%",
+   "titre": "BCE : décision de politique monétaire de Christine Lagarde",
+   "teaser": "La présidente de la Banque centrale européenne a présenté les décisions monétaires de l'institution.",
+   "contenu": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE, avec un énoncé accompagné de questions-réponses. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles.",
+   "source": "BCE",
+   "lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "publishedAt": "2026-12-17T14:00:00.000Z",
+   "sujet": "BCE : décision politique monétaire et énoncé de Lagarde",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🇬🇧",
+      "emoji": "🏦",
       "titre": "Contexte",
-      "texte": "La Banque d'Angleterre se prépare à annoncer sa décision sur les taux directeurs, un élément clé de sa politique monétaire pour maîtriser l'inflation."
+      "texte": "La Banque centrale européenne décide régulièrement de sa politique monétaire pour orienter l'économie de la zone euro. Christine Lagarde préside la BCE depuis 2019."
      },
      {
-      "emoji": "📊",
+      "emoji": "❓",
       "titre": "Ce qui s'est passé",
-      "texte": "Une décision sur les taux directeurs britanniques est attendue jeudi. La plupart des analystes anticipent une hausse de 4% à 4,25%, mais le vote reste serré et incertain."
+      "texte": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles."
      },
      {
-      "emoji": "⚠️",
+      "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Une hausse des taux rendrait l'emprunt plus cher pour les entreprises et les ménages britanniques. L'incertitude sur la décision crée de l'attentisme sur les marchés."
+      "texte": "Impossible à évaluer faute d'informations détaillées sur les décisions annoncées."
      },
      {
       "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Le vote exact de jeudi est crucial pour comprendre la stratégie de la Banque d'Angleterre. Les explications données par les décideurs guideront les marchés sur les futures décisions."
+      "texte": "Les annonces complètes de la BCE concernant les taux directeurs et les mesures de politique monétaire. L'impact de ces décisions sur l'économie française et la zone euro."
      }
     ]
    }
@@ -79,34 +114,34 @@
   {
    "section": "tech",
    "emoji": "🤖",
-   "titre": "Microsoft et Amazon rejoignent le pacte IA volontaire de Trump",
-   "teaser": "Huit géants technologiques, dont Microsoft et Amazon, s'engagent dans un pacte de sécurité IA à la Maison-Blanche.",
-   "contenu": "Microsoft et Amazon ont rejoint six autres géants de la technologie dans un pacte volontaire lancé par la Maison-Blanche. Cet accord prévoit la mise en place de équipes de sécurité IA internes, d'audits indépendants et d'un contrôle au niveau du conseil d'administration. Brad Smith, président de Microsoft, a souligné que l'industrie tech « lutte contre les cyberattaques croissantes ». Ce pacte représente un engagement du secteur en faveur de pratiques de sécurité plus rigoureuses.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-17T03:28:01.000Z",
-   "sujet": "Microsoft et Amazon rejoignent pacte IA Trump volontaire",
+   "titre": "Nvidia : Lutnick défend Huang face aux sénateurs, affaire de contrebande vers la Chine",
+   "teaser": "Le secrétaire au commerce américain a témoigné devant le Sénat pour défendre le PDG d'Nvidia dans un scandale d'exportation de puces.",
+   "contenu": "Howard Lutnick, secrétaire au commerce et proche de Donald Trump, a témoigné devant la commission bancaire du Sénat pour défendre Jensen Huang, PDG de Nvidia, dans le cadre d'une enquête parlementaire. L'administration Trump est pointée du doigt pour avoir tardé à placer Megaspeed sur la liste rouge des entreprises étrangères. Cette entreprise est soupçonnée d'avoir orchestré une vaste contrebande de puces dernier cri vers la Chine, impliquant selon les médias la maîtresse du PDG de Nvidia. Lutnick a affirmé ne connaître aucune façon dont Huang aurait compromis la sécurité nationale, qualifiant la situation de \"folle\" par certains sénateurs.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+   "publishedAt": "2026-12-18T05:00:10.000Z",
+   "sujet": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🤖",
+      "emoji": "🏭",
       "titre": "Contexte",
-      "texte": "Les géants de la technologie font face à des préoccupations croissantes concernant la sécurité de l'IA et les cybermenaces. Le gouvernement américain cherche à encourager l'industrie à adopter des normes plus strictes."
+      "texte": "Nvidia fabrique des puces informatiques très avancées convoitées mondialement. Les États-Unis contrôlent étroitement l'exportation de technologies sensibles vers la Chine pour des raisons de sécurité nationale."
      },
      {
-      "emoji": "📊",
+      "emoji": "🔴",
       "titre": "Ce qui s'est passé",
-      "texte": "Microsoft et Amazon ont rejoint six autres géants tech dans un pacte volontaire lancé par la Maison-Blanche. L'accord inclut des équipes de sécurité IA internes, des audits indépendants et un contrôle au niveau du conseil d'administration."
+      "texte": "Howard Lutnick, secrétaire au commerce, a défendu Jensen Huang face à des sénateurs enquêtant sur une presqu'hypothétique contrebande de puces Nvidia vers la Chine. L'entreprise Megaspeed est soupçonnée d'avoir orchestré ce trafic et aurait tardé à être mise sur liste rouge."
      },
      {
-      "emoji": "⚠️",
+      "emoji": "🚨",
       "titre": "Impact",
-      "texte": "Ce pacte renforce les défenses contre les cyberattaques dans le secteur technologique. Brad Smith de Microsoft confirme que l'industrie lutte activement contre les menaces croissantes."
+      "texte": "Une possible fuite de technologies critiques américaines vers la Chine affaiblirait l'avantage technologique des États-Unis. Cela pourrait justifier un renforcement des contrôles d'exportation plus strict."
      },
      {
-      "emoji": "👁️",
+      "emoji": "⚖️",
       "titre": "À surveiller",
-      "texte": "Il faudra vérifier si d'autres entreprises tech rejoignent le pacte et si les mesures adoptées sont effectivement mises en place. L'efficacité réelle de ces engagements volontaires sera le vrai test."
+      "texte": "L'issue de l'enquête parlementaire et les preuves qui pourraient être découvertes. Les mesures que le gouvernement Trump adoptera pour renforcer le contrôle des exportations sensibles."
      }
     ]
    }
@@ -114,360 +149,234 @@
  ],
  "enbref": [
   {
-   "texte": "Le PDG de Nvidia, Jensen Huang, a admis auprès du Congrès américain d'autres relations sexuelles avec des ressortissantes étrangères, ce qui intensifie le scrutin sur sa gouvernance.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+   "texte": "Volkswagen : sa filiale Scout Motors fabriquera un nouveau véhicule électrique Audi aux États-Unis, marquant un pivot vers le rôle de sous-traitant manufacturier.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
   },
   {
-   "texte": "ExxonMobil investit 14,5 milliards de dollars en Papouasie-Nouvelle-Guinée pour accroître la capacité de gaz naturel liquéfié destinée aux marchés asiatiques.",
+   "texte": "Les rendements obligataires grimpent suite aux réunions des banquiers centraux, reflet des tensions sur les marchés de taux.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/video-morning-meeting-les-rendements-obligataires-grimpent-apres-les-reunions-des-banquiers-centraux-18-12_VN-202612180324.html"
+  },
+  {
+   "texte": "Le Japon relève ses taux à un plus haut de 31 ans tandis que l'inflation core-core s'établit à 2,2%, confirmant la persistance des pressions inflationnistes.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
+   "lien": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   },
   {
-   "texte": "Poundland échappe à la faillite grâce à une reprise de dernière minute, sauvant plus de 10 000 emplois menacés par l'administration judiciaire.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "texte": "Le Sénat américain approuve un projet de loi interdisant les constructeurs automobiles chinois aux États-Unis jusqu'au moins 2042.",
+   "texte": "Stellantis dément catégoriquement les rumeurs d'augmentation de capital et affirme qu'aucune levée de fonds n'est envisagée.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+   "lien": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Imperial Brands rejette offre 34,5 Md€ de rachat tabac",
-    "kind": "deal",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Transaction M&A significative (~34,5 Md€) mais cible rejetée l'offre; porte sur un secteur mature; l'acquéreur reste ouvert à une contre-proposition.",
-    "placement": null
-   },
-   {
-    "label": "Criteo fait l'objet offre rachat 1,27 Md€ par AppLovin",
-    "kind": "deal",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "M&A confirmée dans la tech/adtech (Criteo cible française cotée), montant notable mais inférieur aux méga-deals; impact limité aux parties prenantes.",
-    "placement": null
-   },
-   {
-    "label": "Microsoft et Amazon rejoignent pacte IA Trump volontaire",
+    "label": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
     "kind": "domaine",
-    "tier": "B",
+    "tier": "A",
     "nouveau": true,
     "coverage": 2,
-    "raison": "Signal politique et réglementaire sur gouvernance IA; adhésion volontaire donc impact limité; suit annonce précédente de pacte tech IA.",
+    "raison": "Prévisions officielles majeures pour l'économie française 2027, révision à la baisse avec implications budgétaires et de politique économique directes.",
     "placement": "principal"
    },
    {
-    "label": "Nvidia CEO Huang admission affairs étrangères supplémentaires",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Suite du scandale Huang; divulgation supplémentaire aux élus US; risque réputationnel et de gouvernance pour Nvidia mais pas impact direct sur activité ou marchés.",
-    "placement": "bref"
-   },
-   {
-    "label": "France croissance 0,1% prévue T1-T2 2027, économie en difficulté",
+    "label": "Dette française atteint 119,6% du PIB, record depuis 1946",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Prévision macro-économique officielle INSEE pour France; croissance quasi-nulle annoncée; impact direct investisseurs et marché français; signal économique majeur.",
+    "raison": "Donnée macro-économique fondamentale (3 631 Md€), record historique, impact critique sur soutenabilité des finances publiques et taux d'emprunt.",
     "placement": "principal"
    },
    {
-    "label": "ExxonMobil investit 14,5 Md$ PNG LNG Asia-Pacific",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Investissement énergétique majeur mais spécialisé; impact sur offre LNG asiatique et géopolitique énergétique; secteur pétro-gazier.",
-    "placement": "bref"
-   },
-   {
-    "label": "Trump veto Epstein files bill, révision procédure",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision politique intérieure américaine (procédure législative); pas d'impact économique ou marché; affaire judiciaire sans portée finance/M&A.",
-    "placement": null
-   },
-   {
-    "label": "Poundland rescue deal administration 10 000 emplois",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Sauvetage détaillant britannique en faillite; enjeu emploi et retail UK; transaction non M&A classique (restructuring/sauvetage).",
-    "placement": "bref"
-   },
-   {
-    "label": "Senate bill ban Chinese automakers USA 2042",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision réglementaire géopolitique auto-tech USA; restriction commerciale Chine; impact supply chain et compétition secteur automobile.",
-    "placement": "bref"
-   },
-   {
-    "label": "Trump veto denied Samsung 15% stake claim US-Korea",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Dénégation de rumeur; pas de faits nouveaux confirmés; affaire politique bilatérale sans impact économique concret.",
-    "placement": null
-   },
-   {
-    "label": "OVHcloud 42% EBITDA ajusté, grève trois datacenters",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Résultat opérationnel positif (marge) pour cloud français coté; mais ombre social (grève) et détails de flux trésorerie annoncé.",
-    "placement": null
-   },
-   {
-    "label": "Modi trade deals India 2 trillion export powerhouse",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Stratégie économique Inde pivot exports; portée macro-géopolitique; mais annonce stratégique, pas deal confirmé.",
-    "placement": null
-   },
-   {
-    "label": "Climat affaires France décembre rebond léger, emploi rebond",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Indicateur INSEE; données macro-économiques France; signal positif mineur mais sentiment global morose selon source.",
-    "placement": null
-   },
-   {
-    "label": "Interest rate vote UK knife-edge 4% to 4.25%",
+    "label": "BCE : décision politique monétaire et énoncé de Lagarde",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Décision banque centrale BoE jeudi (aujourd'hui); impact devises, obligations, marchés UK/Europe; analyse d'incertitude avant vote.",
+    "raison": "Réunion politique monétaire de la Banque centrale européenne, signal majeur attendu sur les taux d'intérêt et la politique de la zone euro.",
     "placement": "principal"
    },
    {
-    "label": "AI debt financing Wall Street caution data centers",
+    "label": "Rendements obligataires grimpent après réunions banquiers centraux",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Trend financier tech; risque crédit infra IA; impact PE et financing; analyse forward plutôt que fait.",
-    "placement": null
+    "raison": "Signal de marché en réaction aux décisions des banques centrales (BCE, Fed, BoE), impact sur financement de la dette et investissements.",
+    "placement": "bref"
    },
    {
-    "label": "Europe rebond après Wall Street, CAC 40 légère hausse",
+    "label": "Japan hausse taux à 31 ans, inflation core-core 2,2%",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Mouvement marché jour courant; rebond mineur; analyse des indices sans fait majeur.",
-    "placement": null
+    "raison": "Décision de politique monétaire majeure d'une banque centrale du G7, inflation toujours élevée, impact sur taux globaux et sentiments de marché.",
+    "placement": "bref"
    },
    {
-    "label": "OpenAI Anthropic bent safety standards competition",
+    "label": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
     "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Suite du scandale Nvidia-Megaspeed avec enjeu de sécurité nationale US et commerce Chine ; Commerce Secretary en première ligne ; contrôles d'export de chips décidés.",
+    "placement": "principal"
+   },
+   {
+    "label": "Nvidia annule renvoi rachat RUN:AI à Bruxelles",
+    "kind": "deal",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Allégation ex-chercheurs; risque réputationnel/réglementaire tech; mais déclarations sous serment sans enquête officielle confirmée.",
+    "raison": "Accord réglementaire pour acquisition tech IA en Europe, montre appétit Nvidia pour consolidation IA et capacités souveraines.",
     "placement": null
    },
    {
-    "label": "Tesla robotaxi California regulatory permit application",
+    "label": "Volkswagen : Scout Motors fabrique nouvel Audi EV aux USA",
     "kind": "domaine",
     "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Avancée Tesla mobilité autonome; processus réglementaire California; signal stratégie long terme, pas deal ou résultat.",
-    "placement": null
-   },
-   {
-    "label": "Google Titanium frontier cyber model zero-day",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Lancement produit tech IA sécurité; annonce stratégique Google; impact cybersécurité mais détail produit plutôt que décision macro.",
-    "placement": null
-   },
-   {
-    "label": "Ribbit Capital eyes 1,5 Md$ three new fintech funds",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Levée de fonds VC fintech; signale appétit capital; portée PE/VC spécialisée mais non deal concret.",
-    "placement": null
-   },
-   {
-    "label": "United Airlines Vasu Raja loyalty program",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Nomination cadre airline; changement opérationnel; non-impact stratégique ou marché.",
-    "placement": null
-   },
-   {
-    "label": "GM Ford Cox forecast 16,2M US vehicle sales 2027",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Prévision secteur auto USA; croissance lente; impact auto-allemande et secteur; mais analyse forward.",
-    "placement": null
-   },
-   {
-    "label": "China consumer spending crackdown economy hurt",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Trend macro Chine consommation; impact PIB asiatique; The Economist analyse; sans chiffres officiels nouveaux.",
-    "placement": null
-   },
-   {
-    "label": "UN secretary general crisis deadlock successeur",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Événement géopolitique majeur; impact multilatéral; hors finance directe mais portée mondiale.",
-    "placement": null
-   },
-   {
-    "label": "Hommage national Ginette Kolinka, Shoah, polémique RN",
-    "kind": "conversation",
-    "tier": "C",
     "nouveau": true,
     "coverage": 2,
-    "raison": "Événement politique-mémoriel français; forte reprise médias; sans impact économique/marché; polémique politique intérieure.",
-    "placement": null
+    "raison": "Annonce capacité manufacturière pour le groupe VW aux USA, stratégie de croissance en Amérique du Nord, réorganisation VW.",
+    "placement": "bref"
    },
    {
-    "label": "Présidentielle 2027 sondages Lisnard Mélenchon Le Pen",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Politique intérieure France; sondages campagne; sans impact économique décisionnel; détails électoraux.",
-    "placement": null
-   },
-   {
-    "label": "Ciotti fidélité alliance RN, Lisnard rupture appel",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Politique intérieure France; négociations campagne; sans impact économique.",
-    "placement": null
-   },
-   {
-    "label": "France souveraineté économique dépendances auto IA",
+    "label": "Stellantis dément rumeurs d'augmentation de capital",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Analyse stratégique France réindustrialisation; enjeux supply chain secteurs clés; Le Monde enquête; sans fait nouveau spécifique.",
-    "placement": null
+    "raison": "Dénégation officielle d'une hausse de capital rumeur, stabilise action après des doutes sur la solidité financière du groupe automobile.",
+    "placement": "bref"
    },
    {
-    "label": "Ukraine attaques russes Kharkiv Zaporijia morts",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Fait divers conflit Ukraine; sans impact marché ou géopolitique économique nouveau; suivi régulier.",
-    "placement": null
-   },
-   {
-    "label": "RDC mines cobalt pollution radioactive risques",
+    "label": "STMicroelectronics accord AWS, production lasers à Tours",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Supply chain critiques minéraux; risque ESG/réputation; impact chaînes approvisionnement tech batteries; Le Monde investigation.",
+    "raison": "Partenariat tech majeur avec hyperscaler, investissement chips en France, autonomie technologique européenne en semi-conducteurs.",
     "placement": null
    },
    {
-    "label": "Apple Vision Pro dead product retail staff",
+    "label": "MDA Space acquiert 70% de CLS (Toulouse), CNES garde 30%",
+    "kind": "deal",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Transaction espace/satellite français, restructuration capitalistique, intérêt canadien pour capacités françaises d'observation terrestre.",
+    "placement": null
+   },
+   {
+    "label": "JPMorgan déploie 25+ agents IA par advisor wealth pour 11 000 conseillers",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Déploiement massif d'IA en banking privé, transformation digitale des métiers de conseil, productivité et avantage concurrentiel.",
+    "placement": null
+   },
+   {
+    "label": "EQT ouvre co-investissement Scaleup Europe Fund aux particuliers",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Sentiment produit matériel Apple; détail commercial retail; pas impact stratégique ou financier.",
+    "raison": "Accès retail PE/VC en Europe, secondaire mais reflète tendance démocratisation private equity.",
     "placement": null
    },
    {
-    "label": "Meta Muse images videos generation holiday slop",
+    "label": "FDA approuve Novo Glemway, injection obésité next-gen",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Approbation réglementaire pharma majeure pour leader GLP-1, marché de l'obésité en croissance, impacts revenus secteur santé.",
+    "placement": null
+   },
+   {
+    "label": "Creations entreprises baissent novembre, +13% sur 12 mois",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Feature produit Meta agent IA; mise à jour fonctionnalité; suite annonce 2026-12-14 Google Gemini, non-impact décisionnel.",
+    "raison": "Indicateur entrepreneuriat France, dynamique positive annuelle mais faiblesse conjoncturelle mois-sur-mois.",
     "placement": null
    },
    {
-    "label": "Higgsfield AI video startup growth business model",
+    "label": "Vols crypto dépassent 9 Md$, record avec vol Binance 6,3 Md$",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Données sécurité crypto sans précédent, impact confiance marché, risques de réglementation accrue suite Binance.",
+    "placement": null
+   },
+   {
+    "label": "Thinking Machines lance modèle IA temps réel en limited preview",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Startup IA vidéo croissance; analyse business; pas financement ou deal confirmé; détail secteur.",
+    "raison": "Avancée technique Murati post-OpenAI mais déploiement limité, secondaire dans contexte paysage IA ultra-concurrentiel.",
     "placement": null
    },
    {
-    "label": "DoT airspace system rebuild 50,1 Md$ Congress",
+    "label": "South Korea central bank menace grève, première depuis 1951",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement RH/politique interne coréenne majeur symboliquement mais sans impact direct macroéconomique immédiat.",
+    "placement": null
+   },
+   {
+    "label": "Marché immobilier USA s'effondre, ventes -15% an-sur-an",
     "kind": "domaine",
-    "tier": "C",
+    "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Infrastructure investissement USA transport; budget demandé; pas décision confirmée; secteur spécialisé.",
+    "raison": "Données immo-marché US critiques, taux mortgages >7%, impact sur consommation et cycle économique américain.",
     "placement": null
    },
    {
-    "label": "Burnham 10-year plan power people hands UK",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Annonce politique UK interne; sans chiffres ou détails économiques; promesse campagne.",
-    "placement": null
-   },
-   {
-    "label": "Divers contenus secondaires et événements mineurs",
+    "label": "Congress rejette véto Trump sur fichiers Epstein",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Contenus émissions radio, conseils retraite intemporels, événements événement promotionnels, pas d'information macro ou deal.",
+    "raison": "Politique intérieure/affaires juridiques américaines sans impact économique ou marché direct.",
+    "placement": null
+   },
+   {
+    "label": "Disney vs Warner Bros Noël box office (Avengers / Dune 3)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Événement divertissement, sans impact majeur sur marchés ou stratégies de groupe au-delà de trends de box office.",
+    "placement": null
+   },
+   {
+    "label": "Divers (faits divers, people, politique locale, opinions)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Articles hors domaine : décès William Sheller, politique française, Ukraine, Londres, émissions radio-TV, faits divers, tribunes, divertissement, conseils.",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-17",
- "_date": "2026-12-17",
- "generatedAt": "2026-12-17T09:03:52.373Z",
- "sourceCount": 53,
- "costUSD": 0.0382
+ "date": "2026-12-18",
+ "_date": "2026-12-18",
+ "generatedAt": "2026-12-18T08:59:40.497Z",
+ "sourceCount": 61,
+ "costUSD": 0.0374
 }
