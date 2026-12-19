@@ -1,5 +1,5 @@
 {
- "titre": "France : croissance 0,5% en 2027, dette à 119,6% du PIB",
+ "titre": "Londres débloque 200 M£ pour sauver Harland and Wolff, budget français adopté",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -7,106 +7,141 @@
  "savais": null,
  "articles": [
   {
-   "section": "economie",
-   "emoji": "📊",
-   "titre": "Banque de France révise croissance 2027 à 0,5%, déficit à 5,4%",
-   "teaser": "L'institution s'attend à un coup d'arrêt en 2026 (0,2%) et table sur une croissance modeste l'année prochaine.",
-   "contenu": "La Banque de France révise à la baisse ses prévisions pour l'économie française. Elle anticipe un coup d'arrêt en 2026 avec une croissance de 0,2%, suivie d'une reprise modeste à 0,5% en 2027. Le solde budgétaire restera élevé à 5,4% en 2027, bien au-delà du seuil de 5% retenu par le gouvernement. L'institution met en avant la hausse de la charge d'intérêts et la dégradation de la conjoncture pour justifier ces révisions. Ces prévisions confirment la poursuite de la morosité économique dans les mois à venir.",
+   "section": "business",
+   "emoji": "🚢",
+   "titre": "Harland and Wolff : Londres débloque 200 M£ supplémentaires pour Navantia",
+   "teaser": "Le gouvernement britannique injecte plus de 200 millions de livres pour permettre à l'espagnol Navantia de reprendre le chantier naval historique et poursuivre son contrat avec la Royal Navy.",
+   "contenu": "Le chantier naval du Titanic, Harland and Wolff, a failli couler sans intervention de l'État. Pour permettre au groupe espagnol Navantia de le reprendre et de poursuivre un contrat stratégique avec la Royal Navy, Londres a accepté de verser plus de 200 millions de livres supplémentaires. Cette facture s'avère bien supérieure aux « modifications absolument minimales » annoncées initialement. Cette injection de capital vise à sauver un constructeur historique et à sécuriser la souveraineté navale britannique. L'enjeu économique et géopolitique justifie cet effort financier pour maintenir cette capacité industrielle stratégique.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-la-banque-de-france-ne-croit-pas-aux-5-de-deficit_VN-202612180205.html",
-   "publishedAt": "2026-12-18T07:07:36.000Z",
-   "sujet": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
+   "lien": "https://www.bfmtv.com/economie/entreprises/le-chantier-naval-du-titanic-a-bien-failli-couler-pourquoi-londres-a-accepte-de-verser-plus-de-200-millions-de-livres-supplementaires-aux-espagnols-pour-qu-ils-viennent-le-sauver_AN-202612190149.html",
+   "publishedAt": "2026-12-19T08:24:49.000Z",
+   "sujet": "Harland and Wolff : Londres débloque 200 M£ pour Navantia, contrat Royal Navy",
    "comprendre": {
     "sections": [
+     {
+      "emoji": "🚢",
+      "titre": "Contexte",
+      "texte": "Harland and Wolff est un chantier naval historique britannique, célèbre pour avoir construit le Titanic. L'entreprise était en difficulté financière et a été reprise par le groupe espagnol Navantia pour honorer un contrat important avec la marine britannique."
+     },
+     {
+      "emoji": "💷",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le gouvernement britannique a débloqué 200 millions de livres supplémentaires pour permettre à Navantia de reprendre le chantier et poursuivre son contrat stratégique avec la Royal Navy. Cette somme dépasse largement les prévisions initiales annoncées."
+     },
+     {
+      "emoji": "🛡️",
+      "titre": "Impact",
+      "texte": "Le sauvetage sécurise la souveraineté navale britannique et préserve une capacité industrielle stratégique. Cela montre l'importance géopolitique que Londres accorde à ses capacités militaro-industrielles."
+     },
+     {
+      "emoji": "👁️",
+      "titre": "À surveiller",
+      "texte": "Le déroulement du contrat entre Navantia et la Royal Navy, et l'impact réel de cette injection de capital sur la stabilité financière du chantier à long terme."
+     }
+    ]
+   }
+  },
+  {
+   "section": "politique",
+   "emoji": "🇫🇷",
+   "titre": "Budget 2027 France : adoption définitive grâce à l'abstention du RN",
+   "teaser": "Le gouvernement Lecornu survit aux motions de censure et fait adopter le budget 2027 avant les fêtes grâce à la bienveillance du Rassemblement national.",
+   "contenu": "Les dernières motions de censure ont été rejetées vendredi soir à l'Assemblée nationale. Le gouvernement Lecornu a obtenu l'adoption définitive des textes budgétaires 2027, première validation complète depuis 2024. L'abstention du Rassemblement national a permis d'éviter la censure. Cette victoire législative survient avant les fêtes de fin d'année. Elle représente une stabilité gouvernementale rare dans le contexte politique français actuel.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+   "publishedAt": "2026-12-19T04:00:13.000Z",
+   "sujet": "Budget 2027 France adopté, censuré échoue grâce au RN",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🇫🇷",
+      "titre": "Contexte",
+      "texte": "La France traverse une période politique instable depuis 2024, avec des gouvernements fragilisés. L'adoption du budget est un enjeu crucial pour la stabilité gouvernementale."
+     },
+     {
+      "emoji": "✅",
+      "titre": "Ce qui s'est passé",
+      "texte": "Les dernières motions de censure ont été rejetées vendredi soir à l'Assemblée nationale. Le gouvernement Lecornu a obtenu l'adoption définitive du budget 2027 grâce à l'abstention du Rassemblement national."
+     },
      {
       "emoji": "📊",
-      "titre": "Contexte",
-      "texte": "La Banque de France publie régulièrement des prévisions économiques pour anticiper l'évolution de l'économie française. Ces projections influencent les décisions du gouvernement en matière budgétaire et de politique économique."
-     },
-     {
-      "emoji": "📉",
-      "titre": "Ce qui s'est passé",
-      "texte": "La Banque de France revise ses prévisions à la baisse : croissance de 0,2% en 2026 et 0,5% en 2027. Le déficit budgétaire restera à 5,4% en 2027, dépassant l'objectif gouvernemental de 5%. L'institution cite la hausse des charges d'intérêt et la dégradation économique comme causes."
-     },
-     {
-      "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Une croissance aussi faible laisse peu de marge au gouvernement pour réduire son déficit. Le dépassement du seuil de 5% remet en question les objectifs budgétaires affichés par l'exécutif."
+      "texte": "C'est la première validation complète d'un budget depuis 2024, marquant un rare moment de stabilité gouvernementale. Le gouvernement peut avancer sur sa politique budgétaire sans risque immédiat de censure."
      },
      {
-      "emoji": "🔍",
+      "emoji": "⏰",
       "titre": "À surveiller",
-      "texte": "Les mesures que le gouvernement adoptera pour relancer la croissance et réduire les dépenses publiques. L'évolution réelle de l'économie entre fin 2026 et 2027 par rapport à ces prévisions pessimistes."
+      "texte": "La durabilité de cette stabilité politique et les intentions du RN pour les prochains textes législatifs, notamment après les fêtes de fin d'année."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "💰",
-   "titre": "Dette française atteint 119,6% du PIB, record depuis 1946",
-   "teaser": "La dette publique s'établit à 3631 milliards d'euros en fin de troisième trimestre 2026, un niveau inédit depuis la Libération.",
-   "contenu": "La dette publique française a atteint un nouveau record historique à 119,6% du produit intérieur brut, soit 3631 milliards d'euros fin septembre 2026, du jamais-vu depuis 1946. Cette explosion de l'endettement intervient alors que le gouvernement peine à réduire le déficit budgétaire. Cependant, avec la baisse des taux auxquels l'État emprunte et l'adoption d'un budget, la menace immédiate d'une crise de la dette s'éloigne. La France doit néanmoins de toute urgence reprendre en main ses finances publiques pour éviter une dégradation supplémentaire de sa situation.",
+   "emoji": "🚗",
+   "titre": "Meloni impose des règles favorables aux moteurs thermiques pour l'accord européen",
+   "teaser": "La cheffe du gouvernement italien conditionne son approbation du « made in Europe » à l'autorisation des voitures neuves à moteurs thermiques avec biocarburants.",
+   "contenu": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l'accord sur la préférence européenne dans certains secteurs industriels. Elle demande l'autorisation de ventes de voitures neuves alimentées aux biocarburants. Cette condition pourrait fragiliser les objectifs climatiques européens selon l'ONG Transport & Environnement, qui qualifie le projet de « fou ». Les Vingt-Sept doivent trancher entre cohésion industrielle et ambitions écologiques. L'Italie utilise son poids politique pour défendre ses intérêts automobiles nationaux.",
    "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
-   "publishedAt": "2026-12-18T07:57:23.000Z",
-   "sujet": "Dette française atteint 119,6% du PIB, record depuis 1946",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+   "publishedAt": "2026-12-19T07:34:49.000Z",
+   "sujet": "Meloni exige règles européennes favorables moteurs thermiques pour accord 'made in Europe'",
    "comprendre": {
     "sections": [
      {
-      "emoji": "💳",
+      "emoji": "🏭",
       "titre": "Contexte",
-      "texte": "La dette publique française est scrutée de près par les marchés et les institutions européennes. Un ratio dette/PIB élevé limite la flexibilité budgétaire d'un État et augmente ses risques financiers."
+      "texte": "L'Europe discute d'accords sur la préférence européenne dans certains secteurs industriels pour renforcer sa compétitivité. L'Italie est un acteur clé du secteur automobile européen."
      },
      {
-      "emoji": "📈",
+      "emoji": "⚙️",
       "titre": "Ce qui s'est passé",
-      "texte": "La dette publique française a atteint 119,6% du PIB fin septembre 2026, soit 3631 milliards d'euros. C'est un record depuis 1946. Cette augmentation s'explique par la difficulté à réduire le déficit budgétaire."
+      "texte": "Giorgia Meloni exige que les nouvelles règles européennes autorisent la vente de voitures neuves alimentées aux biocarburants comme condition pour valider l'accord sur la préférence européenne. L'Italie utilise son poids politique pour défendre ses intérêts automobiles."
      },
      {
-      "emoji": "💰",
+      "emoji": "🌍",
       "titre": "Impact",
-      "texte": "Malgré ce record historique, la baisse des taux d'intérêt réduit le coût de l'endettement pour l'État. Cependant, cette situation limite gravement les marges de manœuvre budgétaire future."
+      "texte": "Cette condition pourrait fragiliser les objectifs climatiques européens selon l'ONG Transport & Environnement. L'accord crée une tension entre cohésion industrielle et ambitions écologiques des Vingt-Sept."
      },
      {
-      "emoji": "🚨",
+      "emoji": "🤝",
       "titre": "À surveiller",
-      "texte": "Les efforts de la France pour maîtriser ses finances publiques et réduire progressivement ce ratio. L'évolution des taux d'intérêt sur les marchés, qui pourrait augmenter le coût de la dette."
+      "texte": "La décision finale des États membres européens sur l'acceptation des conditions italiennes et les conséquences pour les politiques climatiques de l'UE."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "🏦",
-   "titre": "BCE : décision de politique monétaire de Christine Lagarde",
-   "teaser": "La présidente de la Banque centrale européenne a présenté les décisions monétaires de l'institution.",
-   "contenu": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE, avec un énoncé accompagné de questions-réponses. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles.",
-   "source": "BCE",
-   "lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "publishedAt": "2026-12-17T14:00:00.000Z",
-   "sujet": "BCE : décision politique monétaire et énoncé de Lagarde",
+   "emoji": "📊",
+   "titre": "La Fed repense sa communication sur les taux : adieu le « dot plot » ?",
+   "teaser": "La banque centrale américaine s'interroge sur l'avenir de son fameux graphique de projections de taux et explore de nouvelles méthodes de communication.",
+   "contenu": "Le célèbre « dot plot » de la Réserve fédérale, utilisé pour signaler les futures politiques de taux, fait face à un avenir incertain. La Fed rethink sa stratégie de communication auprès des marchés. Le changement reflète la volonté d'améliorer la clarté et la transmission de la politique monétaire. Cette évolution pourrait transformer la façon dont les investisseurs interprètent les intentions de la banque centrale. L'enjeu réside dans la réduction des malentendus entre la Fed et les marchés financiers.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "publishedAt": "2026-12-18T17:11:02.000Z",
+   "sujet": "Fed rethinking 'dot plot', révise communications taux d'intérêt",
    "comprendre": {
     "sections": [
      {
       "emoji": "🏦",
       "titre": "Contexte",
-      "texte": "La Banque centrale européenne décide régulièrement de sa politique monétaire pour orienter l'économie de la zone euro. Christine Lagarde préside la BCE depuis 2019."
+      "texte": "Le « dot plot » de la Réserve fédérale américaine est un outil traditionnel utilisé depuis des années pour communiquer les intentions futures de politique monétaire aux investisseurs."
+     },
+     {
+      "emoji": "📡",
+      "titre": "Ce qui s'est passé",
+      "texte": "La Fed rethink sa stratégie de communication auprès des marchés et envisage d'abandonner ou de modifier le célèbre « dot plot » pour améliorer la clarté de ses messages."
+     },
+     {
+      "emoji": "📈",
+      "titre": "Impact",
+      "texte": "Ce changement pourrait transformer la façon dont les investisseurs interprètent les intentions de la banque centrale. L'objectif est de réduire les malentendus entre la Fed et les marchés financiers."
      },
      {
       "emoji": "❓",
-      "titre": "Ce qui s'est passé",
-      "texte": "Christine Lagarde et Boris Vujčić ont présenté les décisions de politique monétaire de la BCE. Les détails précis des mesures n'ont pas pu être intégralement couverts dans les informations disponibles."
-     },
-     {
-      "emoji": "⚡",
-      "titre": "Impact",
-      "texte": "Impossible à évaluer faute d'informations détaillées sur les décisions annoncées."
-     },
-     {
-      "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Les annonces complètes de la BCE concernant les taux directeurs et les mesures de politique monétaire. L'impact de ces décisions sur l'économie française et la zone euro."
+      "texte": "L'annonce officielle de la Fed sur son nouveau système de communication et la réaction des marchés financiers à ce changement majeur."
      }
     ]
    }
@@ -114,34 +149,34 @@
   {
    "section": "tech",
    "emoji": "🤖",
-   "titre": "Nvidia : Lutnick défend Huang face aux sénateurs, affaire de contrebande vers la Chine",
-   "teaser": "Le secrétaire au commerce américain a témoigné devant le Sénat pour défendre le PDG d'Nvidia dans un scandale d'exportation de puces.",
-   "contenu": "Howard Lutnick, secrétaire au commerce et proche de Donald Trump, a témoigné devant la commission bancaire du Sénat pour défendre Jensen Huang, PDG de Nvidia, dans le cadre d'une enquête parlementaire. L'administration Trump est pointée du doigt pour avoir tardé à placer Megaspeed sur la liste rouge des entreprises étrangères. Cette entreprise est soupçonnée d'avoir orchestré une vaste contrebande de puces dernier cri vers la Chine, impliquant selon les médias la maîtresse du PDG de Nvidia. Lutnick a affirmé ne connaître aucune façon dont Huang aurait compromis la sécurité nationale, qualifiant la situation de \"folle\" par certains sénateurs.",
-   "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
-   "publishedAt": "2026-12-18T05:00:10.000Z",
-   "sujet": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
+   "titre": "Micron investit 100 Md$ dans une fabrique de puces IA à New York",
+   "teaser": "Le géant des semiconducteurs mise sur la Rust Belt new-yorkaise pour construire une gigafactory dédiée aux puces d'intelligence artificielle.",
+   "contenu": "Après des décennies de déclin industriel, le Rust Belt de New York se positionne au cœur de la révolution des puces IA. Micron y investit 100 milliards de dollars dans une fabrique de semiconducteurs. Cette implantation représente un pari majeur sur la revitalisation économique de la région. Le chocolat, la bière et les pièces automobiles cédaient la place à l'innovation technologique. Cet investissement pourrait transformer le paysage économique du nord-est américain en créant des emplois hautement qualifiés.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "publishedAt": "2026-12-18T21:26:06.000Z",
+   "sujet": "Micron investit 100 Md$ AI chip fab dans Rust Belt New York",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🏭",
+      "emoji": "🤖",
       "titre": "Contexte",
-      "texte": "Nvidia fabrique des puces informatiques très avancées convoitées mondialement. Les États-Unis contrôlent étroitement l'exportation de technologies sensibles vers la Chine pour des raisons de sécurité nationale."
+      "texte": "Le Rust Belt du nord-est américain a connu un long déclin industriel depuis plusieurs décennies, perdant ses anciens secteurs d'activité (automobile, brasserie, etc.). La révolution de l'IA offre de nouvelles opportunités."
      },
      {
-      "emoji": "🔴",
+      "emoji": "🏗️",
       "titre": "Ce qui s'est passé",
-      "texte": "Howard Lutnick, secrétaire au commerce, a défendu Jensen Huang face à des sénateurs enquêtant sur une presqu'hypothétique contrebande de puces Nvidia vers la Chine. L'entreprise Megaspeed est soupçonnée d'avoir orchestré ce trafic et aurait tardé à être mise sur liste rouge."
+      "texte": "Micron investit 100 milliards de dollars pour construire une fabrique de semiconductors dédiée aux puces IA dans le Rust Belt de New York."
      },
      {
-      "emoji": "🚨",
+      "emoji": "💼",
       "titre": "Impact",
-      "texte": "Une possible fuite de technologies critiques américaines vers la Chine affaiblirait l'avantage technologique des États-Unis. Cela pourrait justifier un renforcement des contrôles d'exportation plus strict."
+      "texte": "Cet investissement pourrait créer des emplois hautement qualifiés et revitaliser économiquement la région. Il symbolise une transition du nord-est américain vers l'innovation technologique."
      },
      {
-      "emoji": "⚖️",
+      "emoji": "🔮",
       "titre": "À surveiller",
-      "texte": "L'issue de l'enquête parlementaire et les preuves qui pourraient être découvertes. Les mesures que le gouvernement Trump adoptera pour renforcer le contrôle des exportations sensibles."
+      "texte": "Le calendrier de construction de l'usine, les emplois réellement créés, et les impacts économiques régionaux à long terme de cette implantation majeure."
      }
     ]
    }
@@ -149,234 +184,216 @@
  ],
  "enbref": [
   {
-   "texte": "Volkswagen : sa filiale Scout Motors fabriquera un nouveau véhicule électrique Audi aux États-Unis, marquant un pivot vers le rôle de sous-traitant manufacturier.",
-   "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+   "texte": "Anthropic dépasse 2 000 Md$ de capitalisation boursière pour la première fois, portée par la demande en IA générative.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
   },
   {
-   "texte": "Les rendements obligataires grimpent suite aux réunions des banquiers centraux, reflet des tensions sur les marchés de taux.",
+   "texte": "Le BHV, emblématique grand magasin parisien de 170 ans, s'achemine vers une liquidation judiciaire avec 660 licenciements à la clé.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/video-morning-meeting-les-rendements-obligataires-grimpent-apres-les-reunions-des-banquiers-centraux-18-12_VN-202612180324.html"
+   "lien": "https://www.bfmtv.com/economie/video-le-bhv-se-dirige-vers-une-liquidation-judiciaire-660-salaries-licencies_VN-202612190076.html"
   },
   {
-   "texte": "Le Japon relève ses taux à un plus haut de 31 ans tandis que l'inflation core-core s'établit à 2,2%, confirmant la persistance des pressions inflationnistes.",
+   "texte": "Microsoft accélère son passage à la cryptographie post-quantique à 2027 suite à l'avertissement de la NSA sur les risques quantiques.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   "lien": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
   },
   {
-   "texte": "Stellantis dément catégoriquement les rumeurs d'augmentation de capital et affirme qu'aucune levée de fonds n'est envisagée.",
+   "texte": "Amazon s'associe avec son concurrent Zipline pour accélérer les livraisons par drone dès l'année prochaine.",
    "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+   "lien": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Banque de France révise croissance 2027 à 0,5%, déficit 5,4%",
+    "label": "Anthropic dépasse 2 000 Md$ de capitalisation en Bourse",
     "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Prévisions officielles majeures pour l'économie française 2027, révision à la baisse avec implications budgétaires et de politique économique directes.",
-    "placement": "principal"
-   },
-   {
-    "label": "Dette française atteint 119,6% du PIB, record depuis 1946",
-    "kind": "domaine",
-    "tier": "A",
+    "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Donnée macro-économique fondamentale (3 631 Md€), record historique, impact critique sur soutenabilité des finances publiques et taux d'emprunt.",
-    "placement": "principal"
+    "raison": "IPO record en novembre, mais signal mineur : performance boursière d'une seule valeur tech sans fait nouveau majeur sur l'entreprise.",
+    "placement": "bref"
    },
    {
-    "label": "BCE : décision politique monétaire et énoncé de Lagarde",
+    "label": "Harland and Wolff : Londres débloque 200 M£ pour Navantia, contrat Royal Navy",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Réunion politique monétaire de la Banque centrale européenne, signal majeur attendu sur les taux d'intérêt et la politique de la zone euro.",
+    "raison": "Deal stratégique UK/Espagne à forte portée géopolitique et défense, montant significatif, impacte chaîne d'approvisionnement européenne et relations commerciales post-Brexit.",
     "placement": "principal"
    },
    {
-    "label": "Rendements obligataires grimpent après réunions banquiers centraux",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal de marché en réaction aux décisions des banques centrales (BCE, Fed, BoE), impact sur financement de la dette et investissements.",
-    "placement": "bref"
-   },
-   {
-    "label": "Japan hausse taux à 31 ans, inflation core-core 2,2%",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision de politique monétaire majeure d'une banque centrale du G7, inflation toujours élevée, impact sur taux globaux et sentiments de marché.",
-    "placement": "bref"
-   },
-   {
-    "label": "Nvidia : Lutnick défend Huang face aux sénateurs, smuggling Chine",
+    "label": "Budget 2027 France adopté, censuré échoue grâce au RN",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Suite du scandale Nvidia-Megaspeed avec enjeu de sécurité nationale US et commerce Chine ; Commerce Secretary en première ligne ; contrôles d'export de chips décidés.",
+    "raison": "Décision politique majeure : vote définitif d'un budget avec dynamique politique inédite, pèse directement sur fiscalité, finances publiques et trajectoire déficit France.",
     "placement": "principal"
    },
    {
-    "label": "Nvidia annule renvoi rachat RUN:AI à Bruxelles",
-    "kind": "deal",
-    "tier": "B",
+    "label": "Meloni exige règles européennes favorables moteurs thermiques pour accord 'made in Europe'",
+    "kind": "domaine",
+    "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Accord réglementaire pour acquisition tech IA en Europe, montre appétit Nvidia pour consolidation IA et capacités souveraines.",
-    "placement": null
+    "raison": "Fait nouveau marquant : redéfinition des règles de transition énergétique auto en Europe, impact sur régulation industrielle majeure (27 pays), intérêts Stellantis, Tesla, constructeurs asiatiques.",
+    "placement": "principal"
    },
    {
-    "label": "Volkswagen : Scout Motors fabrique nouvel Audi EV aux USA",
+    "label": "BHV se dirige vers liquidation judiciaire, 660 licenciements",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
-    "coverage": 2,
-    "raison": "Annonce capacité manufacturière pour le groupe VW aux USA, stratégie de croissance en Amérique du Nord, réorganisation VW.",
+    "coverage": 1,
+    "raison": "Faillite emblématique parisienne après 170 ans, signal sur détail retail français, mais portée secteur limité, sans impact macro majeur.",
     "placement": "bref"
    },
    {
-    "label": "Stellantis dément rumeurs d'augmentation de capital",
+    "label": "Fed rethinking 'dot plot', révise communications taux d'intérêt",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal majeur des banques centrales : évolution des outils de forward guidance Fed, impact sur anticipations marchés, inflation, taux EUR/USD.",
+    "placement": "principal"
+   },
+   {
+    "label": "Microsoft accélère post-quantum cryptography à 2027 suite avertissement NSA",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Dénégation officielle d'une hausse de capital rumeur, stabilise action après des doutes sur la solidité financière du groupe automobile.",
+    "raison": "Signal technique/géopolitique : implication cyber et AI sur sécurité, impact sur budget IT corporates, mais nouveau délai annoncé sans crise immédiate.",
     "placement": "bref"
    },
    {
-    "label": "STMicroelectronics accord AWS, production lasers à Tours",
+    "label": "Amazon s'associe avec Zipline pour livraisons par drone",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Partenariat tech majeur avec hyperscaler, investissement chips en France, autonomie technologique européenne en semi-conducteurs.",
-    "placement": null
+    "raison": "Deal stratégique tech/retail limité : partenariat sur logistique future, impact sur modèle Amazon et concurrence delivery, but sans M&A majeure annoncée.",
+    "placement": "bref"
    },
    {
-    "label": "MDA Space acquiert 70% de CLS (Toulouse), CNES garde 30%",
-    "kind": "deal",
-    "tier": "B",
+    "label": "Micron investit 100 Md$ AI chip fab dans Rust Belt New York",
+    "kind": "domaine",
+    "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Transaction espace/satellite français, restructuration capitalistique, intérêt canadien pour capacités françaises d'observation terrestre.",
-    "placement": null
+    "raison": "Investissement capex massif USA : redynamisation industrielle, impacte capacité chips IA globale, géopolitique US-Chine, bénéfice indirect supply chains européennes.",
+    "placement": "principal"
    },
    {
-    "label": "JPMorgan déploie 25+ agents IA par advisor wealth pour 11 000 conseillers",
+    "label": "Cyberattaques IA massive : explosion hacking derniers mois alerte secteur",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Déploiement massif d'IA en banking privé, transformation digitale des métiers de conseil, productivité et avantage concurrentiel.",
+    "raison": "Trend macro cyber aggravée par IA : impact sur assurance, coûts IT, régulation, mais surtout tendance/opinion plutôt que décision ou chiffre nouveau.",
     "placement": null
    },
    {
-    "label": "EQT ouvre co-investissement Scaleup Europe Fund aux particuliers",
+    "label": "Commerce USA blacklist Megaspeed Indonesia, entités après Lutnick hearing",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Suite renforcement export controls Nvidia : signal géopolitique US-Chine et diversion chips, mais mise à jour regulatory sans choc majeur annoncé.",
+    "placement": null
+   },
+   {
+    "label": "ECB wage tracker 2.7% 2027 : signal inflation salaires",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Publication BCE chiffre suivi régulièrement, utile pour inflation mais pas fact nouveau marquant aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "Anthropic tensions Wall Street vs sécurité AI, pace développement",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Analyse/opinion sur divergence marché/entreprise, pas fact nouveau majeur; reprise sujet déjà couvert.",
+    "placement": null
+   },
+   {
+    "label": "Options expiry record analogie années 1920s risque marché",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Accès retail PE/VC en Europe, secondaire mais reflète tendance démocratisation private equity.",
+    "raison": "Analyse/alerte risque marché, opinion technique sans chiffre ou décision officielle nouvelle majeure.",
     "placement": null
    },
    {
-    "label": "FDA approuve Novo Glemway, injection obésité next-gen",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Approbation réglementaire pharma majeure pour leader GLP-1, marché de l'obésité en croissance, impacts revenus secteur santé.",
-    "placement": null
-   },
-   {
-    "label": "Creations entreprises baissent novembre, +13% sur 12 mois",
+    "label": "Paul-François Fournier quitte BPIFRANCE, Raphaël Didier lui succède",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Indicateur entrepreneuriat France, dynamique positive annuelle mais faiblesse conjoncturelle mois-sur-mois.",
+    "raison": "Changement direction techno France, interne et secondaire, sans impact macro mesurable.",
     "placement": null
    },
    {
-    "label": "Vols crypto dépassent 9 Md$, record avec vol Binance 6,3 Md$",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Données sécurité crypto sans précédent, impact confiance marché, risques de réglementation accrue suite Binance.",
-    "placement": null
-   },
-   {
-    "label": "Thinking Machines lance modèle IA temps réel en limited preview",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Avancée technique Murati post-OpenAI mais déploiement limité, secondaire dans contexte paysage IA ultra-concurrentiel.",
-    "placement": null
-   },
-   {
-    "label": "South Korea central bank menace grève, première depuis 1951",
+    "label": "Patrimoine Emmanuel Macron publié : 2,3 M€ maison, 975 k€ revenus",
     "kind": "conversation",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Événement RH/politique interne coréenne majeur symboliquement mais sans impact direct macroéconomique immédiat.",
+    "raison": "Déclaration patrimoniale obligatoire, fact politique people, hors champ finance/économie.",
     "placement": null
    },
    {
-    "label": "Marché immobilier USA s'effondre, ventes -15% an-sur-an",
+    "label": "Manifestations 19 décembre France : mobilisation, sécurité, tracé",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Événement politique/social France, fact divers local sans impact économique/marché mesurable.",
+    "placement": null
+   },
+   {
+    "label": "Luigi Mangione condamné 35 ans meurtre PDG UnitedHealthcare",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fait divers criminel USA spectaculaire, hors champ finance/économie.",
+    "placement": null
+   },
+   {
+    "label": "Cartel construction UK rigging enchères écoles/hôpitaux, CMA",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Données immo-marché US critiques, taux mortgages >7%, impact sur consommation et cycle économique américain.",
+    "raison": "Décision régulation/antitrust UK, signal sur pratiques industrielles, mais secteur construction secondaire pour portefeuille.",
     "placement": null
    },
    {
-    "label": "Congress rejette véto Trump sur fichiers Epstein",
+    "label": "Divers : petits sujets intemporels, opinions, tech mineure, local",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Politique intérieure/affaires juridiques américaines sans impact économique ou marché direct.",
-    "placement": null
-   },
-   {
-    "label": "Disney vs Warner Bros Noël box office (Avengers / Dune 3)",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Événement divertissement, sans impact majeur sur marchés ou stratégies de groupe au-delà de trends de box office.",
-    "placement": null
-   },
-   {
-    "label": "Divers (faits divers, people, politique locale, opinions)",
-    "kind": "ignorer",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Articles hors domaine : décès William Sheller, politique française, Ukraine, Londres, émissions radio-TV, faits divers, tribunes, divertissement, conseils.",
+    "raison": "Tribunes politiques, opinions tech, faits divers sociétaux, petits résultats (Grand Theft Auto VI), changements mineurs dirigeants, reportages santé/luxe, faits divers justice régionaux, événements se",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-18",
- "_date": "2026-12-18",
- "generatedAt": "2026-12-18T08:59:40.497Z",
- "sourceCount": 61,
- "costUSD": 0.0374
+ "date": "2026-12-19",
+ "_date": "2026-12-19",
+ "generatedAt": "2026-12-19T08:47:19.839Z",
+ "sourceCount": 52,
+ "costUSD": 0.038
 }
