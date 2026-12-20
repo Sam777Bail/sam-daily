@@ -1,399 +1,191 @@
 {
- "titre": "Londres débloque 200 M£ pour sauver Harland and Wolff, budget français adopté",
+ "titre": "Iran : l'effondrement économique menace dès 2027 avec les pétrodollars",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
- "ma": null,
+ "ma": "Bouygues, Free et Orange finalisent le rachat de SFR en signant l'accord définitif. Les trois opérateurs versent 750 millions d'euros d'avance pour concrétiser cette consolidation majeure du marché français des télécoms.",
  "savais": null,
  "articles": [
   {
-   "section": "business",
-   "emoji": "🚢",
-   "titre": "Harland and Wolff : Londres débloque 200 M£ supplémentaires pour Navantia",
-   "teaser": "Le gouvernement britannique injecte plus de 200 millions de livres pour permettre à l'espagnol Navantia de reprendre le chantier naval historique et poursuivre son contrat avec la Royal Navy.",
-   "contenu": "Le chantier naval du Titanic, Harland and Wolff, a failli couler sans intervention de l'État. Pour permettre au groupe espagnol Navantia de le reprendre et de poursuivre un contrat stratégique avec la Royal Navy, Londres a accepté de verser plus de 200 millions de livres supplémentaires. Cette facture s'avère bien supérieure aux « modifications absolument minimales » annoncées initialement. Cette injection de capital vise à sauver un constructeur historique et à sécuriser la souveraineté navale britannique. L'enjeu économique et géopolitique justifie cet effort financier pour maintenir cette capacité industrielle stratégique.",
+   "section": "economie",
+   "emoji": "⚠️",
+   "titre": "Iran : les recettes pétrolières s'effondrent, l'économie au bord du précipice",
+   "teaser": "L'Iran va subir de plein fouet l'impact économique de la guerre avec l'effondrement des paiements pétroliers dès 2027.",
+   "contenu": "Les exportations iraniennes de pétrole ont dégringolé depuis le début du conflit avec les États-Unis. L'an prochain, les paiements correspondant aux livraisons passées vont se réduire drastiquement. L'économie iranienne, forgée par des décennies d'isolement, risque de s'effondrer. Le pays souffre déjà d'une récession avec une inflation dépassant les 90%. Les conséquences pour une économie fragile pourraient être extrêmement sévères.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/le-chantier-naval-du-titanic-a-bien-failli-couler-pourquoi-londres-a-accepte-de-verser-plus-de-200-millions-de-livres-supplementaires-aux-espagnols-pour-qu-ils-viennent-le-sauver_AN-202612190149.html",
-   "publishedAt": "2026-12-19T08:24:49.000Z",
-   "sujet": "Harland and Wolff : Londres débloque 200 M£ pour Navantia, contrat Royal Navy",
+   "lien": "https://www.bfmtv.com/economie/ce-n-est-qu-en-debut-d-annee-que-l-iran-va-vraiment-ressentir-les-effets-de-la-guerre-sur-ses-recettes-petrolieres-forgee-par-des-decennies-d-isolement-son-economie-de-resistance-risque-de-s-effondrer_AV-202612200022.html",
+   "publishedAt": "2026-12-20T06:30:00.000Z",
+   "sujet": "Iran : chute drastique recettes pétrolières 2027, effondrement économie",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🚢",
+      "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "Harland and Wolff est un chantier naval historique britannique, célèbre pour avoir construit le Titanic. L'entreprise était en difficulté financière et a été reprise par le groupe espagnol Navantia pour honorer un contrat important avec la marine britannique."
+      "texte": "L'Iran dépend fortement de ses exportations pétrolières pour financer son économie. Le pays fait face à des tensions commerciales avec les États-Unis depuis plusieurs années."
      },
      {
-      "emoji": "💷",
+      "emoji": "📉",
       "titre": "Ce qui s'est passé",
-      "texte": "Le gouvernement britannique a débloqué 200 millions de livres supplémentaires pour permettre à Navantia de reprendre le chantier et poursuivre son contrat stratégique avec la Royal Navy. Cette somme dépasse largement les prévisions initiales annoncées."
+      "texte": "Les exportations iraniennes de pétrole ont dégringolé depuis le début du conflit avec les États-Unis. L'an prochain, les paiements pour les livraisons passées vont se réduire drastiquement."
      },
      {
-      "emoji": "🛡️",
+      "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Le sauvetage sécurise la souveraineté navale britannique et préserve une capacité industrielle stratégique. Cela montre l'importance géopolitique que Londres accorde à ses capacités militaro-industrielles."
+      "texte": "L'économie iranienne est déjà en récession avec une inflation dépassant 90%. L'effondrement des revenus pétroliers pourrait avoir des conséquences extrêmement sévères pour ce pays fragilisé par des décennies d'isolement."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Le déroulement du contrat entre Navantia et la Royal Navy, et l'impact réel de cette injection de capital sur la stabilité financière du chantier à long terme."
+      "texte": "L'évolution des revenus pétroliers iraniens dans les mois à venir. Les possibles répercussions sociales et économiques de cette crise en Iran et dans la région."
      }
     ]
    }
   },
   {
    "section": "politique",
-   "emoji": "🇫🇷",
-   "titre": "Budget 2027 France : adoption définitive grâce à l'abstention du RN",
-   "teaser": "Le gouvernement Lecornu survit aux motions de censure et fait adopter le budget 2027 avant les fêtes grâce à la bienveillance du Rassemblement national.",
-   "contenu": "Les dernières motions de censure ont été rejetées vendredi soir à l'Assemblée nationale. Le gouvernement Lecornu a obtenu l'adoption définitive des textes budgétaires 2027, première validation complète depuis 2024. L'abstention du Rassemblement national a permis d'éviter la censure. Cette victoire législative survient avant les fêtes de fin d'année. Elle représente une stabilité gouvernementale rare dans le contexte politique français actuel.",
+   "emoji": "🗳️",
+   "titre": "Présidentielle 2027 : le CAC 40 mise sur David Lisnard pour éviter le duel extrême",
+   "teaser": "David Lisnard gagne du terrain auprès des Français et devient la nouvelle option libérale testée par les patrons du CAC 40.",
+   "contenu": "Le CAC 40 cherche depuis un an une option libérale capable d'éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour. Après l'échec d'Edouard Philippe et les tests sur Jordan Bardella, les grands patrons se tournent désormais vers David Lisnard. Selon un sondage récent, sa victoire satisfait de plus en plus de Français, seuls les élus du Rassemblement national faisant mieux. Lisnard progresse tandis que Philippe, distancé dans les sondages, poursuit sa campagne dans le Nord sans renverser la table.",
    "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
-   "publishedAt": "2026-12-19T04:00:13.000Z",
-   "sujet": "Budget 2027 France adopté, censuré échoue grâce au RN",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+   "publishedAt": "2026-12-20T05:00:21.000Z",
+   "sujet": "Présidentielle 2027 : David Lisnard progresse, fait écho CAC 40",
    "comprendre": {
     "sections": [
      {
       "emoji": "🇫🇷",
       "titre": "Contexte",
-      "texte": "La France traverse une période politique instable depuis 2024, avec des gouvernements fragilisés. L'adoption du budget est un enjeu crucial pour la stabilité gouvernementale."
+      "texte": "La présidentielle française de 2027 approche. Les sondages suggèrent un possible duel au second tour entre Marine Le Pen et Jean-Luc Mélenchon, que certains acteurs économiques veulent éviter."
      },
      {
-      "emoji": "✅",
+      "emoji": "🎯",
       "titre": "Ce qui s'est passé",
-      "texte": "Les dernières motions de censure ont été rejetées vendredi soir à l'Assemblée nationale. Le gouvernement Lecornu a obtenu l'adoption définitive du budget 2027 grâce à l'abstention du Rassemblement national."
+      "texte": "Le CAC 40 cherche une option libérale alternative. Après les échecs d'Édouard Philippe et Jordan Bardella, les grands patrons se tournent vers David Lisnard, dont la cote monte dans les sondages."
      },
      {
       "emoji": "📊",
       "titre": "Impact",
-      "texte": "C'est la première validation complète d'un budget depuis 2024, marquant un rare moment de stabilité gouvernementale. Le gouvernement peut avancer sur sa politique budgétaire sans risque immédiat de censure."
+      "texte": "David Lisnard gagne en crédibilité auprès des électeurs et du monde des affaires. Édouard Philippe perd du terrain malgré sa campagne dans le Nord."
      },
      {
-      "emoji": "⏰",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "La durabilité de cette stabilité politique et les intentions du RN pour les prochains textes législatifs, notamment après les fêtes de fin d'année."
+      "texte": "L'évolution des sondages de David Lisnard jusqu'au premier tour. Les décisions de retrait ou maintien des autres candidats libéraux."
      }
     ]
    }
   },
   {
-   "section": "economie",
-   "emoji": "🚗",
-   "titre": "Meloni impose des règles favorables aux moteurs thermiques pour l'accord européen",
-   "teaser": "La cheffe du gouvernement italien conditionne son approbation du « made in Europe » à l'autorisation des voitures neuves à moteurs thermiques avec biocarburants.",
-   "contenu": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l'accord sur la préférence européenne dans certains secteurs industriels. Elle demande l'autorisation de ventes de voitures neuves alimentées aux biocarburants. Cette condition pourrait fragiliser les objectifs climatiques européens selon l'ONG Transport & Environnement, qui qualifie le projet de « fou ». Les Vingt-Sept doivent trancher entre cohésion industrielle et ambitions écologiques. L'Italie utilise son poids politique pour défendre ses intérêts automobiles nationaux.",
-   "source": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
-   "publishedAt": "2026-12-19T07:34:49.000Z",
-   "sujet": "Meloni exige règles européennes favorables moteurs thermiques pour accord 'made in Europe'",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🏭",
-      "titre": "Contexte",
-      "texte": "L'Europe discute d'accords sur la préférence européenne dans certains secteurs industriels pour renforcer sa compétitivité. L'Italie est un acteur clé du secteur automobile européen."
-     },
-     {
-      "emoji": "⚙️",
-      "titre": "Ce qui s'est passé",
-      "texte": "Giorgia Meloni exige que les nouvelles règles européennes autorisent la vente de voitures neuves alimentées aux biocarburants comme condition pour valider l'accord sur la préférence européenne. L'Italie utilise son poids politique pour défendre ses intérêts automobiles."
-     },
-     {
-      "emoji": "🌍",
-      "titre": "Impact",
-      "texte": "Cette condition pourrait fragiliser les objectifs climatiques européens selon l'ONG Transport & Environnement. L'accord crée une tension entre cohésion industrielle et ambitions écologiques des Vingt-Sept."
-     },
-     {
-      "emoji": "🤝",
-      "titre": "À surveiller",
-      "texte": "La décision finale des États membres européens sur l'acceptation des conditions italiennes et les conséquences pour les politiques climatiques de l'UE."
-     }
-    ]
-   }
-  },
-  {
-   "section": "economie",
+   "section": "business",
    "emoji": "📊",
-   "titre": "La Fed repense sa communication sur les taux : adieu le « dot plot » ?",
-   "teaser": "La banque centrale américaine s'interroge sur l'avenir de son fameux graphique de projections de taux et explore de nouvelles méthodes de communication.",
-   "contenu": "Le célèbre « dot plot » de la Réserve fédérale, utilisé pour signaler les futures politiques de taux, fait face à un avenir incertain. La Fed rethink sa stratégie de communication auprès des marchés. Le changement reflète la volonté d'améliorer la clarté et la transmission de la politique monétaire. Cette évolution pourrait transformer la façon dont les investisseurs interprètent les intentions de la banque centrale. L'enjeu réside dans la réduction des malentendus entre la Fed et les marchés financiers.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "publishedAt": "2026-12-18T17:11:02.000Z",
-   "sujet": "Fed rethinking 'dot plot', révise communications taux d'intérêt",
+   "titre": "Les data centers accélèrent leur expansion en France malgré les réticences locales",
+   "teaser": "L'implantation des data centers s'étend à un rythme effréné en France, chaque nouveau projet suscitant des oppositions croissantes.",
+   "contenu": "L'essor des data centers s'accélère en France avec un rythme d'extension effréné. Si chaque nouveau projet provoque désormais de vives réticences locales, l'implantation de ces centres de données continue néanmoins de progresser. Cette expansion répond à la demande massive d'infrastructures numériques face à l'IA et aux besoins cloud des entreprises.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/video-les-data-centers-gagnent-progressivement-du-terrain-en-france_VN-202612200047.html",
+   "publishedAt": "2026-12-20T05:36:53.000Z",
+   "sujet": "Data centers en expansion accélérée en France malgré oppositions",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🏦",
+      "emoji": "☁️",
       "titre": "Contexte",
-      "texte": "Le « dot plot » de la Réserve fédérale américaine est un outil traditionnel utilisé depuis des années pour communiquer les intentions futures de politique monétaire aux investisseurs."
-     },
-     {
-      "emoji": "📡",
-      "titre": "Ce qui s'est passé",
-      "texte": "La Fed rethink sa stratégie de communication auprès des marchés et envisage d'abandonner ou de modifier le célèbre « dot plot » pour améliorer la clarté de ses messages."
-     },
-     {
-      "emoji": "📈",
-      "titre": "Impact",
-      "texte": "Ce changement pourrait transformer la façon dont les investisseurs interprètent les intentions de la banque centrale. L'objectif est de réduire les malentendus entre la Fed et les marchés financiers."
-     },
-     {
-      "emoji": "❓",
-      "titre": "À surveiller",
-      "texte": "L'annonce officielle de la Fed sur son nouveau système de communication et la réaction des marchés financiers à ce changement majeur."
-     }
-    ]
-   }
-  },
-  {
-   "section": "tech",
-   "emoji": "🤖",
-   "titre": "Micron investit 100 Md$ dans une fabrique de puces IA à New York",
-   "teaser": "Le géant des semiconducteurs mise sur la Rust Belt new-yorkaise pour construire une gigafactory dédiée aux puces d'intelligence artificielle.",
-   "contenu": "Après des décennies de déclin industriel, le Rust Belt de New York se positionne au cœur de la révolution des puces IA. Micron y investit 100 milliards de dollars dans une fabrique de semiconducteurs. Cette implantation représente un pari majeur sur la revitalisation économique de la région. Le chocolat, la bière et les pièces automobiles cédaient la place à l'innovation technologique. Cet investissement pourrait transformer le paysage économique du nord-est américain en créant des emplois hautement qualifiés.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "publishedAt": "2026-12-18T21:26:06.000Z",
-   "sujet": "Micron investit 100 Md$ AI chip fab dans Rust Belt New York",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🤖",
-      "titre": "Contexte",
-      "texte": "Le Rust Belt du nord-est américain a connu un long déclin industriel depuis plusieurs décennies, perdant ses anciens secteurs d'activité (automobile, brasserie, etc.). La révolution de l'IA offre de nouvelles opportunités."
+      "texte": "Les data centers sont des installations informatiques massives essentielles pour stocker et traiter les données. Leur demande explose avec le développement de l'intelligence artificielle et des services cloud."
      },
      {
       "emoji": "🏗️",
       "titre": "Ce qui s'est passé",
-      "texte": "Micron investit 100 milliards de dollars pour construire une fabrique de semiconductors dédiée aux puces IA dans le Rust Belt de New York."
+      "texte": "L'expansion des data centers en France s'accélère avec un rythme effréné. Chaque nouveau projet provoque des réticences locales, mais les implantations continuent néanmoins de progresser."
      },
      {
-      "emoji": "💼",
+      "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Cet investissement pourrait créer des emplois hautement qualifiés et revitaliser économiquement la région. Il symbolise une transition du nord-est américain vers l'innovation technologique."
+      "texte": "La France renforce ses capacités numériques pour répondre à la demande massive d'infrastructures liée à l'IA et au cloud. Cela crée des tensions avec les communautés locales qui s'opposent à ces projets."
      },
      {
-      "emoji": "🔮",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Le calendrier de construction de l'usine, les emplois réellement créés, et les impacts économiques régionaux à long terme de cette implantation majeure."
+      "texte": "La résolution des conflits locaux autour des nouveaux data centers. L'impact environnemental et énergétique de cette expansion accélérée."
      }
     ]
    }
   }
  ],
- "enbref": [
-  {
-   "texte": "Anthropic dépasse 2 000 Md$ de capitalisation boursière pour la première fois, portée par la demande en IA générative.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  },
-  {
-   "texte": "Le BHV, emblématique grand magasin parisien de 170 ans, s'achemine vers une liquidation judiciaire avec 660 licenciements à la clé.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/video-le-bhv-se-dirige-vers-une-liquidation-judiciaire-660-salaries-licencies_VN-202612190076.html"
-  },
-  {
-   "texte": "Microsoft accélère son passage à la cryptographie post-quantique à 2027 suite à l'avertissement de la NSA sur les risques quantiques.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-  },
-  {
-   "texte": "Amazon s'associe avec son concurrent Zipline pour accélérer les livraisons par drone dès l'année prochaine.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
-  }
- ],
+ "enbref": [],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Anthropic dépasse 2 000 Md$ de capitalisation en Bourse",
-    "kind": "domaine",
-    "tier": "B",
+    "label": "SFR : Bouygues, Free, Orange finalisent rachat, 750 M€ avance",
+    "kind": "deal",
+    "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "IPO record en novembre, mais signal mineur : performance boursière d'une seule valeur tech sans fait nouveau majeur sur l'entreprise.",
-    "placement": "bref"
+    "raison": "Transaction majeure de consolidation télécom française, signature et versement d'avance marquent étape décisive d'un deal stratégique pour le secteur",
+    "placement": "deal"
    },
    {
-    "label": "Harland and Wolff : Londres débloque 200 M£ pour Navantia, contrat Royal Navy",
+    "label": "Iran : chute drastique recettes pétrolières 2027, effondrement économie",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Deal stratégique UK/Espagne à forte portée géopolitique et défense, montant significatif, impacte chaîne d'approvisionnement européenne et relations commerciales post-Brexit.",
+    "raison": "Impact direct sur marchés énergétiques et géopolitique : effondrement prévisible des exportations pétrolières iraniennes affecte prix pétrole et stabilité régionale",
     "placement": "principal"
    },
    {
-    "label": "Budget 2027 France adopté, censuré échoue grâce au RN",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision politique majeure : vote définitif d'un budget avec dynamique politique inédite, pèse directement sur fiscalité, finances publiques et trajectoire déficit France.",
-    "placement": "principal"
-   },
-   {
-    "label": "Meloni exige règles européennes favorables moteurs thermiques pour accord 'made in Europe'",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Fait nouveau marquant : redéfinition des règles de transition énergétique auto en Europe, impact sur régulation industrielle majeure (27 pays), intérêts Stellantis, Tesla, constructeurs asiatiques.",
-    "placement": "principal"
-   },
-   {
-    "label": "BHV se dirige vers liquidation judiciaire, 660 licenciements",
-    "kind": "domaine",
+    "label": "Ukraine attaque massif pont Crimée, 200+ drones et missiles",
+    "kind": "conversation",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Faillite emblématique parisienne après 170 ans, signal sur détail retail français, mais portée secteur limité, sans impact macro majeur.",
-    "placement": "bref"
-   },
-   {
-    "label": "Fed rethinking 'dot plot', révise communications taux d'intérêt",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal majeur des banques centrales : évolution des outils de forward guidance Fed, impact sur anticipations marchés, inflation, taux EUR/USD.",
-    "placement": "principal"
-   },
-   {
-    "label": "Microsoft accélère post-quantum cryptography à 2027 suite avertissement NSA",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal technique/géopolitique : implication cyber et AI sur sécurité, impact sur budget IT corporates, mais nouveau délai annoncé sans crise immédiate.",
-    "placement": "bref"
-   },
-   {
-    "label": "Amazon s'associe avec Zipline pour livraisons par drone",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Deal stratégique tech/retail limité : partenariat sur logistique future, impact sur modèle Amazon et concurrence delivery, but sans M&A majeure annoncée.",
-    "placement": "bref"
-   },
-   {
-    "label": "Micron investit 100 Md$ AI chip fab dans Rust Belt New York",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Investissement capex massif USA : redynamisation industrielle, impacte capacité chips IA globale, géopolitique US-Chine, bénéfice indirect supply chains européennes.",
-    "placement": "principal"
-   },
-   {
-    "label": "Cyberattaques IA massive : explosion hacking derniers mois alerte secteur",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Trend macro cyber aggravée par IA : impact sur assurance, coûts IT, régulation, mais surtout tendance/opinion plutôt que décision ou chiffre nouveau.",
+    "raison": "Événement géopolitique majeur en direct mais pas d'impact immédiat prouvé sur marchés ou transactions; suivi habituel du conflit",
     "placement": null
    },
    {
-    "label": "Commerce USA blacklist Megaspeed Indonesia, entités après Lutnick hearing",
+    "label": "Data centers en expansion accélérée en France malgré oppositions",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Suite renforcement export controls Nvidia : signal géopolitique US-Chine et diversion chips, mais mise à jour regulatory sans choc majeur annoncé.",
-    "placement": null
+    "raison": "Tendance structurelle importante pour secteur tech et investissement en infrastructure, momentum croissant en France",
+    "placement": "principal"
    },
    {
-    "label": "ECB wage tracker 2.7% 2027 : signal inflation salaires",
+    "label": "Présidentielle 2027 : David Lisnard progresse, fait écho CAC 40",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Événement politique français dont tout le monde parle, intérêt du CAC 40 notable mais pas annonce économique majeure",
+    "placement": "principal"
+   },
+   {
+    "label": "Uranium français : dépendance 100% importations, filière souveraine",
     "kind": "domaine",
     "tier": "B",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Publication BCE chiffre suivi régulièrement, utile pour inflation mais pas fact nouveau marquant aujourd'hui.",
+    "raison": "Sujet structurel énergétique français traité régulièrement; analyse infographique sans événement nouveau marquant",
     "placement": null
    },
    {
-    "label": "Anthropic tensions Wall Street vs sécurité AI, pace développement",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": false,
-    "coverage": 1,
-    "raison": "Analyse/opinion sur divergence marché/entreprise, pas fact nouveau majeur; reprise sujet déjà couvert.",
-    "placement": null
-   },
-   {
-    "label": "Options expiry record analogie années 1920s risque marché",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Analyse/alerte risque marché, opinion technique sans chiffre ou décision officielle nouvelle majeure.",
-    "placement": null
-   },
-   {
-    "label": "Paul-François Fournier quitte BPIFRANCE, Raphaël Didier lui succède",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Changement direction techno France, interne et secondaire, sans impact macro mesurable.",
-    "placement": null
-   },
-   {
-    "label": "Patrimoine Emmanuel Macron publié : 2,3 M€ maison, 975 k€ revenus",
-    "kind": "conversation",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Déclaration patrimoniale obligatoire, fact politique people, hors champ finance/économie.",
-    "placement": null
-   },
-   {
-    "label": "Manifestations 19 décembre France : mobilisation, sécurité, tracé",
-    "kind": "conversation",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Événement politique/social France, fact divers local sans impact économique/marché mesurable.",
-    "placement": null
-   },
-   {
-    "label": "Luigi Mangione condamné 35 ans meurtre PDG UnitedHealthcare",
-    "kind": "conversation",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Fait divers criminel USA spectaculaire, hors champ finance/économie.",
-    "placement": null
-   },
-   {
-    "label": "Cartel construction UK rigging enchères écoles/hôpitaux, CMA",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision régulation/antitrust UK, signal sur pratiques industrielles, mais secteur construction secondaire pour portefeuille.",
-    "placement": null
-   },
-   {
-    "label": "Divers : petits sujets intemporels, opinions, tech mineure, local",
+    "label": "Divers",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Tribunes politiques, opinions tech, faits divers sociétaux, petits résultats (Grand Theft Auto VI), changements mineurs dirigeants, reportages santé/luxe, faits divers justice régionaux, événements se",
+    "raison": "Articles hors domaine ou secondaires : politique intérieure US (surveillance, retraites, Dems), faits divers Ukraine, tech accessoires, pop culture, conseils lifestyle, tribunes, émissions radio",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-19",
- "_date": "2026-12-19",
- "generatedAt": "2026-12-19T08:47:19.839Z",
- "sourceCount": 52,
- "costUSD": 0.038
+ "date": "2026-12-20",
+ "_date": "2026-12-20",
+ "generatedAt": "2026-12-20T08:53:25.040Z",
+ "sourceCount": 38,
+ "costUSD": 0.023
 }
