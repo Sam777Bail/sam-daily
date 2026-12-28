@@ -1,112 +1,112 @@
 {
- "titre": "La Bourse de Sofia explose de 95%, Berkshire sous contrôle de l'héritage Buffett",
- "bourse": ">>> Bourse de Sofia: +95% en 2026, meilleure performance mondiale",
- "ephemeride": null,
+ "titre": "Trump frappe Cuba et défie la Fed, les marchés en attente de clarté",
+ "bourse": null,
+ "ephemeride": "28 décembre 1961 : rupture des relations diplomatiques entre États-Unis et Cuba suite à l'invasion de la Baie des Cochons",
  "stat": null,
  "ma": null,
  "savais": null,
  "articles": [
   {
-   "section": "economie",
-   "emoji": "📈",
-   "titre": "La Bourse de Sofia affiche +95%, meilleure performance mondiale en 2026",
-   "teaser": "La Bourse bulgare explose grâce à l'entrée du pays dans la zone euro, mais reste un marché marginal en volume.",
-   "contenu": "La Bourse de Sofia a enregistré une progression de 95% sur l'année 2026, la classant première au monde. Cette performance spectaculaire s'explique par l'entrée de la Bulgarie dans la zone euro. Cependant, ce succès doit être relativisé : le marché boursier bulgare reste un nain en termes de volume de transactions. Pour les investisseurs, c'est un signal d'intérêt pour les marchés émergents européens, mais sans liquide suffisante pour les stratégies d'envergure.",
+   "section": "monde",
+   "emoji": "🎖️",
+   "titre": "Trump lance des frappes contre Cuba, première attaque depuis 1961",
+   "teaser": "Les États-Unis bombardent des installations militaires cubaines, invoquant une menace de drones.",
+   "contenu": "Donald Trump a ordonné lundi 28 décembre des frappes de précision contre le port de La Havane, première offensive américaine contre l'île depuis 1961. L'administration justifie l'attaque par la présence d'une installation militaire utilisée pour fabriquer des drones susceptibles de menacer le territoire américain. Cette action intervient après des mois de pressions sur le régime castriste. Le dispositif militaire américain déployé autour de l'île s'avère plus important que prévu, selon des données de trafic. Trump a averti d'une riposte plus sévère en cas de nouvelle offensive cubaine.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270073.html",
-   "publishedAt": "2026-12-27T08:00:03.000Z",
-   "sujet": "Bourse de Bulgarie: +95% en 2026, meilleure performance mondiale",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/drones-low-cost-torpilles-et-missile-rudimentaire-ce-que-l-on-sait-des-cibles-qu-ont-visees-les-frappes-americaines-sur-cuba_AV-202612280199.html",
+   "publishedAt": "2026-12-28T09:23:25.000Z",
+   "sujet": "Trump ordonne frappes de précision contre Cuba, première attaque depuis 1961",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🇧🇬",
+      "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "La Bulgarie a rejoint la zone euro en 2026, ce qui a renforcé la confiance des investisseurs envers le pays. Le marché boursier bulgare est traditionnellement petit comparé aux grands bourses mondiales."
+      "texte": "Les relations entre les États-Unis et Cuba sont tendues depuis des décennies. Aucune frappe américaine n'avait visé l'île depuis 1961, au moment de la baie des Cochons."
      },
      {
-      "emoji": "📈",
+      "emoji": "💥",
       "titre": "Ce qui s'est passé",
-      "texte": "La Bourse de Sofia a progressé de 95% en 2026, devenant la meilleure performance mondiale. Cette hausse spectaculaire s'explique par l'entrée de la Bulgarie dans la zone euro."
+      "texte": "Donald Trump a ordonné lundi 28 décembre des frappes de précision contre le port de La Havane. L'administration justifie l'attaque par la présence d'une installation militaire produisant des drones menaçant le territoire américain. Trump avertit d'une riposte plus sévère en cas de nouvelle offensive cubaine."
      },
      {
-      "emoji": "💡",
+      "emoji": "⚡",
       "titre": "Impact",
-      "texte": "Le succès attire l'attention sur les marchés émergents européens comme opportunités d'investissement. Cependant, le manque de liquidité limite l'intérêt pour les grands investisseurs cherchant des stratégies massives."
+      "texte": "C'est la première offensive américaine contre Cuba en 65 ans. Le dispositif militaire américain autour de l'île s'avère plus important que prévu."
      },
      {
-      "emoji": "🔍",
+      "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Il faut observer si cette performance se maintient au-delà de 2026 et si le marché bulgare gagne en liquidité pour accueillir des capitaux plus importants."
+      "texte": "La réaction du gouvernement cubain et l'escalade militaire potentielle dans la région. L'ampleur des dégâts à La Havane et les suites diplomatiques."
      }
     ]
    }
   },
   {
-   "section": "business",
-   "emoji": "🏛️",
-   "titre": "L'héritage Buffett contrôle 30% des droits de vote chez Berkshire Hathaway",
-   "teaser": "La succession de Warren Buffett devient actionnaire officiel de Berkshire avec près de 30% du pouvoir de vote.",
-   "contenu": "L'Estate de Warren Buffett est désormais propriétaire officiel des parts de Berkshire Hathaway représentant près de 30% du pouvoir de vote des actionnaires. Cette consolidation du contrôle par la succession marque un tournant dans la gouvernance du géant américain de l'investissement. C'est un élément clé pour comprendre la stabilité de la structure actionnariale post-Buffett et les enjeux de successibilité au sein du groupe.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "publishedAt": "2026-12-26T13:52:10.000Z",
-   "sujet": "Buffett Estate contrôle 30% des droits de vote chez Berkshire Hathaway",
+   "section": "tech",
+   "emoji": "🔌",
+   "titre": "Trump laisse passer la loi de restriction des exports de puces IA sans signature",
+   "teaser": "Le président refuse de signer mais permet au texte de devenir loi, craignant un conflit avec Pékin.",
+   "contenu": "Donald Trump a annoncé qu'il ne signerait pas le projet de loi limitant les exports de puces IA, jugeant qu'il endommagerait les relations américano-chinoises. Cependant, il laisse le texte avancer sans veto. Selon la procédure législative, si Trump n'agit ni dans un sens ni dans l'autre dans les 10 jours suivant la réception du projet, celui-ci devient automatiquement loi. Trump a avertis les républicains du Congrès que ces restrictions pourraient rendre une attaque contre Taïwan « inévitable » et pourrait mener à une Troisième Guerre mondiale.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-28T08:29:23.000Z",
+   "sujet": "Trump refuse de signer loi restriction export puces IA, laisse passer sans veto",
    "comprendre": {
     "sections": [
      {
-      "emoji": "🏢",
+      "emoji": "🌐",
       "titre": "Contexte",
-      "texte": "Warren Buffett dirigeait Berkshire Hathaway depuis des décennies. Sa succession représente un enjeu majeur de gouvernance pour l'une des plus grandes sociétés d'investissement mondiales."
-     },
-     {
-      "emoji": "📋",
-      "titre": "Ce qui s'est passé",
-      "texte": "L'Estate (succession) de Warren Buffett est devenue propriétaire officiel des parts représentant environ 30% des droits de vote chez Berkshire Hathaway."
+      "texte": "Les États-Unis et la Chine sont en rivalité technologique majeure. Les puces IA sont stratégiques pour la défense et l'économie."
      },
      {
       "emoji": "⚖️",
-      "titre": "Impact",
-      "texte": "Cette consolidation renforce la stabilité de la structure actionnariale après le départ de Buffett. Elle clarifie le contrôle du groupe et rassure sur la continuité."
+      "titre": "Ce qui s'est passé",
+      "texte": "Donald Trump refuse de signer un projet de loi limitant les exports de puces IA vers la Chine, estimant qu'il dommagera les relations sino-américaines. Il laisse cependant le texte avancer sans veto, ce qui en fera automatiquement une loi dans 10 jours. Trump avertit que ces restrictions pourraient rendre une attaque contre Taïwan « inévitable »."
      },
      {
-      "emoji": "🔮",
+      "emoji": "🔥",
+      "titre": "Impact",
+      "texte": "La loi de restriction passera malgré le refus de Trump. Ses avertissements évoquent un risque de conflit majeur et une Troisième Guerre mondiale."
+     },
+     {
+      "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Il faudra suivre comment la succession gère ces 30% de droits de vote et si cela influence les décisions stratégiques futures de Berkshire Hathaway."
+      "texte": "La réaction chinoise à cette loi. Les tensions autour de Taïwan et les négociations commerciales sino-américaines."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "🔐",
-   "titre": "Une banque suisse alerte sur 10 scénarios de choc 2027, dont cyber IA contre banques centrales",
-   "teaser": "Une banque suisse identifie une cyberattaque dopée à l'IA contre une banque centrale comme l'un des principaux risques pour 2027.",
-   "contenu": "Une banque suisse a publié un bilan annuel identifiant dix scénarios susceptibles de bouleverser les marchés financiers en 2027. Parmi les menaces majeures : une cyberattaque assistée par intelligence artificielle visant une grande banque centrale. Figurent aussi au tableau les risques sur le stablecoin Tether et son piratage potentiel. Ces scénarios reflètent l'inquiétude croissante du secteur face aux vulnérabilités d'infrastructures critiques face aux nouvelles technologies d'attaque.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html",
-   "publishedAt": "2026-12-26T15:24:04.000Z",
-   "sujet": "Cyberattaques IA contre banques centrales : scénarios 2027 selon banque suisse",
+   "emoji": "🏦",
+   "titre": "Trump qualifie la Fed de « plus grand ennemi » des États-Unis",
+   "teaser": "Le président réclame une baisse des taux d'intérêt face à la banque centrale.",
+   "contenu": "Donald Trump a déclaré que la Réserve fédérale américaine est « le plus grand et le plus dangereux ennemi » du pays, dépassant selon lui la Chine et la Russie. Il réclame une baisse des taux d'intérêt. Cette critique renouvelée intervient dans un contexte de tensions entre l'exécutif et l'institution monétaire indépendante.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "publishedAt": "2026-12-28T02:29:02.000Z",
+   "sujet": "Trump qualifie Fed de 'plus grand ennemi' des États-Unis, réclame baisse taux",
    "comprendre": {
     "sections": [
      {
-      "emoji": "⚠️",
+      "emoji": "🏦",
       "titre": "Contexte",
-      "texte": "Les banques centrales et les cryptomonnaies comme Tether sont devenues des cibles potentielles pour les cybercriminels. L'IA rend ces menaces plus sophistiquées et difficiles à prévoir."
+      "texte": "La Réserve fédérale est l'institution monétaire indépendante des États-Unis, chargée de fixer les taux d'intérêt. Les tensions entre l'exécutif et la Fed sont récurrentes."
      },
      {
-      "emoji": "🚨",
+      "emoji": "💬",
       "titre": "Ce qui s'est passé",
-      "texte": "Une banque suisse a publié une liste de 10 scénarios de choc pour 2027, incluant une cyberattaque par IA contre une banque centrale et un piratage potentiel de Tether."
+      "texte": "Donald Trump déclare que la Réserve fédérale est « le plus grand et le plus dangereux ennemi » des États-Unis, la plaçant au-dessus de la Chine et la Russie. Il réclame une baisse des taux d'intérêt."
      },
      {
-      "emoji": "📉",
+      "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Ces alertes reflètent une inquiétude croissante du secteur financier face aux vulnérabilités critiques. Une telle cyberattaque pourrait déstabiliser gravement les marchés mondiaux."
+      "texte": "Ces déclarations intensifient les tensions entre le pouvoir exécutif et l'institution monétaire indépendante. Elles reflètent un désaccord sur la politique des taux."
      },
      {
-      "emoji": "🛡️",
+      "emoji": "👁️",
       "titre": "À surveiller",
-      "texte": "Il faut observer les mesures de cybersécurité que les banques centrales et les plateformes crypto renforceront en réaction à ces avertissements."
+      "texte": "Les décisions de taux de la Fed à venir et sa réaction aux critiques. Les impacts sur les marchés financiers et l'économie américaine."
      }
     ]
    }
@@ -114,116 +114,342 @@
  ],
  "enbref": [
   {
-   "texte": "BYD défie Land Rover sur les droits de design du Defender tandis que le Jaecoo 7 de Chery, inspiré de l'Evoque, caracole en tête des ventes au Royaume-Uni.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+   "texte": "Paracétamol français : accord État-Seqens-Opella pour un démarrage de production en juillet 2027, avec une revalorisation de prix de 6 centimes sans impact pour le patient.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/economie-social/le-prix-du-paracetamol-made-in-france-sera-revalorise-de-6-centimes-le-gouvernement-annonce-que-les-premieres-boites-de-medicaments-arriveront-des-juillet-dans-les-pharmacies_AD-202612280184.html"
   },
   {
-   "texte": "Des hackers nord-coréens auraient utilisé l'IA et l'ingénierie sociale pour compromettre au moins cinq employés de Binance, en amont d'un vol de 6,3 milliards de dollars.",
+   "texte": "Singapour inculpe l'ancien client Nvidia Megaspeed pour 162 millions de dollars de puces détournées, première poursuites pénales dans ce scandale d'export illégal de serveurs.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "Trump avertit les républicains du Congrès que la loi de restriction des exports de puces pourrait rendre une attaque contre Taïwan inévitable et conduire à une guerre mondiale.",
    "source": "TechCrunch",
-   "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+   "texte": "Les mégabanques japonaises investissent des milliards en Inde pour capitaliser sur le boom du crédit, tandis que les prêteurs occidentaux adoptent une approche plus prudente.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "BHV ferme définitivement dimanche après 170 ans",
+    "label": "Trump ordonne frappes de précision contre Cuba, première attaque depuis 1961",
     "kind": "conversation",
-    "tier": "B",
-    "nouveau": false,
+    "tier": "A",
+    "nouveau": true,
     "coverage": 2,
-    "raison": "Sujet déjà traité le 25 décembre ; fermeture confirmée mais pas de nouveau fait marquant aujourd'hui, juste mise à jour de la date exacte.",
-    "placement": null
+    "raison": "Événement géopolitique majeur de portée mondiale, première offensive américaine contre Cuba en 65 ans, impact potentiel sur les marchés et relations internationales, largement repris.",
+    "placement": "principal"
    },
    {
-    "label": "Hezbollah confirme mort de son chef militaire Bilal Abou Issa",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": false,
-    "coverage": 2,
-    "raison": "Continuation du conflit israélo-libanais ; mort du chef confirmée mais événement géopolitique sans impact direct sur marchés financiers ou économie.",
-    "placement": null
-   },
-   {
-    "label": "Bourse de Bulgarie: +95% en 2026, meilleure performance mondiale",
+    "label": "Trump refuse de signer loi restriction export puces IA, laisse passer sans veto",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Fait nouveau marquant : performance record d'un marché émergent, liée à l'entrée de la Bulgarie en zone euro ; signal sur dynamique des marchés européens et des devises.",
+    "raison": "Décision clé sur régulation tech/IA et commerce US-Chine, impact direct sur secteur semiconducteurs et investissements tech, déjà signalée hier mais confirmation formelle aujourd'hui est nouvelle.",
     "placement": "principal"
    },
    {
-    "label": "Buffett Estate contrôle 30% des droits de vote chez Berkshire Hathaway",
+    "label": "Chine dénonce loi américaine restriction puces IA, accuse nuisance commerce mondial",
     "kind": "domaine",
     "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite du sujet traité hier (25/12), réaction annoncée plutôt que faits nouveaux; moins d'impact que la décision Trump elle-même.",
+    "placement": null
+   },
+   {
+    "label": "Trump qualifie Fed de 'plus grand ennemi' des États-Unis, réclame baisse taux",
+    "kind": "domaine",
+    "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Fait nouveau : changement de gouvernance post-Buffett chez géant de l'investissement ; important pour structure actionnariale mais pas d'annonce stratégique majeure.",
+    "raison": "Signal majeur de politique monétaire future et relation tendue Fed-Maison-Blanche; impacte anticipations de marché sur taux et inflation 2027.",
     "placement": "principal"
    },
    {
-    "label": "Cyberattaques IA contre banques centrales : scénarios 2027 selon banque suisse",
+    "label": "Paracétamol fabriqué en France : accord État-Seqens-Opella, arrivée juillet 2027",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
-    "coverage": 1,
-    "raison": "Alerte sur risque systémique potentiel en 2027 ; utile pour anticipation mais reste prévision et scénario, pas événement avéré.",
-    "placement": "principal"
-   },
-   {
-    "label": "Voitures chinoises ressemblent design Western : BYD vs Land Rover, Chery vs Range Rover",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Nouveau : bataille commerciale et propriété intellectuelle entre constructeurs ; illustre pression compétitive chinoise sur l'automobile occidentale.",
+    "coverage": 2,
+    "raison": "Accord industriel France avec engagement 5 ans, impact mineur sur marchés mais signal politique réindustrialisation; détail sur prix (+6 cts) peu significatif.",
     "placement": "bref"
    },
    {
-    "label": "Hackers nord-coréens utilisent IA pour attaques crypto : Binance et autres compromises",
+    "label": "Megaspeed : Singapour inculpe ex-client Nvidia pour 162 M$ puces détournées",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Nouveau : cybermenace IA contre cryptos et exchanges majeures ; risque systémique sur secteur mais déjà partiellement rapporté en contexte Binance.",
+    "raison": "Scandale chip smuggling impliquant Nvidia, régulation et contrôle d'exportation; impact secondaire sur secteur mais suit tendance cyber/fraud chinoise.",
     "placement": "bref"
    },
    {
-    "label": "Ventes au détail UK Boxing Day : -11% fréquentation YoY",
+    "label": "Trump avertit RépublicainsCongrès : loi export puces pourrait mener à guerre mondiale",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal rhétorique fort sur enjeux géopolitiques tech-Chine-Taiwan; moins d'impact que décision formelle prise aujourd'hui (articles 18, 37).",
+    "placement": "bref"
+   },
+   {
+    "label": "Fed minutes décembre : événement clé bourse cette semaine à surveiller",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Publication attendue et clé pour signaux monétaires 2027; annoncée comme à venir (pas publiée), reste priorité absolue pour investisseurs.",
+    "placement": null
+   },
+   {
+    "label": "Megabanques japonaises investissent milliards en Inde sur boom crédit",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Stratégie M&A/investissement majeure des géants bancaires asiatiques; impact secondaire vs actualité US/Europe, illustre shifts capital vers Inde.",
+    "placement": "bref"
+   },
+   {
+    "label": "Coûte-fort BFM : champagne et effervescents, faut-il investir ?",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Contenu éditorial/conseil intemporel, pas fait nouveau, émission classique BFM.",
+    "placement": null
+   },
+   {
+    "label": "CES 2027 : guide salon tech Las Vegas 6-9 janvier",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Annonce événement futur, pas news du jour; pertinent pour tech mais pas signal marché ou deal.",
+    "placement": null
+   },
+   {
+    "label": "Google ajoute barrières Gemini pour ne pas affaiblir cryptographie",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Données commerciales secondaires ; tendance de consommation UK mais chiffre isolé, pas signalant crise majeure.",
+    "raison": "Décision régulation IA mineure, impact faible sur marchés; détail technique sécurité vs trend macro IA.",
     "placement": null
    },
    {
-    "label": "Influencers : forte baisse des perspectives financières en 2026-2027",
+    "label": "Vodafone cyberattaque 22 décembre : données limitées clients compromises",
     "kind": "domaine",
     "tier": "C",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Tendance secteur médias/digital mais pas d'impact macro ou marché identifié ; détail de secteur niche.",
+    "raison": "Incident cyber de scope limité comparé aux attaques récentes ciblant banques/crypto; détail opérationnel sans impact marché majeur.",
     "placement": null
    },
    {
-    "label": "Divers : politique intérieure France, disparition enfant, reportages mineurs, conseils perso",
+    "label": "Cybermenace Asie-Pacifique fin 2026 : attaque IA secteur paiements Chine",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal alerte cyber régionale fin d'année; suit tendance piratage IA vs institutions financières, impacte appétit risque fintech Asie.",
+    "placement": null
+   },
+   {
+    "label": "ALAN : 395 salariés cèdent 89 M€ titres, secondary liquidity",
+    "kind": "deal",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Opération minoritaire de secondary/exit partielle; deal tech France mineur sans nom acheteur ou impact stratégique identifié.",
+    "placement": null
+   },
+   {
+    "label": "Effondrement immeuble Leverkusen Allemagne : 1 mort, recherches en cours",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Fait divers/catastrophe locale, pas lié finance, économie ou géopolitique impactant marchés.",
+    "placement": null
+   },
+   {
+    "label": "Disparition adolescente Joy Meurthe-et-Moselle : reprises recherches",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 2,
-    "raison": "Faits divers (disparition), politique intérieure française (Riner, De Gaulle, RN), campagne US locale (Texas bascule), géopolitique secondaire (Serbie, Cuba surveillance), tribunes, reportages mode, c",
+    "raison": "Fait divers local français; reprise recherches est suite mineure sans impact domaine.",
+    "placement": null
+   },
+   {
+    "label": "France déclassement économique : enquête modèle qui vacille",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Analyse macro France 2026 : désindustrialisation, éducation, dette record, instabilité gouvernementale; contextuel mais pas signal nouveau majeur (suit article 26/12 Slovénie).",
+    "placement": null
+   },
+   {
+    "label": "Autoroute A69 Toulouse-Castres : tarif 20€ aller-retour dissuade automobilistes",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Fait divers infrastructure locale France, impact économique régional mineur; sans pertinence secteur finance/M&A/marchés.",
+    "placement": null
+   },
+   {
+    "label": "BHV fermé après 170 ans : fermeture définitive 27 décembre confirmée",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Sujet traité 25/12 (liquidation BHV); fermeture confirmée hier, pas événement nouveau aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "Israël citoyens arabes : racisme et agressions depuis investiture nouveau gouvernement",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Politique intérieure Israël/géopolitique, sans impact direct marchés ou transactions; tensions connues, pas signal économique.",
+    "placement": null
+   },
+   {
+    "label": "Hezbollah chef militaire tué frappe israélienne : impact crise politique libanaise",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Sujet 26/12 (frappe Charaf), contexte politique Liban complexe mais sans signal marché ou deal nouveau.",
+    "placement": null
+   },
+   {
+    "label": "Iran nucléaire : activités 'plus fortes qu'avant', refuse inspecteurs",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Géopolitique nucléaire Iran; sans impact immédiat marchés pétroliers ou sanctions nouvelles annoncées.",
+    "placement": null
+   },
+   {
+    "label": "Gauche française dénonce attaque Cuba : appel condamnation Paris/UE",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Réaction politique française mineure, pas décision institutionnelle; suite conversation Cuba sans impact.",
+    "placement": null
+   },
+   {
+    "label": "Elizabeth Holmes Theranos : changement équipe juridique",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Détail procédure judiciaire passée, Theranos sans pertinence finance/marché actuelle.",
+    "placement": null
+   },
+   {
+    "label": "Droits retour cadeaux Noël : guide consommateur UK",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Conseil intemporel consommateurs; sans pertinence finance/investissement.",
+    "placement": null
+   },
+   {
+    "label": "Doomscrolling apps : alternatives applis bien-être productivité",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Contenu lifestyle/bien-être, sans pertinence finance/marché.",
+    "placement": null
+   },
+   {
+    "label": "Startup Battlefield TechCrunch 2026 : top finalists biotech/pharma/santé",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Liste sélections événement passé, contexte historique; pas news marché ou deal majeur.",
+    "placement": null
+   },
+   {
+    "label": "Startup Battlefield TechCrunch 2026 : top finalists consumer/edtech",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Liste sélections événement passé, contexte historique; pas news marché ou deal majeur.",
+    "placement": null
+   },
+   {
+    "label": "Millionnaires monde investissement 2027 : sélectifs IA, divisions private credit",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal allocation capital UHNW 2027 : pullback IA selectivity, private credit divergence; utile contexte appétit risque mais pas fait officiel/transaction.",
+    "placement": null
+   },
+   {
+    "label": "Corée du Sud 2026 : boom IA, puces, impact marché travail et culture",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Année 2026 Corée du Sud : Kospi boom, réorientation étudiants vers chips, IA services publics; contexte marché Asie mais analyse rétrospective.",
+    "placement": null
+   },
+   {
+    "label": "Asie 2026 bilan année : gagnants/perdants économie région",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Bilan année Asie, contexte K-pop mélangé; analyse rétrospective sans signal nouveau pour 2027.",
+    "placement": null
+   },
+   {
+    "label": "Bourse semaine : Fed minutes décembre événement principal suivi",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Rappel publication clé Fed minutes cette semaine; priorité calendrier marché janvier 2027.",
+    "placement": null
+   },
+   {
+    "label": "Divers",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Contenu éditorial répétitif, émissions BFM classiques, opinions/tribune sans pertinence marché.",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2026-12-27",
- "_date": "2026-12-27",
- "generatedAt": "2026-12-27T09:39:38.524Z",
- "sourceCount": 35,
- "costUSD": 0.0244
+ "date": "2026-12-28",
+ "_date": "2026-12-28",
+ "generatedAt": "2026-12-28T10:38:20.175Z",
+ "sourceCount": 49,
+ "costUSD": 0.0387
 }
