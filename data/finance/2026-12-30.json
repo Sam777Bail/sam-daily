@@ -1,0 +1,372 @@
+{
+ "titre": "Cyberattaques massives en France : cadastre, Assemblée nationale et élections visées",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": "Oracle envisage l'acquisition de puces Broadcom pour un montant de 15,7 milliards de dollars, qu'elle louerait ensuite à OpenAI. Cette transaction viserait à réduire la dépendance d'OpenAI aux processeurs Nvidia pour les opérations d'inférence.",
+ "savais": null,
+ "articles": [
+  {
+   "section": "politique",
+   "emoji": "🔓",
+   "titre": "L'Assemblée nationale et les élections piratées par le même attaquant que le cadastre",
+   "teaser": "Les sites gouvernementaux français subissent une vague d'attaques coordonnées du même groupe de hackers en l'espace d'une semaine.",
+   "contenu": "Les sites de l'Assemblée nationale et des élections législatives sont inaccessibles mercredi matin, victimes d'une cyberattaque. Selon FrenchBreaches, spécialiste des fuites de données, il s'agirait du même pirate responsable du vol de données au cadastre français dans la nuit du 23 au 24 décembre. Ce pirate a revendiqué le vol de 81 millions d'enregistrements du cadastre, dont 35 millions d'identifiants de personnes physiques. Ces attaques successives contre les infrastructures publiques françaises montrent une escalade préoccupante des menaces cybernétiques visant l'État.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+   "publishedAt": "2026-12-30T07:30:02.000Z",
+   "sujet": "Sites Assemblée nationale et élections piratés, même attaquant cadastre",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🔐",
+      "titre": "Contexte",
+      "texte": "La France fait face à des cyberattaques répétées contre ses infrastructures publiques. Le cadastre français a déjà été victime d'un vol massif de données juste avant Noël."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Ce qui s'est passé",
+      "texte": "Les sites de l'Assemblée nationale et des élections législatives sont inaccessibles mercredi matin. Le même pirate responsable du vol cadastral (81 millions d'enregistrements dont 35 millions d'identifiants) aurait mené ces deux attaques."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Impact",
+      "texte": "L'accès aux informations électorales est bloqué pour les citoyens. Ces attaques montrent une escalade préoccupante des menaces contre les services publics français."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Le rétablissement des sites piratés et l'identification précise de l'attaquant. Les mesures de sécurité renforcées que l'État français annoncera en réaction."
+     }
+    ]
+   }
+  },
+  {
+   "section": "tech",
+   "emoji": "🤖",
+   "titre": "Google : le code source de Gemini dérobé lors d'une cyberattaque de Noël",
+   "teaser": "Un attaquant a volé le code d'IA de pointe de Google en exploitant les identifiants d'un employé, dans un environnement de test.",
+   "contenu": "Google confirme que le code source de ses modèles d'IA Gemini a été volé lors d'une cyberattaque la semaine dernière. L'attaquant a utilisé les identifiants d'un employé pour accéder à un environnement de test et dérober le code de deux modèles populaires de l'entreprise. Cette brèche s'inscrit dans une vague croissante d'attaques liées à la montée en puissance des nouveaux systèmes d'IA avancés. Le vol de code propriétaire constitue un risque majeur pour la compétitivité technologique et la sécurité des systèmes d'IA.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-30T03:43:45.000Z",
+   "sujet": "Google code IA Gemini volé dans cyberattaque de Noël",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "Les systèmes d'IA avancés comme Gemini de Google sont devenus des cibles attrayantes pour les cybercriminels. Le vol de code source représente un enjeu stratégique majeur pour la compétitivité technologique."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Ce qui s'est passé",
+      "texte": "Un attaquant a utilisé les identifiants d'un employé Google pour accéder à un environnement de test et voler le code source de deux modèles populaires de Gemini la semaine dernière."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Impact",
+      "texte": "Le vol de propriété intellectuelle critique menace la compétitivité de Google dans l'IA. Cela expose aussi des risques de sécurité potentiels liés à ces systèmes d'IA avancés."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les actions légales que Google entreprendra contre les auteurs de l'attaque. L'apparition du code volé sur le marché noir ou son utilisation par des concurrents."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "🛡️",
+   "titre": "La Turquie transfère ses S-400 russes, réintègre le programme F-35 américain",
+   "teaser": "Sept ans après son exclusion, la Turquie se rapproche des avions de combat américains en se séparant de sa défense aérienne russe.",
+   "contenu": "La Turquie annonce le transfert de ses systèmes de défense aérienne S-400 d'origine russe hors de son territoire. Cette démarche était une condition préalable imposée par les États-Unis pour permettre à la Turquie de réintégrer le programme de chasseurs F-35, dont elle avait été exclue il y a sept ans. Cette manœuvre géopolitique marque un réalignement stratégique de la Turquie vers l'Alliance atlantique et éloigne le pays des technologies de défense russes.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/c-etait-une-condition-pour-acheter-des-avions-f-35-americains-la-turquie-annonce-que-ses-s-400-russes-ont-quitte-son-territoire_AD-202612300218.html",
+   "publishedAt": "2026-12-30T09:12:47.000Z",
+   "sujet": "Turquie transfère S-400 russes, réintègre programme F-35 américain",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "La Turquie cherchait depuis longtemps à réintégrer le programme F-35 américain après son exclusion il y a sept ans. Cette exclusion était liée à l'acquisition de systèmes de défense S-400 russes."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Ce qui s'est passé",
+      "texte": "La Turquie annonce le transfert de ses systèmes S-400 russes hors de son territoire pour satisfaire une condition posée par les États-Unis. Cette démarche permet à Ankara de réintégrer le programme de chasseurs F-35."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Impact",
+      "texte": "La Turquie se réaligne stratégiquement vers l'OTAN et l'Occident. Elle s'éloigne des technologies de défense russes, marquant un tournant géopolitique dans sa politique étrangère."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Le calendrier et les détails du transfert des S-400. Les réactions de la Russie face à ce réalignement turc."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "🌍",
+   "titre": "L'UE ferme ses marchés aux produits issus de terres déforestées, à partir d'aujourd'hui",
+   "teaser": "Le règlement européen contre la déforestation importée entre partiellement en vigueur, interdisant huile de palme, cacao, café et bois non conformes.",
+   "contenu": "Le règlement européen contre la « déforestation importée » entre partiellement en vigueur ce mercredi 30 décembre, après deux ans de reports et d'allègements négociés sous la pression politique. Les entreprises doivent dorénavant prouver par image satellite que leurs produits (huile de palme, cacao, café, soja, bois) ne proviennent pas de terres déboisées après 2020. Cette mesure phare du pacte vert européen vise à renforcer la responsabilité environnementale mais a suscité des résistances de la droite européenne et des pays producteurs. L'entrée en vigueur partielle du texte marque un pas symbolique malgré les compromis apportés.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/les-entreprises-devront-prouver-par-image-satellite-qu-elles-ne-deforestent-pas-bruxelles-interdit-desormais-les-produits-issus-de-terres-deboisees-apres-2020_AD-202612300199.html",
+   "publishedAt": "2026-12-30T08:25:25.000Z",
+   "sujet": "Règlement UE déforestation entre partiellement en vigueur aujourd'hui",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌱",
+      "titre": "Contexte",
+      "texte": "Le pacte vert européen vise à réduire la déforestation causée par les importations. Le règlement a subi plusieurs reports et allègements suite aux pressions politiques."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Ce qui s'est passé",
+      "texte": "Le règlement européen contre la « déforestation importée » entre partiellement en vigueur ce mercredi. Les entreprises doivent prouver par satellite que leurs produits (huile de palme, cacao, café, soja, bois) ne proviennent pas de terres déboisées après 2020."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Impact",
+      "texte": "Les chaînes d'approvisionnement mondiales devront se conformer à des contrôles environnementaux plus stricts. Les producteurs dans les pays vulnérables pourraient être affectés par ces exigences."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "La capacité des entreprises à implémenter la traçabilité par satellite. Les éventuels appels légaux de pays producteurs ou d'acteurs économiques contestant cette mesure."
+     }
+    ]
+   }
+  },
+  {
+   "section": "monde",
+   "emoji": "📰",
+   "titre": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "teaser": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environm",
+   "contenu": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "publishedAt": "2026-12-29T21:08:46.000Z",
+   "sujet": "Cyberattaques IA : Google code IA volé, inquiétudes sur sécurité infrastructure US",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🤖",
+      "titre": "Contexte",
+      "texte": "Les systèmes d'IA avancés comme Gemini sont des actifs technologiques critiques pour les grandes entreprises tech. Les vols de code source constituent une menace croissante."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Ce qui s'est passé",
+      "texte": "Un attaquant a utilisé les identifiants d'un employé pour accéder à un environnement de test et voler le code de deux modèles d'IA populaires de Google la semaine dernière."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Impact",
+      "texte": "Le vol de code propriétaire constitue un risque majeur pour la compétitivité technologique de Google. Cela expose aussi les systèmes d'IA à des vulnérabilités potentielles."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les mesures de sécurité que Google annoncera suite à cette brèche. L'utilisation potentielle du code volé par des tiers."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Le prix repère du gaz augmente de 3,9% au 1er janvier 2027, entraînant une hausse moyenne de 12€ sur les factures des foyers à offre indexée.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/video-le-prix-repere-du-gaz-va-augmenter-de-3-9-en-janvier_VN-202612300224.html"
+  },
+  {
+   "texte": "XPeng compte transformer sa division robots humanoides en activité plus rentable que son secteur automobile dans trois à quatre ans.",
+   "source": "TechCrunch",
+   "lien": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
+   "texte": "Poundstretcher, retailer britannique, est au bord de l'administration avec dix jours de délai pour trouver un repreneur.",
+   "source": "BBC Business",
+   "lien": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "texte": "Les prévisionnistes tablent sur une fourchette très large pour le bitcoin en 2027 (25 000 à 150 000 dollars), reflétant une volatilité persistante liée aux craintes de sécurité.",
+   "source": "CNBC",
+   "lien": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Google code IA Gemini volé dans cyberattaque de Noël",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Vol de code source de modèles IA majeurs (Gemini) affectant directement la compétitivité tech et l'innovation, fait officiel confirmé par Google en dépôt légal.",
+    "placement": "principal"
+   },
+   {
+    "label": "Sites Assemblée nationale et élections piratés, même attaquant cadastre",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Infrastructure critique française compromise, 35 millions de propriétaires potentiellement affectés, même attaquant que piratage cadastre, implications pour sécurité de l'État et risque systémique.",
+    "placement": "principal"
+   },
+   {
+    "label": "Rendements Trésor US montent avant minutes Fed, marché attend janvier",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite du dossier 'rendements montent' d'hier; pas de fait nouveau majeur, juste mouvement technique en attente des minutes (sujet déjà traité 2026-12-29).",
+    "placement": null
+   },
+   {
+    "label": "Oracle envisage 15,7 Md$ de puces Broadcom pour OpenAI",
+    "kind": "deal",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Méga-transaction potentielle (~15,7 Md$) restructurant supply chain IA, réduction dépendance OpenAI à Nvidia, impact majeur sur marché semiconducteurs et équilibre des puissances tech.",
+    "placement": "deal"
+   },
+   {
+    "label": "Turquie transfère S-400 russes, réintègre programme F-35 américain",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Basculement géopolitique majeur: Turquie sacrifie alliance russe pour rapprochement OTAN-USA, impact sur défense européenne, chaînes d'approvisionnement militaire et tensions Russie-Occident.",
+    "placement": "principal"
+   },
+   {
+    "label": "Règlement UE déforestation entre partiellement en vigueur aujourd'hui",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Regulation majeure affectant commerce international (produits déforestés post-2020 interdits), impact direct sur chaînes d'approvisionnement agro-industries, importateurs UE et prix à la consommation.",
+    "placement": "principal"
+   },
+   {
+    "label": "Prix repère gaz augmente 3,9% au 1er janvier 2027",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Impact budgétaire pour millions de ménages français et entreprises, suite à tensions géopolitiques (sujet 2026-12-26 'facture énergétique mondiale'), mais mouvement attendu et marginal (+12€ moyen).",
+    "placement": "bref"
+   },
+   {
+    "label": "Trump affirme patience envers 'dictature cubaine' illimitée",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Suite des frappes Cuba du 2026-12-28, déclaration politique sans nouveau fait économique ou militaire majeur, contexte géopolitique tendu mais pas impact immédiat sur marchés.",
+    "placement": null
+   },
+   {
+    "label": "XPeng espère robots humanoides plus profitables que voitures en 3-4 ans",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Pivot stratégique majeur d'une grande auto-tech chinoise vers robotique IA, impact sur marché auto et investments tech; annonce stratégique mais pas transaction ou résultat confirmé.",
+    "placement": "bref"
+   },
+   {
+    "label": "Cyberattaques IA : Google code IA volé, inquiétudes sur sécurité infrastructure US",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Confluence de vol IP tech majeure et rapport militaire secret pointant failles défense IA américaine; risque systémique pour supériorité tech USA vs Chine.",
+    "placement": "principal"
+   },
+   {
+    "label": "Poundstretcher, retailer britannique, au bord de l'administration",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Restructuration retailer, contexte difficile retail UK post-inflation; impact limité géographiquement et sectoriellement (PME britannique).",
+    "placement": "bref"
+   },
+   {
+    "label": "Prévisions Bitcoin 2027 : fourchette 25k-150k$, volatilité attendue",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Prévisions opinionstes sur crypto-actif, loin d'ATH 2026 en raison sécurité et macro; utile pour portefeuille diversifié mais non-essentiel pour core finance.",
+    "placement": "bref"
+   },
+   {
+    "label": "Claude Desktop Meta collecte données utilisateurs sans divulgation, réaction privacy",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Test undisclosed par Anthropic pèse sur narrative 'sécurité AI', risque réputationnel pour alignment pitch; secondaire vs vols IP majeurs.",
+    "placement": null
+   },
+   {
+    "label": "AI coûtera moins cher à utiliser en 2027, pricier à construire",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Prévisions tendances IA 2027: consolidation infra, pression pricing frontier labs; utile pour stratégie M&A et VC mais opinion d'experts, pas fait.",
+    "placement": null
+   },
+   {
+    "label": "Effondrement immeuble Leverkusen Allemagne, 8 morts, enquête suspect explosifs",
+    "kind": "conversation",
+    "tier": "C",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Fait divers localité Allemagne, pas impact économique ou marché; tragédie humaine mais hors domaine finance.",
+    "placement": null
+   },
+   {
+    "label": "Obligation marques mode recycler 330k tonnes textiles/an à partir 2029",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Cahier charges textile UE 2027, impact coûts production secteur mode; secondaire, contesté par secteur, entrée progressive.",
+    "placement": null
+   },
+   {
+    "label": "Divers: opinions/analyses/contenu intemporel",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Tribunes, analyses, prévisions intemporelles, faits divers, contenu éditorial (politique interne France, people, RSE, startups mineures, prédictions génériques sans chiffres, emissions recap).",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2026-12-30",
+ "_date": "2026-12-30",
+ "generatedAt": "2026-12-30T10:07:35.192Z",
+ "sourceCount": 49,
+ "costUSD": 0.0375
+}
