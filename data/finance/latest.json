@@ -1,5 +1,5 @@
 {
- "titre": "Trump relève les tarifs autos canadiennes à 35% et interdit les voitures chinoises",
+ "titre": "Iran bombardé, Evergrande s'effondre, tempête Éric paralyse la France",
  "bourse": null,
  "ephemeride": null,
  "stat": null,
@@ -7,176 +7,106 @@
  "savais": null,
  "articles": [
   {
-   "section": "economie",
-   "emoji": "🚗",
-   "titre": "Trump impose 35% de droits de douane sur les automobiles canadiennes",
-   "teaser": "Donald Trump relève les tarifs sur les voitures canadiennes de 25% à 35%, justifiant cette mesure par des enjeux de sécurité nationale.",
-   "contenu": "Le président américain a signé un décret jeudi portant les droits de douane sur les automobiles, camions et pièces détachées en provenance du Canada de 25% à 35%. La Maison-Blanche justifie cette action par des pratiques canadiennes qui mineraient la sécurité nationale américaine. Ottawa dénonce des mesures « totalement injustifiées » et menace de riposter. Les experts avertissent que ces tarifs pourraient perturber le secteur automobile nord-américain, le deuxième au monde après la Chine. Cette escalade ravive les tensions commerciales entre Washington et son voisin canadien.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html",
-   "publishedAt": "2027-01-01T07:40:32.000Z",
-   "sujet": "Trump relève tarifs douaniers autos canadiennes à 35%",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🚗",
-      "titre": "Contexte",
-      "texte": "Les États-Unis et le Canada entretiennent des relations commerciales étroites dans le secteur automobile. Les droits de douane sont un outil politique utilisé pour négocier ou protéger l'industrie nationale."
-     },
-     {
-      "emoji": "📋",
-      "titre": "Ce qui s'est passé",
-      "texte": "Trump a signé un décret jeudi augmentant les droits de douane sur les automobiles, camions et pièces détachées canadiens de 25% à 35%. La Maison-Blanche justifie cela par des pratiques canadiennes menaçant la sécurité nationale américaine. Ottawa réplique en dénonçant ces mesures comme « totalement injustifiées » et promet de riposter."
-     },
-     {
-      "emoji": "⚠️",
-      "titre": "Impact",
-      "texte": "Le secteur automobile nord-américain, deuxième au monde après la Chine, pourrait être gravement perturbé. Ces tarifs renchériront les voitures importées du Canada et affecteront l'ensemble de la chaîne d'approvisionnement régionale."
-     },
-     {
-      "emoji": "👁️",
-      "titre": "À surveiller",
-      "texte": "Les mesures de riposte annoncées par Ottawa et leur ampleur. L'évolution de ces tensions entre Washington et ses partenaires commerciaux dans les semaines à venir."
-     }
-    ]
-   }
-  },
-  {
-   "section": "economie",
-   "emoji": "🚙",
-   "titre": "Trump interdit les ventes de voitures chinoises aux États-Unis jusqu'en 2042",
-   "teaser": "La nouvelle administration américaine ferme complètement le marché américain aux véhicules chinois pour quinze ans minimum.",
-   "contenu": "Donald Trump a signé une loi interdisant la vente de voitures chinoises sur le marché américain jusqu'en 2042 au moins. La Chine a immédiatement promis des mesures de riposte contre Washington et accusé les États-Unis d'enfreindre les règles de l'Organisation mondiale du commerce. Cette interdiction s'ajoute aux tarifs renforcés contre le Canada et fait partie d'une stratégie protectionniste plus large dans le secteur automobile.",
-   "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/industries/donald-trump-interdit-la-vente-des-voitures-chinoises-aux-etats-unis-pendant-au-moins-15-ans-pekin-promet-une-riposte-contre-washington-et-l-accuse-d-enfreindre-les-regles-de-l-omc_AD-202701010100.html",
-   "publishedAt": "2027-01-01T06:39:16.000Z",
-   "sujet": "Trump interdit vente voitures chinoises aux États-Unis jusqu'en 2042",
+   "section": "monde",
+   "emoji": "🎯",
+   "titre": "Frappes massives US-Israël en Iran, le Guide suprême visé",
+   "teaser": "Les États-Unis et Israël lancent une campagne de bombardements « rarement vue », tandis que Téhéran riposte sur toute la région.",
+   "contenu": "Les États-Unis et Israël ont lancé dans la nuit une série massive de frappes contre l'Iran, décrite par Donald Trump comme « rarement vue dans l'ère militaire moderne ». Israël confirme avoir spécifiquement visé Mojtaba Khamenei, le fils du Guide suprême, et cherche à établir s'il est mort. En riposte, l'Iran a revendiqué des tirs de missiles et de drones dirigés contre Israël, le Koweït, les Émirats, le Qatar et l'Arabie saoudite. Trump a averti Téhéran que les États-Unis détruiraient son infrastructure si le régime cible les actifs énergétiques régionaux. Cette escalade intervient près d'un an après le début de la guerre au Moyen-Orient.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+   "publishedAt": "2027-01-02T09:20:04.000Z",
+   "sujet": "Frappes US-Israël massives en Iran, ciblage du Guide suprême",
    "comprendre": {
     "sections": [
      {
       "emoji": "🌍",
       "titre": "Contexte",
-      "texte": "La Chine s'est imposée comme leader mondial de l'automobile électrique. Les tensions commerciales entre Pékin et Washington s'intensifient depuis plusieurs années."
+      "texte": "Les tensions entre les États-Unis, Israël et l'Iran sont vives depuis le début de la guerre au Moyen-Orient il y a près d'un an. Les deux camps échangent régulièrement des tirs et des représailles militaires."
      },
      {
-      "emoji": "📋",
+      "emoji": "💥",
       "titre": "Ce qui s'est passé",
-      "texte": "Donald Trump a signé une loi interdisant les ventes de voitures chinoises sur le marché américain jusqu'en 2042 minimum. La Chine a immédiatement promis des mesures de riposte et accusé les États-Unis de violer les règles de l'OMC."
+      "texte": "Les États-Unis et Israël ont lancé des frappes massives contre l'Iran la nuit dernière. Israël a spécifiquement visé Mojtaba Khamenei, fils du Guide suprême, et cherche à confirmer sa mort. L'Iran a riposter en tirant des missiles et drones vers Israël et plusieurs pays du Golfe."
      },
      {
       "emoji": "⚠️",
       "titre": "Impact",
-      "texte": "Cette interdiction protège le marché automobile américain des véhicules chinois moins chers. Elle s'inscrit dans une stratégie protectionniste plus large qui affectera les relations commerciales internationales."
+      "texte": "L'escalade militaire s'intensifie dangereusement au Moyen-Orient. Trump a menacé de détruire l'infrastructure iranienne si l'Iran cible les actifs énergétiques régionaux, augmentant les risques d'une guerre plus large."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Les mesures de représailles chinoises contre les États-Unis et les produits américains. L'impact sur les prix des voitures et de l'électronique aux États-Unis."
+      "texte": "Les annonces sur la mort potentielle de Mojtaba Khamenei et la réaction du régime iranien. Les nouvelles contre-attaques et les déclarations de Trump concernant les installations énergétiques régionales."
      }
     ]
    }
   },
   {
-   "section": "economie",
-   "emoji": "⚡",
-   "titre": "L'UE interdit les importations de GNL russe à partir d'aujourd'hui",
-   "teaser": "À compter du 1er janvier 2027, l'Union européenne ferme ses ports au gaz naturel liquéfié russe, qui représentait 15% de ses approvisionnements.",
-   "contenu": "L'Union européenne a mis en place une interdiction officielle des importations de GNL russe à partir de ce 1er janvier. Le gaz naturel liquéfié russe représentait encore 15% des importations totales de l'UE en 2026. Les approvisionnements par gazoduc pourront continuer jusqu'à la fin de l'année. Cette mesure renforce l'isolation énergétique de la Russie et diversifie les sources d'approvisionnement européennes.",
+   "section": "business",
+   "emoji": "📉",
+   "titre": "Evergrande : sa principale filiale Hengda déclarée en faillite",
+   "teaser": "La justice chinoise officialise l'effondrement de Hengda Real Estate, incapable de couvrir ses dettes.",
+   "contenu": "La principale filiale du géant immobilier chinois Evergrande, Hengda Real Estate Group, a été déclarée en faillite par la justice. Selon le communiqué officiel, les actifs de l'entreprise sont insuffisants pour couvrir l'ensemble de son passif. Cette décision marque une nouvelle étape majeure dans la chute du groupe, autrefois l'un des plus puissants promoteurs immobiliers du pays.",
    "source": "BFM Business",
-   "lien": "https://www.bfmtv.com/economie/entreprises/energie/l-europe-ferme-ses-ports-au-gnl-russe-a-partir-de-ce-1er-janvier-l-ue-interdit-officiellement-les-importations-de-gaz-naturel-liquifie-depuis-la-russie-mais-les-approvisionnements-par-gazoduc-pourront-continuer-jusqu-a-la-fin-de-l-annee_AD-202701010082.html",
-   "publishedAt": "2027-01-01T06:08:00.000Z",
-   "sujet": "UE interdit importations GNL russe à partir du 1er janvier",
+   "lien": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+   "publishedAt": "2027-01-01T16:37:15.000Z",
+   "sujet": "Evergrande : principale filiale Hengda déclarée en faillite par la justice",
    "comprendre": {
     "sections": [
      {
-      "emoji": "⚡",
+      "emoji": "🏢",
       "titre": "Contexte",
-      "texte": "L'UE dépend fortement des importations énergétiques et diversifie ses sources depuis la réduction des livraisons russes. Le GNL russe représentait une part significative de ses approvisionnements."
+      "texte": "Evergrande est un géant immobilier chinois qui a connu des difficultés financières majeures ces dernières années. C'était autrefois l'un des plus puissants promoteurs du pays."
      },
      {
       "emoji": "📋",
       "titre": "Ce qui s'est passé",
-      "texte": "L'Union européenne a mis en place une interdiction officielle des importations de GNL russe à partir du 1er janvier 2027. Le GNL russe représentait 15% des importations totales de l'UE en 2026. Les approvisionnements par gazoduc pourront continuer jusqu'à la fin de l'année."
+      "texte": "Hengda Real Estate Group, la principale filiale d'Evergrande, a été déclarée en faillite par la justice. Les juges ont conclu que les actifs de l'entreprise ne couvrent pas son passif."
      },
      {
-      "emoji": "⚠️",
+      "emoji": "📉",
       "titre": "Impact",
-      "texte": "Cette mesure renforce l'isolation énergétique de la Russie et accélère la diversification des sources d'approvisionnement européennes. Elle aura des conséquences sur les prix de l'énergie en Europe."
+      "texte": "Cette faillite marque une étape decisif dans l'effondrement du groupe Evergrande. Elle affecte des milliers d'investisseurs et acheteurs immobiliers en Chine."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "Le timing de l'arrêt des approvisionnements par gazoduc prévu fin 2027. La capacité de l'UE à trouver des sources alternatives de gaz naturel."
+      "texte": "Le sort des autres filiales d'Evergrande et les mesures de redressement ou restructuration que pourrait imposer l'État chinois. Les conséquences pour les créanciers et les acheteurs immobiliers."
      }
     ]
    }
   },
   {
    "section": "economie",
-   "emoji": "📈",
-   "titre": "Trump impose 15% de tarifs sur le cuivre, les prix bondissent",
-   "teaser": "Le cuivre connaît sa plus forte hausse depuis juillet 2025 après l'imposition d'un tarif américain de 15% sur les importations.",
-   "contenu": "Le président Trump a imposé à partir du 1er janvier un tarif de 15% sur les importations de cuivre raffiné. Ce droit douanier doit augmenter à 30% en 2028. Les futures sur le cuivre ont fortement augmenté suite à cette annonce, enregistrant leur plus forte progression depuis juillet 2025. Cette escalade des tarifs sur les matières premières impactera les chaînes d'approvisionnement mondiales et les secteurs consommateurs de cuivre.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "publishedAt": "2026-12-31T19:21:31.000Z",
-   "sujet": "Tarifs cuivre US à 15% dès janvier, 30% en 2028, prix bondissent",
+   "emoji": "⛈️",
+   "titre": "Tempête Éric : 350 000 foyers sans électricité, la France paralysée",
+   "teaser": "Au lendemain du nouvel an, la tempête Éric continue de ravager le territoire français avec coupures massives et transports perturbés.",
+   "contenu": "La tempête Éric a plongé 350 000 foyers français dans le noir samedi matin, avec la Bourgogne-Franche-Comté particulièrement sinistrée. Treize départements restent en vigilance orange face aux rafales persistantes. Au-delà des coupures d'électricité, la tempête a provoqué cinq blessés, fermé des routes et désorganisé les transports ferroviaires avec annulations et retards massifs. La France a ainsi commencé l'année 2027 chahutée par des conditions météorologiques extrêmes.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/energie/la-tempete-eric-paralyse-encore-une-partie-de-la-france-350-000-foyers-restent-prives-d-electricite-la-bourgogne-franche-comte-est-de-loin-la-plus-touchee_AD-202701020117.html",
+   "publishedAt": "2027-01-02T09:26:38.000Z",
+   "sujet": "Tempête Éric en France : 350 000 foyers sans électricité, transports paralysés",
    "comprendre": {
     "sections": [
      {
-      "emoji": "📈",
+      "emoji": "🌪️",
       "titre": "Contexte",
-      "texte": "Le cuivre est une matière première essentielle pour l'électronique, la construction et les industries vertes. Les tarifs douaniers sur les matières premières affectent les coûts dans de nombreux secteurs."
+      "texte": "Les tempêtes hivernales sont fréquentes en France. Elles peuvent causer des coupures d'électricité et perturber les transports."
      },
      {
-      "emoji": "📋",
+      "emoji": "⛈️",
       "titre": "Ce qui s'est passé",
-      "texte": "Trump a imposé un tarif de 15% sur les importations de cuivre raffiné à partir du 1er janvier, devant passer à 30% en 2028. Les futures sur le cuivre ont fortement augmenté, enregistrant leur meilleure performance depuis juillet 2025."
+      "texte": "La tempête Éric a plongé 350 000 foyers français dans le noir samedi matin, avec la Bourgogne-Franche-Comté particulièrement touchée. La tempête a provoqué cinq blessés, fermé des routes et causé des annulations et retards massifs des trains. Treize départements restent en vigilance orange."
      },
      {
-      "emoji": "⚠️",
+      "emoji": "🚨",
       "titre": "Impact",
-      "texte": "Les tarifs renchériront le cuivre pour les consommateurs et entreprises américains. Les chaînes d'approvisionnement mondiales et les secteurs utilisant du cuivre seront fragilisés."
+      "texte": "La France débute l'année 2027 paralysée par des conditions météorologiques extrêmes. Les infrastructures, transports et électricité sont fortement perturbés sur plusieurs régions."
      },
      {
-      "emoji": "👁️",
+      "emoji": "🔍",
       "titre": "À surveiller",
-      "texte": "L'augmentation à 30% prévue en 2028 et ses effets cumulés. Les réactions des pays exportateurs et les ajustements des industries consommatrices de cuivre."
-     }
-    ]
-   }
-  },
-  {
-   "section": "economie",
-   "emoji": "🌊",
-   "titre": "El Niño le plus fort depuis 1950 va faire monter les prix alimentaires",
-   "teaser": "Le phénomène climatique le plus intense en 77 ans devrait augmenter les coûts d'expédition et les prix alimentaires tout au long de 2027.",
-   "contenu": "Le plus fort El Niño enregistré depuis 1950 est attendu pour perturber significativement l'économie mondiale en 2027. Ce phénomène climatique devrait faire monter les coûts de transport maritime et les prix alimentaires. Les perturbations météorologiques compromettront la production agricole et compliqueront les itinéraires de fret. Cette pression inflationniste ajoutée aux tarifs douaniers intensifiera les défis économiques en début d'année.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "publishedAt": "2027-01-01T05:01:01.000Z",
-   "sujet": "El Niño le plus fort depuis 1950 va monter fret et prix alimentaires 2027",
-   "comprendre": {
-    "sections": [
-     {
-      "emoji": "🌦️",
-      "titre": "Contexte",
-      "texte": "El Niño est un phénomène climatique naturel qui réchauffe l'océan Pacifique et perturbe les conditions météorologiques mondiales. Ces changements affectent la production agricole et le transport maritime."
-     },
-     {
-      "emoji": "📋",
-      "titre": "Ce qui s'est passé",
-      "texte": "Le plus fort El Niño enregistré depuis 1950 est attendu pour 2027. Ce phénomène devrait augmenter les coûts de transport maritime et les prix alimentaires. Les perturbations météorologiques compromettront la production agricole et compliqueront les itinéraires de fret."
-     },
-     {
-      "emoji": "⚠️",
-      "titre": "Impact",
-      "texte": "Cette pression inflationniste s'ajoutera aux tarifs douaniers et intensifiera les défis économiques en début d'année. Les pays agricoles et les consommateurs seront particulièrement affectés par la hausse des prix alimentaires."
-     },
-     {
-      "emoji": "👁️",
-      "titre": "À surveiller",
-      "texte": "L'intensité réelle d'El Niño au cours de 2027 et ses impacts précis sur les récoltes. La combinaison de ce phénomène climatique avec les tarifs douaniers sur l'inflation mondiale."
+      "texte": "L'évolution de la tempête et la persistance des rafales de vent. La restauration progressive de l'électricité et la normalisation des transports ferroviaires."
      }
     ]
    }
@@ -184,216 +114,116 @@
  ],
  "enbref": [
   {
-   "texte": "La Chine s'entraîne à bloquer les forces américaines en cas de conflit à Taïwan, selon le Pentagone.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+   "texte": "Les exportations de la Corée du Sud ont atteint un record de 141 milliards de dollars en décembre, portées par ses champions technologiques de l'IA, la mettant en route pour devenir le quatrième exportateur mondial.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html"
   },
   {
-   "texte": "Trump envisage de nouvelles frappes majeures contre l'Iran, ce qui a provoqué la plus forte hausse des cours du pétrole en cinq ans.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-  },
-  {
-   "texte": "Au Royaume-Uni, les tarifs d'électricité augmentent de 26%, mais 20 millions de foyers recevront une aide de 100 livres.",
-   "source": "BBC Business",
-   "lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "texte": "Les Houthis ont déployé des mines navales dans le détroit de la Mer Rouge; la coalition menée par l'Arabie saoudite en a déjà retirées 26.",
-   "source": "CNBC",
-   "lien": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+   "texte": "Meta accepte de payer 150 millions de dollars au Texas pour solder le scandale Cambridge Analytica, s'ajoutant aux accords conclus avec 46 autres États.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/pour-solder-ses-accusations-dans-le-scandale-cambridge-analytica-meta-accepte-de-payer-150-millions-de-dollars-au-texas_AD-202701010335.html"
   }
  ],
  "editorial": {
   "mode": "deux-etapes",
   "stories": [
    {
-    "label": "Trump relève tarifs douaniers autos canadiennes à 35%",
-    "kind": "domaine",
+    "label": "Frappes US-Israël massives en Iran, ciblage du Guide suprême",
+    "kind": "conversation",
     "tier": "A",
     "nouveau": true,
     "coverage": 2,
-    "raison": "Escalade majeure des tensions commerciales Trump-Canada affectant le secteur automobile nord-américain (2e au monde), conséquences immédiates sur chaînes d'approvisionnement et prix",
+    "raison": "Escalade géopolitique majeure au Moyen-Orient avec implication directe des États-Unis, impact immédiat sur l'énergie, les flux aériens régionaux et les marchés pétroliers; fait officiel confirmé par T",
     "placement": "principal"
    },
    {
-    "label": "Trump interdit vente voitures chinoises aux États-Unis jusqu'en 2042",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Mesure protectionniste majeure affectant les géants auto mondiaux et redéfinissant accès marché US; Chine promet riposte, cristallise tensions commerciales globales",
-    "placement": "principal"
-   },
-   {
-    "label": "UE interdit importations GNL russe à partir du 1er janvier",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Décision officielle avec impact direct sur marchés énergétiques européens; russe représentait 15% GNL importé UE en 2026, inflation gaz attendue",
-    "placement": "principal"
-   },
-   {
-    "label": "Tarifs cuivre US à 15% dès janvier, 30% en 2028, prix bondissent",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Tarif Trump sur cuivre raffiné provoque rallye majeure commodités; escalade calendérisée affecte secteurs industriels et construction mondialement",
-    "placement": "principal"
-   },
-   {
-    "label": "El Niño le plus fort depuis 1950 va monter fret et prix alimentaires 2027",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Phénomène climatique majeur à portée macroéconomique directe: inflation alimentaire, disruption logistique, impact chaînes d'approvisionnement 2027",
-    "placement": "principal"
-   },
-   {
-    "label": "Prix gaz France augmente 3,9% au 1er janvier, changements budgétaires",
-    "kind": "domaine",
+    "label": "Utilisation de la GBU-43 'mère de toutes les bombes' contre l'Iran",
+    "kind": "conversation",
     "tier": "B",
-    "nouveau": false,
+    "nouveau": true,
     "coverage": 2,
-    "raison": "Application mesure annoncée (déjà traité 2026-12-30); impact consommateurs et ménages français mais sans nouvelle décision aujourd'hui",
+    "raison": "Détail tactique de l'escalade Iran; moins critique que l'escalade elle-même pour les marchés, mais amplification médiatique importante.",
     "placement": null
    },
    {
-    "label": "Tarifs électricité Royaume-Uni montent 26%, 20M foyers reçoivent £100",
-    "kind": "domaine",
+    "label": "Tempête Éric en France : 350 000 foyers sans électricité, transports paralysés",
+    "kind": "conversation",
     "tier": "B",
     "nouveau": true,
-    "coverage": 1,
-    "raison": "Hausse énergie majeure au Royaume-Uni affectant millions de ménages et économie; signal inflation persistante en Europe",
-    "placement": "bref"
+    "coverage": 3,
+    "raison": "Événement météorologique majeur avec impact économique sur l'énergie et les transports en France; sujet dominant médiatiquement mais sans conséquence macro ou marché significative.",
+    "placement": "principal"
    },
    {
-    "label": "Chine s'exerce à bloquer forces US dans conflit Taïwan, dit Pentagon",
+    "label": "Evergrande : principale filiale Hengda déclarée en faillite par la justice",
     "kind": "domaine",
     "tier": "A",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Signal géopolitique majeur affectant stabilité Asia-Pacifique, chaînes d'approvisionnement tech, marchés financiers; tensions escaladent",
-    "placement": "bref"
+    "raison": "Progression majeure de la crise immobilière chinoise avec faillite officielle d'une filiale clé; impact sur les obligations et la stabilité financière chinoise.",
+    "placement": "principal"
    },
    {
-    "label": "Houthis déploient mines navales détroit Rouge, 26 trouvées/retirées",
+    "label": "Corée du Sud : exportations record 141 Md$ en décembre, champion de l'IA",
     "kind": "domaine",
     "tier": "B",
     "nouveau": true,
     "coverage": 1,
-    "raison": "Escalade conflit maritime affectant routes pétrolières critiques; risque hausse coûts transport énergie mais situation encore contrôlée par coalition",
+    "raison": "Signal positif sur la technologie et l'IA ; pertinent pour l'économie mondiale mais chiffre mensuel, moins critique que les décisions macro.",
     "placement": "bref"
    },
    {
-    "label": "Trump considère nouvelles frappes majeures contre l'Iran",
-    "kind": "domaine",
-    "tier": "A",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Perspective escalade grave Moyen-Orient; prix pétrole Brent/WTI déjà montés après annonce, risque volatilité énergétique majeure 2027",
-    "placement": "bref"
-   },
-   {
-    "label": "Fin accord Iran-Israël juin 2026, impasse diplomatie sanctions/blocus",
+    "label": "Prévisions : Chine deviendra 1ère puissance économique en 2048, Allemagne dépassée",
     "kind": "domaine",
     "tier": "B",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Contexte géopolitique complexe mais pas de décision/fait nouveau marquant aujourd'hui; anticipation experts sur impasse 2027",
+    "raison": "Prévision long terme d'un cabinet de conseil; utile pour la réflexion stratégique mais analyse prospective, pas fait nouveau.",
     "placement": null
    },
    {
-    "label": "Tempête Eric: 68 départements vigilance orange, rafales 130-140 km/h",
-    "kind": "conversation",
+    "label": "New York RAISE Act : régulation stricte IA (OpenAI, Google, Meta, Anthropic) entrée en vigueur",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Fait officiel (loi 2025 entrée en vigueur 1er janvier); important pour le secteur tech mais non-développement marquant aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "Meta : accord 150 M$ avec le Texas sur scandal Cambridge Analytica",
+    "kind": "domaine",
     "tier": "B",
     "nouveau": true,
-    "coverage": 2,
-    "raison": "Événement météo majeur affectant France entière ce 1er janvier; transports perturbés mais pas impact économique direct durable",
-    "placement": null
+    "coverage": 1,
+    "raison": "Règlement de dossier passé (Meta a déjà trouvé accords avec 46 États); montant modéré à l'échelle de Meta, fermeture d'un litige.",
+    "placement": "bref"
    },
    {
-    "label": "Macron prononce derniers vœux, défend bilan 10 ans, admet échecs",
-    "kind": "conversation",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 2,
-    "raison": "Événement politique symbolique fin mandat; défend création emplois, nucléaire, Mistral AI mais reconnaît échec réforme retraites",
-    "placement": null
-   },
-   {
-    "label": "Raul Castro affirme Cuba peut surmonter obstacles après attaque US",
-    "kind": "conversation",
+    "label": "Cours cryptomonnaies plongé en 2026 : chiffrement, déréglementation, IA, piratages",
+    "kind": "domaine",
     "tier": "C",
     "nouveau": false,
-    "coverage": 2,
-    "raison": "Suivi attaque 28 décembre (déjà traité); déclaration symbolique sans fait économique ou géopolitique nouveau marquant",
-    "placement": null
-   },
-   {
-    "label": "Un an après incendie Crans-Montana (41 morts), recueillement Nouvel An",
-    "kind": "conversation",
-    "tier": "C",
-    "nouveau": false,
-    "coverage": 2,
-    "raison": "Commémoration fait divers sans impact domaine lecteur ou nouveau événement aujourd'hui",
-    "placement": null
-   },
-   {
-    "label": "BYD modèle intégration interne-bas coût butte règles UE automobiles",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
     "coverage": 1,
-    "raison": "Stratégie géante chinoise face régulation européenne; usine hongroise retardée révèle tensions tech-commerce sino-européennes mais pas décision officielle",
+    "raison": "Analyse rétrospective 2026 sur les raisons de la baisse crypto; opinion et commentaire, pas fait nouveau.",
     "placement": null
    },
    {
-    "label": "FAA stake AI startup Air Space Intelligence, améliore trafic aérien",
-    "kind": "domaine",
-    "tier": "C",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Accord minoritaire FAA investissement minoritaire IA; intérêt stratégique mais montants/impact secondaires, détail secteur niché",
-    "placement": null
-   },
-   {
-    "label": "Starcloud autorisée lancer 88.000 satellites centres données IA orbite",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Innovation majeure infrastructure IA/space-tech; régulateur US approuve après SpaceX, signale mouvement capital vers orbite mais commercialisation lointaine",
-    "placement": null
-   },
-   {
-    "label": "Vague 190 nouveaux unicorns 2026, boom IA accélère valorisations startups",
-    "kind": "domaine",
-    "tier": "B",
-    "nouveau": true,
-    "coverage": 1,
-    "raison": "Signal marché capital-risque dynamique; multiplexing investisseurs sur IA crée bulles potentielles, pertinent pour PE/VC mais synthèse rétrospective",
-    "placement": null
-   },
-   {
-    "label": "Divers: politique Macron (Thierry Breton), IA math strange, Elizabeth Holmes, Union européenne euroscepticisme, Medicaid",
+    "label": "Divers (politique, tribunes, faits locaux mineurs)",
     "kind": "ignorer",
     "tier": "C",
     "nouveau": false,
     "coverage": 1,
-    "raison": "Articles secondaires: tribunes politiques, faits divers (Oise), opinions climat, listes/analyses rétrospectives, politique US interne, conseils budgétaires intemporels, people (Holmes), débats UE déce",
+    "raison": "Articles non pertinents : tribunes d'opinion (Roubini, Nouriel), politique intérieure française (sondages élection), faits locaux (RER, Solvay), conseils techniques (social media), reprise ancienne (U",
     "placement": null
    }
   ],
   "warnings": []
  },
  "profile": "finance",
- "date": "2027-01-01",
- "_date": "2027-01-01",
- "generatedAt": "2027-01-01T10:29:31.115Z",
- "sourceCount": 47,
- "costUSD": 0.0392
+ "date": "2027-01-02",
+ "_date": "2027-01-02",
+ "generatedAt": "2027-01-02T09:45:52.328Z",
+ "sourceCount": 30,
+ "costUSD": 0.0255
 }

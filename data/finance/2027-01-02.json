@@ -1,0 +1,229 @@
+{
+ "titre": "Iran bombardé, Evergrande s'effondre, tempête Éric paralyse la France",
+ "bourse": null,
+ "ephemeride": null,
+ "stat": null,
+ "ma": null,
+ "savais": null,
+ "articles": [
+  {
+   "section": "monde",
+   "emoji": "🎯",
+   "titre": "Frappes massives US-Israël en Iran, le Guide suprême visé",
+   "teaser": "Les États-Unis et Israël lancent une campagne de bombardements « rarement vue », tandis que Téhéran riposte sur toute la région.",
+   "contenu": "Les États-Unis et Israël ont lancé dans la nuit une série massive de frappes contre l'Iran, décrite par Donald Trump comme « rarement vue dans l'ère militaire moderne ». Israël confirme avoir spécifiquement visé Mojtaba Khamenei, le fils du Guide suprême, et cherche à établir s'il est mort. En riposte, l'Iran a revendiqué des tirs de missiles et de drones dirigés contre Israël, le Koweït, les Émirats, le Qatar et l'Arabie saoudite. Trump a averti Téhéran que les États-Unis détruiraient son infrastructure si le régime cible les actifs énergétiques régionaux. Cette escalade intervient près d'un an après le début de la guerre au Moyen-Orient.",
+   "source": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+   "publishedAt": "2027-01-02T09:20:04.000Z",
+   "sujet": "Frappes US-Israël massives en Iran, ciblage du Guide suprême",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌍",
+      "titre": "Contexte",
+      "texte": "Les tensions entre les États-Unis, Israël et l'Iran sont vives depuis le début de la guerre au Moyen-Orient il y a près d'un an. Les deux camps échangent régulièrement des tirs et des représailles militaires."
+     },
+     {
+      "emoji": "💥",
+      "titre": "Ce qui s'est passé",
+      "texte": "Les États-Unis et Israël ont lancé des frappes massives contre l'Iran la nuit dernière. Israël a spécifiquement visé Mojtaba Khamenei, fils du Guide suprême, et cherche à confirmer sa mort. L'Iran a riposter en tirant des missiles et drones vers Israël et plusieurs pays du Golfe."
+     },
+     {
+      "emoji": "⚠️",
+      "titre": "Impact",
+      "texte": "L'escalade militaire s'intensifie dangereusement au Moyen-Orient. Trump a menacé de détruire l'infrastructure iranienne si l'Iran cible les actifs énergétiques régionaux, augmentant les risques d'une guerre plus large."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Les annonces sur la mort potentielle de Mojtaba Khamenei et la réaction du régime iranien. Les nouvelles contre-attaques et les déclarations de Trump concernant les installations énergétiques régionales."
+     }
+    ]
+   }
+  },
+  {
+   "section": "business",
+   "emoji": "📉",
+   "titre": "Evergrande : sa principale filiale Hengda déclarée en faillite",
+   "teaser": "La justice chinoise officialise l'effondrement de Hengda Real Estate, incapable de couvrir ses dettes.",
+   "contenu": "La principale filiale du géant immobilier chinois Evergrande, Hengda Real Estate Group, a été déclarée en faillite par la justice. Selon le communiqué officiel, les actifs de l'entreprise sont insuffisants pour couvrir l'ensemble de son passif. Cette décision marque une nouvelle étape majeure dans la chute du groupe, autrefois l'un des plus puissants promoteurs immobiliers du pays.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+   "publishedAt": "2027-01-01T16:37:15.000Z",
+   "sujet": "Evergrande : principale filiale Hengda déclarée en faillite par la justice",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🏢",
+      "titre": "Contexte",
+      "texte": "Evergrande est un géant immobilier chinois qui a connu des difficultés financières majeures ces dernières années. C'était autrefois l'un des plus puissants promoteurs du pays."
+     },
+     {
+      "emoji": "📋",
+      "titre": "Ce qui s'est passé",
+      "texte": "Hengda Real Estate Group, la principale filiale d'Evergrande, a été déclarée en faillite par la justice. Les juges ont conclu que les actifs de l'entreprise ne couvrent pas son passif."
+     },
+     {
+      "emoji": "📉",
+      "titre": "Impact",
+      "texte": "Cette faillite marque une étape decisif dans l'effondrement du groupe Evergrande. Elle affecte des milliers d'investisseurs et acheteurs immobiliers en Chine."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "Le sort des autres filiales d'Evergrande et les mesures de redressement ou restructuration que pourrait imposer l'État chinois. Les conséquences pour les créanciers et les acheteurs immobiliers."
+     }
+    ]
+   }
+  },
+  {
+   "section": "economie",
+   "emoji": "⛈️",
+   "titre": "Tempête Éric : 350 000 foyers sans électricité, la France paralysée",
+   "teaser": "Au lendemain du nouvel an, la tempête Éric continue de ravager le territoire français avec coupures massives et transports perturbés.",
+   "contenu": "La tempête Éric a plongé 350 000 foyers français dans le noir samedi matin, avec la Bourgogne-Franche-Comté particulièrement sinistrée. Treize départements restent en vigilance orange face aux rafales persistantes. Au-delà des coupures d'électricité, la tempête a provoqué cinq blessés, fermé des routes et désorganisé les transports ferroviaires avec annulations et retards massifs. La France a ainsi commencé l'année 2027 chahutée par des conditions météorologiques extrêmes.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/energie/la-tempete-eric-paralyse-encore-une-partie-de-la-france-350-000-foyers-restent-prives-d-electricite-la-bourgogne-franche-comte-est-de-loin-la-plus-touchee_AD-202701020117.html",
+   "publishedAt": "2027-01-02T09:26:38.000Z",
+   "sujet": "Tempête Éric en France : 350 000 foyers sans électricité, transports paralysés",
+   "comprendre": {
+    "sections": [
+     {
+      "emoji": "🌪️",
+      "titre": "Contexte",
+      "texte": "Les tempêtes hivernales sont fréquentes en France. Elles peuvent causer des coupures d'électricité et perturber les transports."
+     },
+     {
+      "emoji": "⛈️",
+      "titre": "Ce qui s'est passé",
+      "texte": "La tempête Éric a plongé 350 000 foyers français dans le noir samedi matin, avec la Bourgogne-Franche-Comté particulièrement touchée. La tempête a provoqué cinq blessés, fermé des routes et causé des annulations et retards massifs des trains. Treize départements restent en vigilance orange."
+     },
+     {
+      "emoji": "🚨",
+      "titre": "Impact",
+      "texte": "La France débute l'année 2027 paralysée par des conditions météorologiques extrêmes. Les infrastructures, transports et électricité sont fortement perturbés sur plusieurs régions."
+     },
+     {
+      "emoji": "🔍",
+      "titre": "À surveiller",
+      "texte": "L'évolution de la tempête et la persistance des rafales de vent. La restauration progressive de l'électricité et la normalisation des transports ferroviaires."
+     }
+    ]
+   }
+  }
+ ],
+ "enbref": [
+  {
+   "texte": "Les exportations de la Corée du Sud ont atteint un record de 141 milliards de dollars en décembre, portées par ses champions technologiques de l'IA, la mettant en route pour devenir le quatrième exportateur mondial.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html"
+  },
+  {
+   "texte": "Meta accepte de payer 150 millions de dollars au Texas pour solder le scandale Cambridge Analytica, s'ajoutant aux accords conclus avec 46 autres États.",
+   "source": "BFM Business",
+   "lien": "https://www.bfmtv.com/economie/entreprises/pour-solder-ses-accusations-dans-le-scandale-cambridge-analytica-meta-accepte-de-payer-150-millions-de-dollars-au-texas_AD-202701010335.html"
+  }
+ ],
+ "editorial": {
+  "mode": "deux-etapes",
+  "stories": [
+   {
+    "label": "Frappes US-Israël massives en Iran, ciblage du Guide suprême",
+    "kind": "conversation",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Escalade géopolitique majeure au Moyen-Orient avec implication directe des États-Unis, impact immédiat sur l'énergie, les flux aériens régionaux et les marchés pétroliers; fait officiel confirmé par T",
+    "placement": "principal"
+   },
+   {
+    "label": "Utilisation de la GBU-43 'mère de toutes les bombes' contre l'Iran",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 2,
+    "raison": "Détail tactique de l'escalade Iran; moins critique que l'escalade elle-même pour les marchés, mais amplification médiatique importante.",
+    "placement": null
+   },
+   {
+    "label": "Tempête Éric en France : 350 000 foyers sans électricité, transports paralysés",
+    "kind": "conversation",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 3,
+    "raison": "Événement météorologique majeur avec impact économique sur l'énergie et les transports en France; sujet dominant médiatiquement mais sans conséquence macro ou marché significative.",
+    "placement": "principal"
+   },
+   {
+    "label": "Evergrande : principale filiale Hengda déclarée en faillite par la justice",
+    "kind": "domaine",
+    "tier": "A",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Progression majeure de la crise immobilière chinoise avec faillite officielle d'une filiale clé; impact sur les obligations et la stabilité financière chinoise.",
+    "placement": "principal"
+   },
+   {
+    "label": "Corée du Sud : exportations record 141 Md$ en décembre, champion de l'IA",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Signal positif sur la technologie et l'IA ; pertinent pour l'économie mondiale mais chiffre mensuel, moins critique que les décisions macro.",
+    "placement": "bref"
+   },
+   {
+    "label": "Prévisions : Chine deviendra 1ère puissance économique en 2048, Allemagne dépassée",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Prévision long terme d'un cabinet de conseil; utile pour la réflexion stratégique mais analyse prospective, pas fait nouveau.",
+    "placement": null
+   },
+   {
+    "label": "New York RAISE Act : régulation stricte IA (OpenAI, Google, Meta, Anthropic) entrée en vigueur",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Fait officiel (loi 2025 entrée en vigueur 1er janvier); important pour le secteur tech mais non-développement marquant aujourd'hui.",
+    "placement": null
+   },
+   {
+    "label": "Meta : accord 150 M$ avec le Texas sur scandal Cambridge Analytica",
+    "kind": "domaine",
+    "tier": "B",
+    "nouveau": true,
+    "coverage": 1,
+    "raison": "Règlement de dossier passé (Meta a déjà trouvé accords avec 46 États); montant modéré à l'échelle de Meta, fermeture d'un litige.",
+    "placement": "bref"
+   },
+   {
+    "label": "Cours cryptomonnaies plongé en 2026 : chiffrement, déréglementation, IA, piratages",
+    "kind": "domaine",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Analyse rétrospective 2026 sur les raisons de la baisse crypto; opinion et commentaire, pas fait nouveau.",
+    "placement": null
+   },
+   {
+    "label": "Divers (politique, tribunes, faits locaux mineurs)",
+    "kind": "ignorer",
+    "tier": "C",
+    "nouveau": false,
+    "coverage": 1,
+    "raison": "Articles non pertinents : tribunes d'opinion (Roubini, Nouriel), politique intérieure française (sondages élection), faits locaux (RER, Solvay), conseils techniques (social media), reprise ancienne (U",
+    "placement": null
+   }
+  ],
+  "warnings": []
+ },
+ "profile": "finance",
+ "date": "2027-01-02",
+ "_date": "2027-01-02",
+ "generatedAt": "2027-01-02T09:45:52.328Z",
+ "sourceCount": 30,
+ "costUSD": 0.0255
+}
